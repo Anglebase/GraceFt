@@ -1,0 +1,191 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/widget/Label.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_label_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Label.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;GraceFt/Block.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;GraceFt/Graphics.h&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>    <span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft_1_1_widget.html">Widget</a> {</div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_widget_1_1_label.html">   10</a></span>        <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a9dc583bb19b573ed87a1c33c1adf8297">Label</a> : <span class="keyword">public</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a> {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>            std::wstring text_;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>            <a class="code hl_class" href="class_g_ft_1_1_brush_set.html">BrushSet</a> brushSet_;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>            <a class="code hl_class" href="class_g_ft_1_1_text_set.html">TextSet</a> textSet_;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>            <span class="keywordtype">int</span> leftPadding_{ 3 };</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>            <span class="keywordtype">int</span> rightPadding_{ 3 };</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>            <span class="keywordtype">int</span> topPadding_{ 3 };</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>            <span class="keywordtype">int</span> bottomPadding_{ 3 };</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>            <span class="keywordtype">int</span> textAlignment_{ <a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a4b2024cfb248af64b60dfef9d4c1a59b">TextAlign::Left</a> | <a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74">TextAlign::Middle</a> };</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>            <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a533a048e6d696c10e1e425b2879656e0">onDraw</a>(<a class="code hl_class" href="class_g_ft_1_1_graphics.html">Graphics</a>&amp; g) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>            <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a8395862118b376073f79253c2f814023">onMouseButtonPress</a>(<a class="code hl_class" href="class_g_ft_1_1_mouse_button_press_event.html">MouseButtonPressEvent</a>* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>            <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a9dc583bb19b573ed87a1c33c1adf8297">Label</a>(<span class="keyword">const</span> std::wstring&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a9573373af1d396c9d059c4be59e4fe55">text</a>, <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>, <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* parent = <span class="keyword">nullptr</span>, <span class="keywordtype">int</span> zIndex = 0);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>            <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a9dc583bb19b573ed87a1c33c1adf8297">Label</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>, <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* parent = <span class="keyword">nullptr</span>, <span class="keywordtype">int</span> zIndex = 0);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_widget_1_1_label.html#ad9239668390d22fcec6d218d8d513b6b">   34</a></span>            <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#ad9239668390d22fcec6d218d8d513b6b">~Label</a>() <span class="keyword">override</span> = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            std::wstring&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a9573373af1d396c9d059c4be59e4fe55">text</a>();</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            <a class="code hl_class" href="class_g_ft_1_1_brush_set.html">BrushSet</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a61f7d7befcdc3c6d4afc7265cfa46385">brushSet</a>();</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>            <a class="code hl_class" href="class_g_ft_1_1_text_set.html">TextSet</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a0d18e5d761505b0c4a248767e7cba0de">textSet</a>();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>            <span class="keywordtype">int</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a62e2fe365b61a6452d7ef40e6e3030b7">leftPadding</a>();</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>            <span class="keywordtype">int</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a437e1d1f4020b1f5d39fa0a683cb95b5">rightPadding</a>();</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>            <span class="keywordtype">int</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#af287196928dc4c5b0512ef5e1c0fb70f">topPadding</a>();</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>            <span class="keywordtype">int</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a224cf73c12ce7f044caf525d91609f34">bottomPadding</a>();</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>            <span class="keywordtype">int</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a2e552b065fc2c0a863f606870863f812">textAlignment</a>();</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>            </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>            <span class="keyword">const</span> std::wstring&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a9573373af1d396c9d059c4be59e4fe55">text</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>            <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_brush_set.html">BrushSet</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a61f7d7befcdc3c6d4afc7265cfa46385">brushSet</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>            <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_text_set.html">TextSet</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a0d18e5d761505b0c4a248767e7cba0de">textSet</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a62e2fe365b61a6452d7ef40e6e3030b7">leftPadding</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>            <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a437e1d1f4020b1f5d39fa0a683cb95b5">rightPadding</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>            <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#af287196928dc4c5b0512ef5e1c0fb70f">topPadding</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>            <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a224cf73c12ce7f044caf525d91609f34">bottomPadding</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>            <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#a2e552b065fc2c0a863f606870863f812">textAlignment</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>            <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#abe587e746f84e3ad9373747080ba189d">setPadding</a>(<span class="keywordtype">int</span> padding);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>            <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#abe587e746f84e3ad9373747080ba189d">setPadding</a>(<span class="keywordtype">int</span> leftRight, <span class="keywordtype">int</span> topBottom);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_widget_1_1_label.html#abe587e746f84e3ad9373747080ba189d">setPadding</a>(<span class="keywordtype">int</span> left, <span class="keywordtype">int</span> right, <span class="keywordtype">int</span> top, <span class="keywordtype">int</span> bottom);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        };</div>
+</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    }</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_aed3aa46411c98699bbcbba44667a8900"><div class="ttname"><a href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">GFt::Block::Block</a></div><div class="ttdeci">Block(const iRect &amp;rect, Block *parent=nullptr, int zIndex=0)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> Block.cpp:63</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html">GFt::BrushSet</a></div><div class="ttdoc">画刷设置类</div><div class="ttdef"><b>定义</b> BrushSet.h:35</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a99c0544fcbbb56c689fe6e3964b6a55d"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">GFt::GraphInterface::rect</a></div><div class="ttdeci">const iRect &amp; rect() const</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:40</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graphics_html"><div class="ttname"><a href="class_g_ft_1_1_graphics.html">GFt::Graphics</a></div><div class="ttdoc">绘图接口类</div><div class="ttdef"><b>定义</b> Graphics.h:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_mouse_button_press_event_html"><div class="ttname"><a href="class_g_ft_1_1_mouse_button_press_event.html">GFt::MouseButtonPressEvent</a></div><div class="ttdoc">鼠标按钮按下事件</div><div class="ttdef"><b>定义</b> Event.h:307</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html"><div class="ttname"><a href="class_g_ft_1_1_text_set.html">GFt::TextSet</a></div><div class="ttdoc">文本环境设置类,</div><div class="ttdef"><b>定义</b> TextSet.h:11</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a0d18e5d761505b0c4a248767e7cba0de"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a0d18e5d761505b0c4a248767e7cba0de">GFt::Widget::Label::textSet</a></div><div class="ttdeci">TextSet &amp; textSet()</div><div class="ttdoc">文本集</div><div class="ttdef"><b>定义</b> Label.cpp:27</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a224cf73c12ce7f044caf525d91609f34"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a224cf73c12ce7f044caf525d91609f34">GFt::Widget::Label::bottomPadding</a></div><div class="ttdeci">int &amp; bottomPadding()</div><div class="ttdoc">下边距</div><div class="ttdef"><b>定义</b> Label.cpp:31</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a2e552b065fc2c0a863f606870863f812"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a2e552b065fc2c0a863f606870863f812">GFt::Widget::Label::textAlignment</a></div><div class="ttdeci">int &amp; textAlignment()</div><div class="ttdoc">文本对齐方式</div><div class="ttdef"><b>定义</b> Label.cpp:32</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a437e1d1f4020b1f5d39fa0a683cb95b5"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a437e1d1f4020b1f5d39fa0a683cb95b5">GFt::Widget::Label::rightPadding</a></div><div class="ttdeci">int &amp; rightPadding()</div><div class="ttdoc">右边距</div><div class="ttdef"><b>定义</b> Label.cpp:30</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a533a048e6d696c10e1e425b2879656e0"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a533a048e6d696c10e1e425b2879656e0">GFt::Widget::Label::onDraw</a></div><div class="ttdeci">void onDraw(Graphics &amp;g) override</div><div class="ttdoc">此函数用于绘制内容</div><div class="ttdef"><b>定义</b> Label.cpp:6</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a61f7d7befcdc3c6d4afc7265cfa46385"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a61f7d7befcdc3c6d4afc7265cfa46385">GFt::Widget::Label::brushSet</a></div><div class="ttdeci">BrushSet &amp; brushSet()</div><div class="ttdoc">画刷集</div><div class="ttdef"><b>定义</b> Label.cpp:26</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a62e2fe365b61a6452d7ef40e6e3030b7"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a62e2fe365b61a6452d7ef40e6e3030b7">GFt::Widget::Label::leftPadding</a></div><div class="ttdeci">int &amp; leftPadding()</div><div class="ttdoc">左边距</div><div class="ttdef"><b>定义</b> Label.cpp:28</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a8395862118b376073f79253c2f814023"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a8395862118b376073f79253c2f814023">GFt::Widget::Label::onMouseButtonPress</a></div><div class="ttdeci">void onMouseButtonPress(MouseButtonPressEvent *event) override</div><div class="ttdoc">此函数用于处理鼠标按钮按下事件</div><div class="ttdef"><b>定义</b> Label.cpp:17</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a9573373af1d396c9d059c4be59e4fe55"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a9573373af1d396c9d059c4be59e4fe55">GFt::Widget::Label::text</a></div><div class="ttdeci">std::wstring &amp; text()</div><div class="ttdoc">文本内容</div><div class="ttdef"><b>定义</b> Label.cpp:25</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_a9dc583bb19b573ed87a1c33c1adf8297"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#a9dc583bb19b573ed87a1c33c1adf8297">GFt::Widget::Label::Label</a></div><div class="ttdeci">Label(const std::wstring &amp;text, const iRect &amp;rect, Block *parent=nullptr, int zIndex=0)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> Label.cpp:19</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_abe587e746f84e3ad9373747080ba189d"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#abe587e746f84e3ad9373747080ba189d">GFt::Widget::Label::setPadding</a></div><div class="ttdeci">void setPadding(int padding)</div><div class="ttdoc">设置边距</div><div class="ttdef"><b>定义</b> Label.cpp:43</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_ad9239668390d22fcec6d218d8d513b6b"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#ad9239668390d22fcec6d218d8d513b6b">GFt::Widget::Label::~Label</a></div><div class="ttdeci">~Label() override=default</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html_af287196928dc4c5b0512ef5e1c0fb70f"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html#af287196928dc4c5b0512ef5e1c0fb70f">GFt::Widget::Label::topPadding</a></div><div class="ttdeci">int &amp; topPadding()</div><div class="ttdoc">上边距</div><div class="ttdef"><b>定义</b> Label.cpp:29</div></div>
+<div class="ttc" id="agroup___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE_html_gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74"><div class="ttname"><a href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74">GFt::Middle</a></div><div class="ttdeci">@ Middle</div><div class="ttdoc">垂直居中</div><div class="ttdef"><b>定义</b> Graphics.h:31</div></div>
+<div class="ttc" id="agroup___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE_html_gga1379e5434ac9b81a8d3790efb3e642e7a4b2024cfb248af64b60dfef9d4c1a59b"><div class="ttname"><a href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a4b2024cfb248af64b60dfef9d4c1a59b">GFt::Left</a></div><div class="ttdeci">@ Left</div><div class="ttdoc">左对齐</div><div class="ttdef"><b>定义</b> Graphics.h:27</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaabf19a3333049b895935c4ff20d7fded"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a></div><div class="ttdeci">Rect&lt; int &gt; iRect</div><div class="ttdoc">整数型矩形类型</div><div class="ttdef"><b>定义</b> Rect.hpp:176</div></div>
+<div class="ttc" id="anamespace_g_ft_1_1_widget_html"><div class="ttname"><a href="namespace_g_ft_1_1_widget.html">GFt::Widget</a></div><div class="ttdoc">定义式UI库</div><div class="ttdef"><b>定义</b> Button.h:13</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><a href="dir_1dd470e1957e4a4967fb3faf7f9eeb8d.html">widget</a></li><li class="navelem"><b>Label.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

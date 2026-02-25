@@ -1,0 +1,835 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: GFt::Path类 参考</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_g_ft_1_1_path.html','','class_g_ft_1_1_path-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">GFt::Path类 参考<div class="ingroups"><a class="el" href="group___a_p_i_xE6_x8E_xA5_xE5_x8F_xA3_xE5_xBA_x93.html">API接口库</a> &raquo; <a class="el" href="group___xE5_x9B_xBE_xE5_xBD_xA2_xE7_xB3_xBB_xE7_xBB_x9F.html">图形系统</a> &raquo; <a class="el" href="group___xE6_x8E_xA5_xE5_x8F_xA3_xE7_xB1_xBB_xE5_x9E_x8B.html">接口类型</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>路径类  
+ <a href="#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_path_8h_source.html">Path.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aef038735af92908dd58986704b3fd311" id="r_aef038735af92908dd58986704b3fd311"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef038735af92908dd58986704b3fd311">Path</a> ()</td></tr>
+<tr class="memdesc:aef038735af92908dd58986704b3fd311"><td class="mdescLeft">&#160;</td><td class="mdescRight">默认构造函数  <br /></td></tr>
+<tr class="memitem:ae0c98918c67faa9ae427e63a3e7680bf" id="r_ae0c98918c67faa9ae427e63a3e7680bf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0c98918c67faa9ae427e63a3e7680bf">Path</a> (const <a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;other)</td></tr>
+<tr class="memitem:ae1a219a0bf1bdb2af8cafe2938c747aa" id="r_ae1a219a0bf1bdb2af8cafe2938c747aa"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1a219a0bf1bdb2af8cafe2938c747aa">Path</a> (<a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;&amp;other)</td></tr>
+<tr class="memitem:a6c1d8cafb64265cb11d2aded75990e0b" id="r_a6c1d8cafb64265cb11d2aded75990e0b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c1d8cafb64265cb11d2aded75990e0b">~Path</a> ()</td></tr>
+<tr class="memitem:ab8339d76ea713fb342f397f78d536315" id="r_ab8339d76ea713fb342f397f78d536315"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8339d76ea713fb342f397f78d536315">addArc</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a> &amp;rect, float startAngle, float sweepAngle)</td></tr>
+<tr class="memdesc:ab8339d76ea713fb342f397f78d536315"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加圆弧  <br /></td></tr>
+<tr class="memitem:a8697172bc5ab684a4c44313899edfb1e" id="r_a8697172bc5ab684a4c44313899edfb1e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8697172bc5ab684a4c44313899edfb1e">addBezier</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaefaa239de1f885ac8fa94ee3653a036c">fBezier</a> &amp;bezier)</td></tr>
+<tr class="memdesc:a8697172bc5ab684a4c44313899edfb1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加贝塞尔曲线  <br /></td></tr>
+<tr class="memitem:a8615d8eb3e1a9ec3eb3cdc95ff5ace74" id="r_a8615d8eb3e1a9ec3eb3cdc95ff5ace74"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8615d8eb3e1a9ec3eb3cdc95ff5ace74">addCircle</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga38ab4a17e674bdc42018197cc6dd2114">fCircle</a> &amp;circle)</td></tr>
+<tr class="memdesc:a8615d8eb3e1a9ec3eb3cdc95ff5ace74"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加圆  <br /></td></tr>
+<tr class="memitem:a679b64b38ee0c26524029e8b2780db5a" id="r_a679b64b38ee0c26524029e8b2780db5a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a679b64b38ee0c26524029e8b2780db5a">addEllipse</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga1f900a7b860b52a23bd76ba8167f79ae">fEllipse</a> &amp;ellipse)</td></tr>
+<tr class="memdesc:a679b64b38ee0c26524029e8b2780db5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加椭圆  <br /></td></tr>
+<tr class="memitem:a3d286a78841809672b9a233f8325efad" id="r_a3d286a78841809672b9a233f8325efad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d286a78841809672b9a233f8325efad">addFitCurve</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaca0f68171cd4ae67e13330970e411a57">fFitCurve</a> &amp;fitCurve)</td></tr>
+<tr class="memdesc:a3d286a78841809672b9a233f8325efad"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加拟合曲线  <br /></td></tr>
+<tr class="memitem:ad9e9eb4f8506a776d424d399a03bf58e" id="r_ad9e9eb4f8506a776d424d399a03bf58e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9e9eb4f8506a776d424d399a03bf58e">addLine</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gad96dc0fffa699b9daccd58f4c45a5ecf">fLine</a> &amp;line)</td></tr>
+<tr class="memdesc:ad9e9eb4f8506a776d424d399a03bf58e"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加直线  <br /></td></tr>
+<tr class="memitem:a09e471fe14dae4b6c16a1e960485a97f" id="r_a09e471fe14dae4b6c16a1e960485a97f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09e471fe14dae4b6c16a1e960485a97f">addPath</a> (const <a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;other, bool connect=false)</td></tr>
+<tr class="memdesc:a09e471fe14dae4b6c16a1e960485a97f"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加路径  <br /></td></tr>
+<tr class="memitem:a6b6e0c73eb10f393369279678c4bf0d1" id="r_a6b6e0c73eb10f393369279678c4bf0d1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b6e0c73eb10f393369279678c4bf0d1">addPie</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a> &amp;rect, float startAngle, float sweepAngle)</td></tr>
+<tr class="memdesc:a6b6e0c73eb10f393369279678c4bf0d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加扇形  <br /></td></tr>
+<tr class="memitem:aaa39d93de623e9901e4aaa3c8b8c5de5" id="r_aaa39d93de623e9901e4aaa3c8b8c5de5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa39d93de623e9901e4aaa3c8b8c5de5">addPolygon</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga72b19162d87ade8c10b6ba84c55f32a7">fPolygon</a> &amp;points)</td></tr>
+<tr class="memdesc:aaa39d93de623e9901e4aaa3c8b8c5de5"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加多边形  <br /></td></tr>
+<tr class="memitem:af3f6b6d628a234bfc4987c1499806f99" id="r_af3f6b6d628a234bfc4987c1499806f99"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3f6b6d628a234bfc4987c1499806f99">addRect</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a> &amp;rect)</td></tr>
+<tr class="memdesc:af3f6b6d628a234bfc4987c1499806f99"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加矩形  <br /></td></tr>
+<tr class="memitem:a88b264485312aa5377b3ba77380707ba" id="r_a88b264485312aa5377b3ba77380707ba"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88b264485312aa5377b3ba77380707ba">addText</a> (const std::wstring &amp;text, const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">fPoint</a> &amp;position, const <a class="el" href="class_g_ft_1_1_font.html">Font</a> &amp;font=<a class="el" href="class_g_ft_1_1_font.html">Font</a>(L&quot;宋体&quot;))</td></tr>
+<tr class="memdesc:a88b264485312aa5377b3ba77380707ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">向路径中添加文本  <br /></td></tr>
+<tr class="memitem:aebbd121e2f942cc2d250204dd064f6ce" id="r_aebbd121e2f942cc2d250204dd064f6ce"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aebbd121e2f942cc2d250204dd064f6ce">close</a> ()</td></tr>
+<tr class="memdesc:aebbd121e2f942cc2d250204dd064f6ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">闭合当前图元  <br /></td></tr>
+<tr class="memitem:abba631e803b5c08205ed96b07384b1dd" id="r_abba631e803b5c08205ed96b07384b1dd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abba631e803b5c08205ed96b07384b1dd">closeAll</a> ()</td></tr>
+<tr class="memdesc:abba631e803b5c08205ed96b07384b1dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">闭合所有未闭合的图元  <br /></td></tr>
+<tr class="memitem:a4986089459535f090336c948568a5c30" id="r_a4986089459535f090336c948568a5c30"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4986089459535f090336c948568a5c30">count</a> () const</td></tr>
+<tr class="memdesc:a4986089459535f090336c948568a5c30"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算路径共有多少个控制点  <br /></td></tr>
+<tr class="memitem:ab209efbb7a16475b5fd5a7f833cd0ee0" id="r_ab209efbb7a16475b5fd5a7f833cd0ee0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab209efbb7a16475b5fd5a7f833cd0ee0">getBounds</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga12f576dd59cedad77fc4d504b08f2bc7">fMat3x3</a> &amp;transform=<a class="el" href="class_g_ft_1_1_matrix.html#a33f3e403a3c57340d18bdfc8c524c551">fMat3x3::I</a>()) const</td></tr>
+<tr class="memdesc:ab209efbb7a16475b5fd5a7f833cd0ee0"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取路径的最小外接矩形  <br /></td></tr>
+<tr class="memitem:a747a5baef0cf07cf2a92250250106d9a" id="r_a747a5baef0cf07cf2a92250250106d9a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">fPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a747a5baef0cf07cf2a92250250106d9a">getLastPoint</a> () const</td></tr>
+<tr class="memdesc:a747a5baef0cf07cf2a92250250106d9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取路径的最后一个点  <br /></td></tr>
+<tr class="memitem:a487bac112cb35dd08d8ed1fe87891ce1" id="r_a487bac112cb35dd08d8ed1fe87891ce1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a487bac112cb35dd08d8ed1fe87891ce1">operator=</a> (const <a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;other)</td></tr>
+<tr class="memitem:a5beb4b72fbcfd9d06df9e27d661f7f54" id="r_a5beb4b72fbcfd9d06df9e27d661f7f54"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5beb4b72fbcfd9d06df9e27d661f7f54">operator=</a> (<a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;&amp;other)</td></tr>
+<tr class="memitem:a28f752218cb6575cc211b9398d4c0d6d" id="r_a28f752218cb6575cc211b9398d4c0d6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28f752218cb6575cc211b9398d4c0d6d">outline</a> ()</td></tr>
+<tr class="memdesc:a28f752218cb6575cc211b9398d4c0d6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">转变为图形的轮廓线  <br /></td></tr>
+<tr class="memitem:aaca8316f0e940504ab6d1d21dc774031" id="r_aaca8316f0e940504ab6d1d21dc774031"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaca8316f0e940504ab6d1d21dc774031">reset</a> ()</td></tr>
+<tr class="memdesc:aaca8316f0e940504ab6d1d21dc774031"><td class="mdescLeft">&#160;</td><td class="mdescRight">清空路径  <br /></td></tr>
+<tr class="memitem:a448a335ef6881629bc6ed9d367decef3" id="r_a448a335ef6881629bc6ed9d367decef3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a448a335ef6881629bc6ed9d367decef3">reverse</a> ()</td></tr>
+<tr class="memdesc:a448a335ef6881629bc6ed9d367decef3"><td class="mdescLeft">&#160;</td><td class="mdescRight">反转路径  <br /></td></tr>
+<tr class="memitem:a74cde07ed9a3b8ec641584aef3bc4f09" id="r_a74cde07ed9a3b8ec641584aef3bc4f09"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74cde07ed9a3b8ec641584aef3bc4f09">start</a> ()</td></tr>
+<tr class="memdesc:a74cde07ed9a3b8ec641584aef3bc4f09"><td class="mdescLeft">&#160;</td><td class="mdescRight">开始一个新的图元  <br /></td></tr>
+<tr class="memitem:ab698176ada863c9a6a4a37e4eb10357b" id="r_ab698176ada863c9a6a4a37e4eb10357b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab698176ada863c9a6a4a37e4eb10357b">transformBy</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga12f576dd59cedad77fc4d504b08f2bc7">fMat3x3</a> &amp;transform)</td></tr>
+<tr class="memdesc:ab698176ada863c9a6a4a37e4eb10357b"><td class="mdescLeft">&#160;</td><td class="mdescRight">对路径应用变换矩阵  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:ae5cfe0c0e0b06d536d5814bd1ff4818f" id="r_ae5cfe0c0e0b06d536d5814bd1ff4818f"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5cfe0c0e0b06d536d5814bd1ff4818f">Graphics</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
+<div class="textblock"><p>路径类 </p>
+<p>用于绘制图形，可以包含多种图元，如直线、圆弧、贝塞尔曲线、多边形等 </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
+<a id="aef038735af92908dd58986704b3fd311" name="aef038735af92908dd58986704b3fd311"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef038735af92908dd58986704b3fd311">&#9670;&#160;</a></span>Path() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">GFt::Path::Path </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>默认构造函数 </p>
+
+</div>
+</div>
+<a id="ae0c98918c67faa9ae427e63a3e7680bf" name="ae0c98918c67faa9ae427e63a3e7680bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0c98918c67faa9ae427e63a3e7680bf">&#9670;&#160;</a></span>Path() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">GFt::Path::Path </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae1a219a0bf1bdb2af8cafe2938c747aa" name="ae1a219a0bf1bdb2af8cafe2938c747aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1a219a0bf1bdb2af8cafe2938c747aa">&#9670;&#160;</a></span>Path() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">GFt::Path::Path </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6c1d8cafb64265cb11d2aded75990e0b" name="a6c1d8cafb64265cb11d2aded75990e0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c1d8cafb64265cb11d2aded75990e0b">&#9670;&#160;</a></span>~Path()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">GFt::Path::~Path </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
+<a id="ab8339d76ea713fb342f397f78d536315" name="ab8339d76ea713fb342f397f78d536315"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8339d76ea713fb342f397f78d536315">&#9670;&#160;</a></span>addArc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addArc </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rect</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>startAngle</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>sweepAngle</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加圆弧 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rect</td><td>圆弧所在矩形 </td></tr>
+    <tr><td class="paramname">startAngle</td><td>圆弧起始角度 </td></tr>
+    <tr><td class="paramname">sweepAngle</td><td>圆弧扫过角度 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8697172bc5ab684a4c44313899edfb1e" name="a8697172bc5ab684a4c44313899edfb1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8697172bc5ab684a4c44313899edfb1e">&#9670;&#160;</a></span>addBezier()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addBezier </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaefaa239de1f885ac8fa94ee3653a036c">fBezier</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>bezier</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加贝塞尔曲线 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bezier</td><td>贝塞尔曲线 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8615d8eb3e1a9ec3eb3cdc95ff5ace74" name="a8615d8eb3e1a9ec3eb3cdc95ff5ace74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8615d8eb3e1a9ec3eb3cdc95ff5ace74">&#9670;&#160;</a></span>addCircle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addCircle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga38ab4a17e674bdc42018197cc6dd2114">fCircle</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>circle</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加圆 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">circle</td><td>圆 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a679b64b38ee0c26524029e8b2780db5a" name="a679b64b38ee0c26524029e8b2780db5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a679b64b38ee0c26524029e8b2780db5a">&#9670;&#160;</a></span>addEllipse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addEllipse </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga1f900a7b860b52a23bd76ba8167f79ae">fEllipse</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>ellipse</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加椭圆 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ellipse</td><td>椭圆 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3d286a78841809672b9a233f8325efad" name="a3d286a78841809672b9a233f8325efad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d286a78841809672b9a233f8325efad">&#9670;&#160;</a></span>addFitCurve()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addFitCurve </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaca0f68171cd4ae67e13330970e411a57">fFitCurve</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fitCurve</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加拟合曲线 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fitCurve</td><td>拟合曲线 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad9e9eb4f8506a776d424d399a03bf58e" name="ad9e9eb4f8506a776d424d399a03bf58e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9e9eb4f8506a776d424d399a03bf58e">&#9670;&#160;</a></span>addLine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addLine </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gad96dc0fffa699b9daccd58f4c45a5ecf">fLine</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>line</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加直线 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">line</td><td>直线 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a09e471fe14dae4b6c16a1e960485a97f" name="a09e471fe14dae4b6c16a1e960485a97f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09e471fe14dae4b6c16a1e960485a97f">&#9670;&#160;</a></span>addPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addPath </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>connect</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加路径 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>要添加的路径 </td></tr>
+    <tr><td class="paramname">connect</td><td>是否连接两个路径(仅在路径未闭合时有效) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6b6e0c73eb10f393369279678c4bf0d1" name="a6b6e0c73eb10f393369279678c4bf0d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b6e0c73eb10f393369279678c4bf0d1">&#9670;&#160;</a></span>addPie()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addPie </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rect</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>startAngle</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>sweepAngle</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加扇形 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rect</td><td>扇形所在矩形 </td></tr>
+    <tr><td class="paramname">startAngle</td><td>扇形起始角度 </td></tr>
+    <tr><td class="paramname">sweepAngle</td><td>扇形扫过角度 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aaa39d93de623e9901e4aaa3c8b8c5de5" name="aaa39d93de623e9901e4aaa3c8b8c5de5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa39d93de623e9901e4aaa3c8b8c5de5">&#9670;&#160;</a></span>addPolygon()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addPolygon </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga72b19162d87ade8c10b6ba84c55f32a7">fPolygon</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>points</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加多边形 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">points</td><td>多边形的点集 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af3f6b6d628a234bfc4987c1499806f99" name="af3f6b6d628a234bfc4987c1499806f99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3f6b6d628a234bfc4987c1499806f99">&#9670;&#160;</a></span>addRect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addRect </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rect</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加矩形 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rect</td><td>矩形 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a88b264485312aa5377b3ba77380707ba" name="a88b264485312aa5377b3ba77380707ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88b264485312aa5377b3ba77380707ba">&#9670;&#160;</a></span>addText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::addText </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">fPoint</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_font.html">Font</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>font</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_g_ft_1_1_font.html">Font</a>(L&quot;宋体&quot;)</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>向路径中添加文本 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>文本内容 </td></tr>
+    <tr><td class="paramname">position</td><td>文本位置 </td></tr>
+    <tr><td class="paramname">font</td><td>字体 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aebbd121e2f942cc2d250204dd064f6ce" name="aebbd121e2f942cc2d250204dd064f6ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aebbd121e2f942cc2d250204dd064f6ce">&#9670;&#160;</a></span>close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::close </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>闭合当前图元 </p>
+
+</div>
+</div>
+<a id="abba631e803b5c08205ed96b07384b1dd" name="abba631e803b5c08205ed96b07384b1dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abba631e803b5c08205ed96b07384b1dd">&#9670;&#160;</a></span>closeAll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::closeAll </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>闭合所有未闭合的图元 </p>
+
+</div>
+</div>
+<a id="a4986089459535f090336c948568a5c30" name="a4986089459535f090336c948568a5c30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4986089459535f090336c948568a5c30">&#9670;&#160;</a></span>count()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GFt::Path::count </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>计算路径共有多少个控制点 </p>
+<dl class="section return"><dt>返回</dt><dd>路径控制点的数量 </dd></dl>
+
+</div>
+</div>
+<a id="ab209efbb7a16475b5fd5a7f833cd0ee0" name="ab209efbb7a16475b5fd5a7f833cd0ee0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab209efbb7a16475b5fd5a7f833cd0ee0">&#9670;&#160;</a></span>getBounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a> GFt::Path::getBounds </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga12f576dd59cedad77fc4d504b08f2bc7">fMat3x3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_g_ft_1_1_matrix.html#a33f3e403a3c57340d18bdfc8c524c551">fMat3x3::I</a>()</span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>获取路径的最小外接矩形 </p>
+<p>所得的外接矩形是经过变换后的路径的最小外接矩形 </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">transform</td><td>变换矩阵, 默认为单位矩阵 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>路径的最小外接矩形</dd></dl>
+<p>对于输入的矩阵, 会默认其已经过齐次变换 </p>
+
+</div>
+</div>
+<a id="a747a5baef0cf07cf2a92250250106d9a" name="a747a5baef0cf07cf2a92250250106d9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a747a5baef0cf07cf2a92250250106d9a">&#9670;&#160;</a></span>getLastPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">fPoint</a> GFt::Path::getLastPoint </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>获取路径的最后一个点 </p>
+<dl class="section return"><dt>返回</dt><dd>路径的最后一个点 </dd></dl>
+
+</div>
+</div>
+<a id="a487bac112cb35dd08d8ed1fe87891ce1" name="a487bac112cb35dd08d8ed1fe87891ce1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a487bac112cb35dd08d8ed1fe87891ce1">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp; GFt::Path::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5beb4b72fbcfd9d06df9e27d661f7f54" name="a5beb4b72fbcfd9d06df9e27d661f7f54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5beb4b72fbcfd9d06df9e27d661f7f54">&#9670;&#160;</a></span>operator=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp; GFt::Path::operator= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_path.html">Path</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a28f752218cb6575cc211b9398d4c0d6d" name="a28f752218cb6575cc211b9398d4c0d6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28f752218cb6575cc211b9398d4c0d6d">&#9670;&#160;</a></span>outline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::outline </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>转变为图形的轮廓线 </p>
+
+</div>
+</div>
+<a id="aaca8316f0e940504ab6d1d21dc774031" name="aaca8316f0e940504ab6d1d21dc774031"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaca8316f0e940504ab6d1d21dc774031">&#9670;&#160;</a></span>reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::reset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>清空路径 </p>
+
+</div>
+</div>
+<a id="a448a335ef6881629bc6ed9d367decef3" name="a448a335ef6881629bc6ed9d367decef3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a448a335ef6881629bc6ed9d367decef3">&#9670;&#160;</a></span>reverse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::reverse </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>反转路径 </p>
+
+</div>
+</div>
+<a id="a74cde07ed9a3b8ec641584aef3bc4f09" name="a74cde07ed9a3b8ec641584aef3bc4f09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74cde07ed9a3b8ec641584aef3bc4f09">&#9670;&#160;</a></span>start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::start </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>开始一个新的图元 </p>
+
+</div>
+</div>
+<a id="ab698176ada863c9a6a4a37e4eb10357b" name="ab698176ada863c9a6a4a37e4eb10357b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab698176ada863c9a6a4a37e4eb10357b">&#9670;&#160;</a></span>transformBy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Path::transformBy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga12f576dd59cedad77fc4d504b08f2bc7">fMat3x3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>对路径应用变换矩阵 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">transform</td><td>变换矩阵</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000002">Bug</a></b></dt><dd>由于EGE(24.04)的ege_path_transform函数的实现问题, 导致无法正确实现transformBy函数(此函数会引发段错误) </dd></dl>
+<dl class="section warning"><dt>警告</dt><dd>此函数会引发段错误 </dd></dl>
+
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">友元及相关符号说明</h2>
+<a id="ae5cfe0c0e0b06d536d5814bd1ff4818f" name="ae5cfe0c0e0b06d536d5814bd1ff4818f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5cfe0c0e0b06d536d5814bd1ff4818f">&#9670;&#160;</a></span>Graphics</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class <a class="el" href="class_g_ft_1_1_graphics.html">Graphics</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespace_g_ft.html">GFt</a></li><li class="navelem"><a href="class_g_ft_1_1_path.html">Path</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

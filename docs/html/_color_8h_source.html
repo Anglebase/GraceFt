@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/Color.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_color_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Color.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;tuple&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="namespace_g_ft.html#a845d5198e1f028b501e98b534d56b9b0">    8</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespace_g_ft.html#a845d5198e1f028b501e98b534d56b9b0">byte</a> = <span class="keywordtype">unsigned</span> char;</div>
+<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html">   13</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_color.html#aa9f6c6899c99af88d5850cc1a5d3b051">Color</a> {</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        <span class="keywordtype">byte</span> red_, green_, blue_, alpha_;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00022" data-start="{" data-end="}">
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#aa9f6c6899c99af88d5850cc1a5d3b051">   22</a></span>        <span class="keyword">constexpr</span> <a class="code hl_function" href="class_g_ft_1_1_color.html#aa9f6c6899c99af88d5850cc1a5d3b051">Color</a>(<span class="keywordtype">byte</span> <a class="code hl_function" href="class_g_ft_1_1_color.html#a924f67889c2670032a1acbc8e1d59828">red</a> = 0, <span class="keywordtype">byte</span> <a class="code hl_function" href="class_g_ft_1_1_color.html#a785d61b40729ffddcbb1a76e883fac1d">green</a> = 0, <span class="keywordtype">byte</span> <a class="code hl_function" href="class_g_ft_1_1_color.html#a4fab2d9a568a8e5dba7c0f1244882e23">blue</a> = 0, <span class="keywordtype">byte</span> <a class="code hl_function" href="class_g_ft_1_1_color.html#a835f380425f5c054f00c0c8c35877190">alpha</a> = 255)</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>            : red_(<a class="code hl_function" href="class_g_ft_1_1_color.html#a924f67889c2670032a1acbc8e1d59828">red</a>), green_(<a class="code hl_function" href="class_g_ft_1_1_color.html#a785d61b40729ffddcbb1a76e883fac1d">green</a>), blue_(<a class="code hl_function" href="class_g_ft_1_1_color.html#a4fab2d9a568a8e5dba7c0f1244882e23">blue</a>), alpha_(<a class="code hl_function" href="class_g_ft_1_1_color.html#a835f380425f5c054f00c0c8c35877190">alpha</a>) {}</div>
+</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#a924f67889c2670032a1acbc8e1d59828">   26</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">byte</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_color.html#a924f67889c2670032a1acbc8e1d59828">red</a>() { <span class="keywordflow">return</span> red_; }</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#a785d61b40729ffddcbb1a76e883fac1d">   28</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">byte</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_color.html#a785d61b40729ffddcbb1a76e883fac1d">green</a>() { <span class="keywordflow">return</span> green_; }</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#a4fab2d9a568a8e5dba7c0f1244882e23">   30</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">byte</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_color.html#a4fab2d9a568a8e5dba7c0f1244882e23">blue</a>() { <span class="keywordflow">return</span> blue_; }</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#a835f380425f5c054f00c0c8c35877190">   32</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">byte</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_color.html#a835f380425f5c054f00c0c8c35877190">alpha</a>() { <span class="keywordflow">return</span> alpha_; }</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#a5426e189b03b902ca25ee56ec5b21f34">   35</a></span>        <span class="keyword">constexpr</span> <span class="keyword">const</span> <span class="keywordtype">byte</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_color.html#a5426e189b03b902ca25ee56ec5b21f34">red</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> red_; }</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#a4a7215b97c187e32b63ac2b2ab20f5c1">   37</a></span>        <span class="keyword">constexpr</span> <span class="keyword">const</span> <span class="keywordtype">byte</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_color.html#a4a7215b97c187e32b63ac2b2ab20f5c1">green</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> green_; }</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#a65237f4e1340e07af6c7fbb9d514333d">   39</a></span>        <span class="keyword">constexpr</span> <span class="keyword">const</span> <span class="keywordtype">byte</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_color.html#a65237f4e1340e07af6c7fbb9d514333d">blue</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> blue_; }</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_color.html#a96bccdf81fa56e2994c4d271788e0ed2">   41</a></span>        <span class="keyword">constexpr</span> <span class="keyword">const</span> <span class="keywordtype">byte</span>&amp; <a class="code hl_function" href="class_g_ft_1_1_color.html#a96bccdf81fa56e2994c4d271788e0ed2">alpha</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> alpha_; }</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        std::tuple&lt;float, float, float&gt; <a class="code hl_function" href="class_g_ft_1_1_color.html#a902faf6c8916672bb43e5b801b7cf740">toHSL</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        std::tuple&lt;float, float, float&gt; <a class="code hl_function" href="class_g_ft_1_1_color.html#a1a2113f13ecc9102cd2a280e5a811bbd">toHSV</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a> <a class="code hl_function" href="class_g_ft_1_1_color.html#abbf120dae428a8d8e7686c8218d86702">toGray</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a> <a class="code hl_function" href="class_g_ft_1_1_color.html#a5619588e3c6d299e2a9b8b924d695b06">blend</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keyword">static</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a> <a class="code hl_function" href="class_g_ft_1_1_color.html#a5a1b8bcc69b7396261ebf4d429406ea0">fromHSL</a>(<span class="keywordtype">float</span> h, <span class="keywordtype">float</span> s, <span class="keywordtype">float</span> l);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keyword">static</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a> <a class="code hl_function" href="class_g_ft_1_1_color.html#afc85d8f444aa29b3e0ef24a94ec105b3">fromHSV</a>(<span class="keywordtype">float</span> h, <span class="keywordtype">float</span> s, <span class="keywordtype">float</span> v);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        <span class="keyword">friend</span> std::ostream&amp; <a class="code hl_friend" href="class_g_ft_1_1_color.html#a7540a81377bda75ff73af99fa3747540">operator&lt;&lt;</a>(std::ostream&amp; os, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; color);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    };</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="foldopen" id="foldopen00077" data-start="{" data-end="}">
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="namespace_g_ft_1_1literals.html">   77</a></span>    <span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft_1_1literals.html">literals</a> {</div>
+<div class="foldopen" id="foldopen00085" data-start="{" data-end="}">
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="namespace_g_ft_1_1literals.html#a73b064e8e33f86106d82701f2a3e5544">   85</a></span>        <span class="keyword">constexpr</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_rgb(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> <span class="keywordtype">int</span> hex) {</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>            <span class="keywordflow">return</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>(</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>                <span class="keyword">static_cast&lt;</span><span class="keywordtype">byte</span><span class="keyword">&gt;</span>(hex &gt;&gt; 16 &amp; 0xFF),</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>                <span class="keyword">static_cast&lt;</span><span class="keywordtype">byte</span><span class="keyword">&gt;</span>(hex &gt;&gt; 8 &amp; 0xFF),</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>                <span class="keyword">static_cast&lt;</span><span class="keywordtype">byte</span><span class="keyword">&gt;</span>(hex &amp; 0xFF)</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>            );</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        }</div>
+</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span></div>
+<div class="foldopen" id="foldopen00099" data-start="{" data-end="}">
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="namespace_g_ft_1_1literals.html#afca304e839d4998c011adbc067874b76">   99</a></span>        <span class="keyword">constexpr</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_rgba(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> <span class="keywordtype">int</span> hex) {</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>            <span class="keywordflow">return</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>(</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>                <span class="keyword">static_cast&lt;</span><span class="keywordtype">byte</span><span class="keyword">&gt;</span>(hex &gt;&gt; 24 &amp; 0xFF),</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>                <span class="keyword">static_cast&lt;</span><span class="keywordtype">byte</span><span class="keyword">&gt;</span>(hex &gt;&gt; 16 &amp; 0xFF),</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>                <span class="keyword">static_cast&lt;</span><span class="keywordtype">byte</span><span class="keyword">&gt;</span>(hex &gt;&gt; 8 &amp; 0xFF),</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>                <span class="keyword">static_cast&lt;</span><span class="keywordtype">byte</span><span class="keyword">&gt;</span>(hex &amp; 0xFF)</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>            );</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        }</div>
+</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    }</div>
+</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html"><div class="ttname"><a href="class_g_ft_1_1_color.html">GFt::Color</a></div><div class="ttdoc">颜色类</div><div class="ttdef"><b>定义</b> Color.h:13</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a1a2113f13ecc9102cd2a280e5a811bbd"><div class="ttname"><a href="class_g_ft_1_1_color.html#a1a2113f13ecc9102cd2a280e5a811bbd">GFt::Color::toHSV</a></div><div class="ttdeci">std::tuple&lt; float, float, float &gt; toHSV() const</div><div class="ttdoc">转换为HSV颜色空间</div><div class="ttdef"><b>定义</b> Color.cpp:11</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a4a7215b97c187e32b63ac2b2ab20f5c1"><div class="ttname"><a href="class_g_ft_1_1_color.html#a4a7215b97c187e32b63ac2b2ab20f5c1">GFt::Color::green</a></div><div class="ttdeci">constexpr const byte &amp; green() const</div><div class="ttdef"><b>定义</b> Color.h:37</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a4fab2d9a568a8e5dba7c0f1244882e23"><div class="ttname"><a href="class_g_ft_1_1_color.html#a4fab2d9a568a8e5dba7c0f1244882e23">GFt::Color::blue</a></div><div class="ttdeci">constexpr byte &amp; blue()</div><div class="ttdef"><b>定义</b> Color.h:30</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a5426e189b03b902ca25ee56ec5b21f34"><div class="ttname"><a href="class_g_ft_1_1_color.html#a5426e189b03b902ca25ee56ec5b21f34">GFt::Color::red</a></div><div class="ttdeci">constexpr const byte &amp; red() const</div><div class="ttdef"><b>定义</b> Color.h:35</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a5619588e3c6d299e2a9b8b924d695b06"><div class="ttname"><a href="class_g_ft_1_1_color.html#a5619588e3c6d299e2a9b8b924d695b06">GFt::Color::blend</a></div><div class="ttdeci">Color blend(const Color &amp;other) const</div><div class="ttdoc">混合颜色</div><div class="ttdef"><b>定义</b> Color.cpp:22</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a5a1b8bcc69b7396261ebf4d429406ea0"><div class="ttname"><a href="class_g_ft_1_1_color.html#a5a1b8bcc69b7396261ebf4d429406ea0">GFt::Color::fromHSL</a></div><div class="ttdeci">static Color fromHSL(float h, float s, float l)</div><div class="ttdoc">静态函数，从HSL颜色空间创建颜色</div><div class="ttdef"><b>定义</b> Color.cpp:31</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a65237f4e1340e07af6c7fbb9d514333d"><div class="ttname"><a href="class_g_ft_1_1_color.html#a65237f4e1340e07af6c7fbb9d514333d">GFt::Color::blue</a></div><div class="ttdeci">constexpr const byte &amp; blue() const</div><div class="ttdef"><b>定义</b> Color.h:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a7540a81377bda75ff73af99fa3747540"><div class="ttname"><a href="class_g_ft_1_1_color.html#a7540a81377bda75ff73af99fa3747540">GFt::Color::operator&lt;&lt;</a></div><div class="ttdeci">friend std::ostream &amp; operator&lt;&lt;(std::ostream &amp;os, const Color &amp;color)</div><div class="ttdoc">友元函数，输出颜色</div><div class="ttdef"><b>定义</b> Color.cpp:41</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a785d61b40729ffddcbb1a76e883fac1d"><div class="ttname"><a href="class_g_ft_1_1_color.html#a785d61b40729ffddcbb1a76e883fac1d">GFt::Color::green</a></div><div class="ttdeci">constexpr byte &amp; green()</div><div class="ttdef"><b>定义</b> Color.h:28</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a835f380425f5c054f00c0c8c35877190"><div class="ttname"><a href="class_g_ft_1_1_color.html#a835f380425f5c054f00c0c8c35877190">GFt::Color::alpha</a></div><div class="ttdeci">constexpr byte &amp; alpha()</div><div class="ttdef"><b>定义</b> Color.h:32</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a902faf6c8916672bb43e5b801b7cf740"><div class="ttname"><a href="class_g_ft_1_1_color.html#a902faf6c8916672bb43e5b801b7cf740">GFt::Color::toHSL</a></div><div class="ttdeci">std::tuple&lt; float, float, float &gt; toHSL() const</div><div class="ttdoc">转换为HSL颜色空间</div><div class="ttdef"><b>定义</b> Color.cpp:5</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a924f67889c2670032a1acbc8e1d59828"><div class="ttname"><a href="class_g_ft_1_1_color.html#a924f67889c2670032a1acbc8e1d59828">GFt::Color::red</a></div><div class="ttdeci">constexpr byte &amp; red()</div><div class="ttdef"><b>定义</b> Color.h:26</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_a96bccdf81fa56e2994c4d271788e0ed2"><div class="ttname"><a href="class_g_ft_1_1_color.html#a96bccdf81fa56e2994c4d271788e0ed2">GFt::Color::alpha</a></div><div class="ttdeci">constexpr const byte &amp; alpha() const</div><div class="ttdef"><b>定义</b> Color.h:41</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_aa9f6c6899c99af88d5850cc1a5d3b051"><div class="ttname"><a href="class_g_ft_1_1_color.html#aa9f6c6899c99af88d5850cc1a5d3b051">GFt::Color::Color</a></div><div class="ttdeci">constexpr Color(byte red=0, byte green=0, byte blue=0, byte alpha=255)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> Color.h:22</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_abbf120dae428a8d8e7686c8218d86702"><div class="ttname"><a href="class_g_ft_1_1_color.html#abbf120dae428a8d8e7686c8218d86702">GFt::Color::toGray</a></div><div class="ttdeci">Color toGray() const</div><div class="ttdoc">转换为灰度颜色</div><div class="ttdef"><b>定义</b> Color.cpp:17</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html_afc85d8f444aa29b3e0ef24a94ec105b3"><div class="ttname"><a href="class_g_ft_1_1_color.html#afc85d8f444aa29b3e0ef24a94ec105b3">GFt::Color::fromHSV</a></div><div class="ttdeci">static Color fromHSV(float h, float s, float v)</div><div class="ttdoc">静态函数，从HSV颜色空间创建颜色</div><div class="ttdef"><b>定义</b> Color.cpp:36</div></div>
+<div class="ttc" id="anamespace_g_ft_1_1literals_html"><div class="ttname"><a href="namespace_g_ft_1_1literals.html">GFt::literals</a></div><div class="ttdoc">字面量定义</div><div class="ttdef"><b>定义</b> Color.h:77</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+<div class="ttc" id="anamespace_g_ft_html_a845d5198e1f028b501e98b534d56b9b0"><div class="ttname"><a href="namespace_g_ft.html#a845d5198e1f028b501e98b534d56b9b0">GFt::byte</a></div><div class="ttdeci">unsigned char byte</div><div class="ttdef"><b>定义</b> Color.h:8</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>Color.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/Bezier.hpp 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_bezier_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Bezier.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;GraceFt/Point.hpp&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_bezier.html">   14</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_bezier.html#a3a2eb4e670b615424602e65af0b5ea29">Bezier</a> {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_bezier.html#a4877239a6b7f09fbf5a61ca68a49d74c">   15</a></span>        <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_friend" href="class_g_ft_1_1_bezier.html#a4877239a6b7f09fbf5a61ca68a49d74c">Path</a>;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_bezier.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">   16</a></span>        <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_friend" href="class_g_ft_1_1_bezier.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">Graphics</a>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        std::vector&lt;Point&lt;T&gt;&gt; points;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_bezier.html#a3a2eb4e670b615424602e65af0b5ea29">   20</a></span>        <a class="code hl_function" href="class_g_ft_1_1_bezier.html#a3a2eb4e670b615424602e65af0b5ea29">Bezier</a>() = <span class="keywordflow">default</span>;</div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="}">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_bezier.html#a06adb29188fc14df200c7dc6c3ac3d4e">   26</a></span>        <a class="code hl_function" href="class_g_ft_1_1_bezier.html#a06adb29188fc14df200c7dc6c3ac3d4e">Bezier</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; p1, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; p2, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; c1, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; c2) {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>            points.push_back(p1);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>            points.push_back(c1);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>            points.push_back(c2);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>            points.push_back(p2);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        }</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="}">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_bezier.html#a1c8e0e7629b8297792150fb25da8edb7">   36</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_bezier.html#a1c8e0e7629b8297792150fb25da8edb7">addPoint</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; c1, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; p, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; c2) {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            <span class="keywordflow">if</span> (points.empty()) {</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>                points.push_back(p);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            }</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>            points.push_back(c1);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>            points.push_back(c2);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>            points.push_back(p);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        }</div>
+</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_bezier.html#aee20e9dc42a37cbc4dbba40284db05dd">   46</a></span>        <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_bezier.html#aee20e9dc42a37cbc4dbba40284db05dd">count</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(points.size()); }</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="comment">// 以下为内部函数</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        std::vector&lt;Point&lt;T&gt;&gt;&amp; getPoints() { <span class="keywordflow">return</span> points; }</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> U&gt;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            <span class="keyword">requires</span> std::is_arithmetic_v&lt;U&gt;</div>
+<div class="foldopen" id="foldopen00058" data-start="{" data-end="}">
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_bezier.html#a91fbb44c9660aa649305d2371747533d">   58</a></span>        <span class="keyword">operator</span> <a class="code hl_function" href="class_g_ft_1_1_bezier.html#a3a2eb4e670b615424602e65af0b5ea29">Bezier&lt;U&gt;</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>            <a class="code hl_function" href="class_g_ft_1_1_bezier.html#a3a2eb4e670b615424602e65af0b5ea29">Bezier&lt;U&gt;</a> result;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; p : this-&gt;points)</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>                result.getPoints().push_back(<a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;U&gt;</a>(p.x(), p.y()));</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>            <span class="keywordflow">return</span> result;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        }</div>
+</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    };</div>
+</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaeb2b6bc4a032fc98a3919bad041bde14">   67</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaeb2b6bc4a032fc98a3919bad041bde14">iBezier</a> = <a class="code hl_class" href="class_g_ft_1_1_bezier.html">Bezier&lt;int&gt;</a>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaefaa239de1f885ac8fa94ee3653a036c">   70</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaefaa239de1f885ac8fa94ee3653a036c">fBezier</a> = <a class="code hl_class" href="class_g_ft_1_1_bezier.html">Bezier&lt;float&gt;</a>;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_bezier_html"><div class="ttname"><a href="class_g_ft_1_1_bezier.html">GFt::Bezier</a></div><div class="ttdoc">贝塞尔曲线</div><div class="ttdef"><b>定义</b> Bezier.hpp:14</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_bezier_html_a06adb29188fc14df200c7dc6c3ac3d4e"><div class="ttname"><a href="class_g_ft_1_1_bezier.html#a06adb29188fc14df200c7dc6c3ac3d4e">GFt::Bezier::Bezier</a></div><div class="ttdeci">Bezier(const Point&lt; T &gt; &amp;p1, const Point&lt; T &gt; &amp;p2, const Point&lt; T &gt; &amp;c1, const Point&lt; T &gt; &amp;c2)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> Bezier.hpp:26</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_bezier_html_a1c8e0e7629b8297792150fb25da8edb7"><div class="ttname"><a href="class_g_ft_1_1_bezier.html#a1c8e0e7629b8297792150fb25da8edb7">GFt::Bezier::addPoint</a></div><div class="ttdeci">void addPoint(const Point&lt; T &gt; &amp;c1, const Point&lt; T &gt; &amp;p, const Point&lt; T &gt; &amp;c2)</div><div class="ttdoc">添加下一段线</div><div class="ttdef"><b>定义</b> Bezier.hpp:36</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_bezier_html_a3a2eb4e670b615424602e65af0b5ea29"><div class="ttname"><a href="class_g_ft_1_1_bezier.html#a3a2eb4e670b615424602e65af0b5ea29">GFt::Bezier::Bezier</a></div><div class="ttdeci">Bezier()=default</div><div class="ttdoc">默认构造函数</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_bezier_html_a4877239a6b7f09fbf5a61ca68a49d74c"><div class="ttname"><a href="class_g_ft_1_1_bezier.html#a4877239a6b7f09fbf5a61ca68a49d74c">GFt::Bezier&lt; int &gt;::Path</a></div><div class="ttdeci">friend class Path</div><div class="ttdef"><b>定义</b> Bezier.hpp:15</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_bezier_html_ae5cfe0c0e0b06d536d5814bd1ff4818f"><div class="ttname"><a href="class_g_ft_1_1_bezier.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">GFt::Bezier&lt; int &gt;::Graphics</a></div><div class="ttdeci">friend class Graphics</div><div class="ttdef"><b>定义</b> Bezier.hpp:16</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_bezier_html_aee20e9dc42a37cbc4dbba40284db05dd"><div class="ttname"><a href="class_g_ft_1_1_bezier.html#aee20e9dc42a37cbc4dbba40284db05dd">GFt::Bezier::count</a></div><div class="ttdeci">int count() const</div><div class="ttdoc">统计点的数量</div><div class="ttdef"><b>定义</b> Bezier.hpp:46</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_point_html"><div class="ttname"><a href="class_g_ft_1_1_point.html">GFt::Point</a></div><div class="ttdoc">泛型点类</div><div class="ttdef"><b>定义</b> Point.hpp:22</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaeb2b6bc4a032fc98a3919bad041bde14"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaeb2b6bc4a032fc98a3919bad041bde14">GFt::iBezier</a></div><div class="ttdeci">Bezier&lt; int &gt; iBezier</div><div class="ttdoc">整数型贝塞尔曲线</div><div class="ttdef"><b>定义</b> Bezier.hpp:67</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaefaa239de1f885ac8fa94ee3653a036c"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaefaa239de1f885ac8fa94ee3653a036c">GFt::fBezier</a></div><div class="ttdeci">Bezier&lt; float &gt; fBezier</div><div class="ttdoc">浮点型贝塞尔曲线</div><div class="ttdef"><b>定义</b> Bezier.hpp:70</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>Bezier.hpp</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

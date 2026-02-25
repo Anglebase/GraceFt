@@ -1,0 +1,167 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/GraphInterface.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_graph_interface_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">GraphInterface.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;GraceFt/Rect.hpp&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;GraceFt/Signal.hpp&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;GraceFt/Graphics.h&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_graph_interface.html">   15</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a1454812a2eb855681fe43598ff3e1209">GraphInterface</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> rect_;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_graph_interface.html#af14696839f56ecd35ace458fe226578c">   20</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#af14696839f56ecd35ace458fe226578c">onDraw</a>(<a class="code hl_class" href="class_g_ft_1_1_graphics.html">Graphics</a>&amp; g) = 0;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a1454812a2eb855681fe43598ff3e1209">GraphInterface</a>(<a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keyword">virtual</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a095e9ff0d0a11908b8a48dce7a4b8dbb">~GraphInterface</a>();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a339ed1cf5fb29f5776d7af952f1f114d">setX</a>(<span class="keywordtype">int</span> x);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a3715ba7bf7af8c682de37c4c6b45fac7">setY</a>(<span class="keywordtype">int</span> y);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#afe993d73d9127f1df89248b59e35b359">setWidth</a>(<span class="keywordtype">int</span> width);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a37f431ba4ac0484c97b73dd31ee31cc7">setHeight</a>(<span class="keywordtype">int</span> height);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#abce31b944e567a0ca91e638e7924cd48">setPosition</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&amp; pos);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a955b88aaaf2a49bdea685be52a02cc97">setSize</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaf4ecf8d7ef9d91eb5bf799893c6d72fb">iSize</a>&amp; <a class="code hl_typedef" href="namespace_g_ft.html#a3e5158a7f92d9d8abcdb9c4bcd7c3d82">size</a>);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#aace4bf965979812ca5814a983085d74d">setRect</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_graph_interface.html#a75e774a2c87f5e8e669cf8181d2341dc">   38</a></span>        <a class="code hl_class" href="class_g_ft_1_1_signal.html">Signal&lt;const iPoint&amp;&gt;</a> <a class="code hl_variable" href="class_g_ft_1_1_graph_interface.html#a75e774a2c87f5e8e669cf8181d2341dc">onPositionChanged</a>;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_graph_interface.html#af23ee5c24fe6d905884dac538ed4c501">   39</a></span>        <a class="code hl_class" href="class_g_ft_1_1_signal.html">Signal&lt;const iSize&amp;&gt;</a> <a class="code hl_variable" href="class_g_ft_1_1_graph_interface.html#af23ee5c24fe6d905884dac538ed4c501">onSizeChanged</a>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    };</div>
+</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a095e9ff0d0a11908b8a48dce7a4b8dbb"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a095e9ff0d0a11908b8a48dce7a4b8dbb">GFt::GraphInterface::~GraphInterface</a></div><div class="ttdeci">virtual ~GraphInterface()</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:5</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a1454812a2eb855681fe43598ff3e1209"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a1454812a2eb855681fe43598ff3e1209">GFt::GraphInterface::GraphInterface</a></div><div class="ttdeci">GraphInterface(iRect rect)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:4</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a339ed1cf5fb29f5776d7af952f1f114d"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a339ed1cf5fb29f5776d7af952f1f114d">GFt::GraphInterface::setX</a></div><div class="ttdeci">void setX(int x)</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:6</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a3715ba7bf7af8c682de37c4c6b45fac7"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a3715ba7bf7af8c682de37c4c6b45fac7">GFt::GraphInterface::setY</a></div><div class="ttdeci">void setY(int y)</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:11</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a37f431ba4ac0484c97b73dd31ee31cc7"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a37f431ba4ac0484c97b73dd31ee31cc7">GFt::GraphInterface::setHeight</a></div><div class="ttdeci">void setHeight(int height)</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:21</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a75e774a2c87f5e8e669cf8181d2341dc"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a75e774a2c87f5e8e669cf8181d2341dc">GFt::GraphInterface::onPositionChanged</a></div><div class="ttdeci">Signal&lt; const iPoint &amp; &gt; onPositionChanged</div><div class="ttdef"><b>定义</b> GraphInterface.h:38</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a955b88aaaf2a49bdea685be52a02cc97"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a955b88aaaf2a49bdea685be52a02cc97">GFt::GraphInterface::setSize</a></div><div class="ttdeci">void setSize(const iSize &amp;size)</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:31</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a99c0544fcbbb56c689fe6e3964b6a55d"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">GFt::GraphInterface::rect</a></div><div class="ttdeci">const iRect &amp; rect() const</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:40</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_aace4bf965979812ca5814a983085d74d"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#aace4bf965979812ca5814a983085d74d">GFt::GraphInterface::setRect</a></div><div class="ttdeci">void setRect(const iRect &amp;rect)</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:36</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_abce31b944e567a0ca91e638e7924cd48"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#abce31b944e567a0ca91e638e7924cd48">GFt::GraphInterface::setPosition</a></div><div class="ttdeci">void setPosition(const iPoint &amp;pos)</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:26</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_af14696839f56ecd35ace458fe226578c"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#af14696839f56ecd35ace458fe226578c">GFt::GraphInterface::onDraw</a></div><div class="ttdeci">virtual void onDraw(Graphics &amp;g)=0</div><div class="ttdoc">绘制接口</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_af23ee5c24fe6d905884dac538ed4c501"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#af23ee5c24fe6d905884dac538ed4c501">GFt::GraphInterface::onSizeChanged</a></div><div class="ttdeci">Signal&lt; const iSize &amp; &gt; onSizeChanged</div><div class="ttdef"><b>定义</b> GraphInterface.h:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_afe993d73d9127f1df89248b59e35b359"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#afe993d73d9127f1df89248b59e35b359">GFt::GraphInterface::setWidth</a></div><div class="ttdeci">void setWidth(int width)</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:16</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graphics_html"><div class="ttname"><a href="class_g_ft_1_1_graphics.html">GFt::Graphics</a></div><div class="ttdoc">绘图接口类</div><div class="ttdef"><b>定义</b> Graphics.h:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_signal_html"><div class="ttname"><a href="class_g_ft_1_1_signal.html">GFt::Signal</a></div><div class="ttdoc">信号-槽机制支持</div><div class="ttdef"><b>定义</b> Signal.hpp:25</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_ga4db4aab9932601699d1d1c63845e79bf"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">GFt::iPoint</a></div><div class="ttdeci">Point&lt; int &gt; iPoint</div><div class="ttdoc">整数型点类别别名</div><div class="ttdef"><b>定义</b> Point.hpp:191</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaabf19a3333049b895935c4ff20d7fded"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a></div><div class="ttdeci">Rect&lt; int &gt; iRect</div><div class="ttdoc">整数型矩形类型</div><div class="ttdef"><b>定义</b> Rect.hpp:176</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaf4ecf8d7ef9d91eb5bf799893c6d72fb"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaf4ecf8d7ef9d91eb5bf799893c6d72fb">GFt::iSize</a></div><div class="ttdeci">Size&lt; int &gt; iSize</div><div class="ttdoc">整数型尺寸</div><div class="ttdef"><b>定义</b> Size.hpp:164</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+<div class="ttc" id="anamespace_g_ft_html_a3e5158a7f92d9d8abcdb9c4bcd7c3d82"><div class="ttname"><a href="namespace_g_ft.html#a3e5158a7f92d9d8abcdb9c4bcd7c3d82">GFt::size</a></div><div class="ttdeci">std::size_t size</div><div class="ttdef"><b>定义</b> Matrix.hpp:19</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>GraphInterface.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: GraceFt 使用技巧</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('md_doc_2def_2tips.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">GraceFt 使用技巧 </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="autotoc_md15"></a></p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+信号-槽机制</h1>
+<p>在 GraceFt 中，信号-槽机制是一种常用的编程模式，简单地来说，就是当某个事件发生时，触发信号，并调用所有与该信号绑定的槽函数，并且可以传递参数。下面是一个简单的示例，用于演示信号-槽机制的基本用法： </p><div class="fragment"><div class="line"><a class="code hl_class" href="class_g_ft_1_1_signal.html">GFt::Signal&lt;int&gt;</a> s1;</div>
+<div class="line">s1.<a class="code hl_function" href="class_g_ft_1_1_signal.html#aae4ce8bf87cc2e87252a2f1b4a21ed7b">connect</a>([](<span class="keywordtype">int</span> x){</div>
+<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;Received signal with value &quot;</span> &lt;&lt; x &lt;&lt; std::endl;</div>
+<div class="line">    });</div>
+<div class="line">s1(10); <span class="comment">// 触发信号，并传递参数 10</span></div>
+<div class="ttc" id="aclass_g_ft_1_1_signal_html"><div class="ttname"><a href="class_g_ft_1_1_signal.html">GFt::Signal</a></div><div class="ttdoc">信号-槽机制支持</div><div class="ttdef"><b>定义</b> Signal.hpp:25</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_signal_html_aae4ce8bf87cc2e87252a2f1b4a21ed7b"><div class="ttname"><a href="class_g_ft_1_1_signal.html#aae4ce8bf87cc2e87252a2f1b4a21ed7b">GFt::Signal::connect</a></div><div class="ttdeci">SlotId&lt; Args... &gt; connect(const Slot &amp;slot)</div><div class="ttdoc">连接槽函数</div><div class="ttdef"><b>定义</b> Signal.hpp:47</div></div>
+</div><!-- fragment --><p> 同时，GraceFt 中<span class="tt"><a class="el" href="class_g_ft_1_1_signal.html" title="信号-槽机制支持">GFt::Signal</a>&lt;Args&gt;</span>的实现是线程安全的，也就是说，多个线程可以同时绑定槽函数、解除绑定槽函数、触发信号，而不会导致数据竞争或崩溃，但需要注意的是，<span class="tt"><a class="el" href="class_g_ft_1_1_signal.html" title="信号-槽机制支持">GFt::Signal</a>&lt;Args&gt;</span>只保证与槽函数修改相关的操作是线程安全的，不保证槽函数调用的线程安全，因而如果槽函数内部使用了可能导致数据竞争的操作，则需要开发者手动添加锁保护。 其次，槽函数被调用时，允许在槽函数中移除自己，只要槽函数中可以获取到自己关联的信号槽ID(ssid, Signal-Slot ID)，这可以用于实现某些功能，比如需要在达成某些条件时断开信号槽的连接，例如部件库中滑条和滚动条的实现就利用了这一特性。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
+零阻塞操作</h1>
+<p>当你需要执行一些较高耗时的操作时，例如文件的IO操作，如果将它们也直接放在主线程逻辑中，会影响事件循环的执行而造成卡顿，此时便需要引入零阻塞操作以避免卡顿的问题。零阻塞操作本质上是异步操作，将高耗时的操作放在不同于主线程的另一线程进行，并在操作完成后通过回调函数通知主线程，这样主线程就可以继续处理其他事件。GraceFt 中并未提供这种操作的直接支持，但可以通过<span class="tt"><a class="el" href="class_g_ft_1_1_plan_event.html" title="计划刻事件管理器">GFt::PlanEvent</a></span>来间接地实现这种操作。要实现它，需要借助于C++标准库中的<span class="tt">std::async</span>和<span class="tt">std::future</span>，具体的实现方法如下： </p><div class="fragment"><div class="line">std::future&lt;void&gt; f;</div>
+<div class="line"> </div>
+<div class="line">std::cout &lt;&lt; <span class="stringliteral">&quot;Async operation started&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line">f = std::async(std::launch::async, Async);</div>
+<div class="line">PlanEvent::add([&amp;]()-&gt;<span class="keywordtype">bool</span> {</div>
+<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;PlanEvent Callback Function triggered&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line">    <span class="keywordflow">if</span> (f.wait_for(std::chrono::milliseconds(0)) == std::future_status::ready)</div>
+<div class="line">        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line">    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line">    },</div>
+<div class="line">    [&amp;] {</div>
+<div class="line">        std::cout &lt;&lt; <span class="stringliteral">&quot;Async operation finished&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line">        std::cout &lt;&lt; <span class="stringliteral">&quot;Duration: &quot;</span> &lt;&lt; duration.count() &lt;&lt; <span class="stringliteral">&quot;us&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line">    });</div>
+</div><!-- fragment --><p> 通过<span class="tt">std::async</span>启动一个异步任务，然后将它添加到<span class="tt"><a class="el" href="class_g_ft_1_1_plan_event.html" title="计划刻事件管理器">GFt::PlanEvent</a></span>的条件触发事件中，当<span class="tt">std::future</span>求值结束时，触发回调函数进行后续处理。上面的代码只是一个简单的示例，对于更加复杂的操作，可以将它封装为一个类以便于使用和管理。 </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

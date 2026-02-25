@@ -1,0 +1,191 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/BrushSet.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_brush_set_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">BrushSet.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;GraceFt/Color.h&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;GraceFt/Texture.h&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;GraceFt/Point.hpp&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;GraceFt/Rect.hpp&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#gab5a34da70648f89842d9eea850b9fedf">   17</a></span>    <span class="keyword">enum class</span> <a class="code hl_enumeration" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#gab5a34da70648f89842d9eea850b9fedf">FillStyle</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedface2c8aed9c2fa0cfbed56cbda4d8bf07">   18</a></span>        <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedface2c8aed9c2fa0cfbed56cbda4d8bf07">Empty</a>,      </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedfae41480b6bbfbf7407974a88d3d34f4fa">   19</a></span>        <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedfae41480b6bbfbf7407974a88d3d34f4fa">Solid</a>,      </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedfa4803e6b9e63dabf04de980788d6a13c4">   20</a></span>        <a class="code hl_class" href="class_g_ft_1_1_line.html">Line</a>,       </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    };</div>
+</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="};">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#gaead79709b6eced8a1f3c38677ddc8224">   24</a></span>    <span class="keyword">enum class</span> <a class="code hl_enumeration" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#gaead79709b6eced8a1f3c38677ddc8224">BrushStyle</a> {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a7a1920d61156abc05a60135aefe8bc67">   25</a></span>        <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a7a1920d61156abc05a60135aefe8bc67">Default</a>,         </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224aa3e8ae43188ae76d38f414b2bdb0077b">   26</a></span>        <a class="code hl_class" href="class_g_ft_1_1_texture.html">Texture</a>,         </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a2a7a5ee931feedab83c9c05a3a707a71">   27</a></span>        <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a2a7a5ee931feedab83c9c05a3a707a71">LinearGradient</a>,  </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a20d7facaebd18492399cb928a3f10a0e">   28</a></span>        <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a20d7facaebd18492399cb928a3f10a0e">RadialGradient</a>,  </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a9eee2e7decb778788849fbb5b310f0b3">   29</a></span>        <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a9eee2e7decb778788849fbb5b310f0b3">PolygonGradient</a>, </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    };</div>
+</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span></div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="};">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_brush_set.html">   35</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a> {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_brush_set.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">   36</a></span>        <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_friend" href="class_g_ft_1_1_brush_set.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">Graphics</a>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <span class="keywordtype">void</span>* brush_;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="keywordtype">void</span> release();</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; color);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>&amp; other);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>(<a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>&amp;&amp; other);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#ab16ad44aa671dcfcbb41c6d9d47991eb">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>&amp; other);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#ab16ad44aa671dcfcbb41c6d9d47991eb">operator=</a>(<a class="code hl_function" href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">BrushSet</a>&amp;&amp; other);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#ab4800e02b96e582f8686fe47aeaac6ad">~BrushSet</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#a2c84bb691c4ba6f952eeb70939ef7c87">setFillStyle</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; color, <a class="code hl_enumeration" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#gab5a34da70648f89842d9eea850b9fedf">FillStyle</a> style = <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedfae41480b6bbfbf7407974a88d3d34f4fa">FillStyle::Solid</a>);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#a8b1552e222376bf942b66ae3931512e8">setTexture</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_texture.html">Texture</a>&amp; texture, <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a>&amp; rect);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#a30fecb3c59a0f1ff02043b68f0d0cdde">setLinearGradient</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">fPoint</a>&amp; start, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; startColor, <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">fPoint</a>&amp; end, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; endColor);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#a5020ab6ed63c6bf9a68a9a8fb2804642">setRadialGradient</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">fPoint</a>&amp; center, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; centerColor, <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">fRect</a>&amp; rect, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; outerColor);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#ae161baa39ed765c8a0ba7086605938c7">setPolygonGradient</a>(</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">fPoint</a>&amp; center, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; centerColor,</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            <span class="keyword">const</span> std::vector&lt;fPoint&gt;&amp; points, <span class="keyword">const</span> std::vector&lt;Color&gt;&amp; colors</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        );</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        <a class="code hl_enumeration" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#gaead79709b6eced8a1f3c38677ddc8224">BrushStyle</a> <a class="code hl_function" href="class_g_ft_1_1_brush_set.html#a66fd131f599f5da6bdbb83e2b0a0049b">getBrushStyle</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    };</div>
+</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_a2c84bb691c4ba6f952eeb70939ef7c87"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#a2c84bb691c4ba6f952eeb70939ef7c87">GFt::BrushSet::setFillStyle</a></div><div class="ttdeci">void setFillStyle(const Color &amp;color, FillStyle style=FillStyle::Solid)</div><div class="ttdoc">设置默认画刷填充</div><div class="ttdef"><b>定义</b> BrushSet.cpp:52</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_a30fecb3c59a0f1ff02043b68f0d0cdde"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#a30fecb3c59a0f1ff02043b68f0d0cdde">GFt::BrushSet::setLinearGradient</a></div><div class="ttdeci">void setLinearGradient(const fPoint &amp;start, const Color &amp;startColor, const fPoint &amp;end, const Color &amp;endColor)</div><div class="ttdoc">设置线性渐变画刷填充</div><div class="ttdef"><b>定义</b> BrushSet.cpp:68</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_a5020ab6ed63c6bf9a68a9a8fb2804642"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#a5020ab6ed63c6bf9a68a9a8fb2804642">GFt::BrushSet::setRadialGradient</a></div><div class="ttdeci">void setRadialGradient(const fPoint &amp;center, const Color &amp;centerColor, const fRect &amp;rect, const Color &amp;outerColor)</div><div class="ttdoc">设置椭圆径向渐变画刷填充</div><div class="ttdef"><b>定义</b> BrushSet.cpp:82</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_a66fd131f599f5da6bdbb83e2b0a0049b"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#a66fd131f599f5da6bdbb83e2b0a0049b">GFt::BrushSet::getBrushStyle</a></div><div class="ttdeci">BrushStyle getBrushStyle() const</div><div class="ttdoc">获取当前画刷模式</div><div class="ttdef"><b>定义</b> BrushSet.cpp:120</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_a8b1552e222376bf942b66ae3931512e8"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#a8b1552e222376bf942b66ae3931512e8">GFt::BrushSet::setTexture</a></div><div class="ttdeci">void setTexture(const Texture &amp;texture, const fRect &amp;rect)</div><div class="ttdoc">设置纹理画刷填充</div><div class="ttdef"><b>定义</b> BrushSet.cpp:58</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_ab16ad44aa671dcfcbb41c6d9d47991eb"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#ab16ad44aa671dcfcbb41c6d9d47991eb">GFt::BrushSet::operator=</a></div><div class="ttdeci">BrushSet &amp; operator=(const BrushSet &amp;other)</div><div class="ttdoc">复制赋值</div><div class="ttdef"><b>定义</b> BrushSet.cpp:31</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_ab4800e02b96e582f8686fe47aeaac6ad"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#ab4800e02b96e582f8686fe47aeaac6ad">GFt::BrushSet::~BrushSet</a></div><div class="ttdeci">~BrushSet()</div><div class="ttdef"><b>定义</b> BrushSet.cpp:47</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_addb548cc503b34754db6d9bb1f57e4bf"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#addb548cc503b34754db6d9bb1f57e4bf">GFt::BrushSet::BrushSet</a></div><div class="ttdeci">BrushSet(const Color &amp;color)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> BrushSet.cpp:16</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_ae161baa39ed765c8a0ba7086605938c7"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#ae161baa39ed765c8a0ba7086605938c7">GFt::BrushSet::setPolygonGradient</a></div><div class="ttdeci">void setPolygonGradient(const fPoint &amp;center, const Color &amp;centerColor, const std::vector&lt; fPoint &gt; &amp;points, const std::vector&lt; Color &gt; &amp;colors)</div><div class="ttdoc">设置多边形径向渐变画刷填充</div><div class="ttdef"><b>定义</b> BrushSet.cpp:99</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html_ae5cfe0c0e0b06d536d5814bd1ff4818f"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">GFt::BrushSet::Graphics</a></div><div class="ttdeci">friend class Graphics</div><div class="ttdef"><b>定义</b> BrushSet.h:36</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html"><div class="ttname"><a href="class_g_ft_1_1_color.html">GFt::Color</a></div><div class="ttdoc">颜色类</div><div class="ttdef"><b>定义</b> Color.h:13</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html"><div class="ttname"><a href="class_g_ft_1_1_line.html">GFt::Line</a></div><div class="ttdoc">几何线模板类</div><div class="ttdef"><b>定义</b> Line.hpp:18</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_texture_html"><div class="ttname"><a href="class_g_ft_1_1_texture.html">GFt::Texture</a></div><div class="ttdoc">纹理类</div><div class="ttdef"><b>定义</b> Texture.h:10</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_gab5a34da70648f89842d9eea850b9fedf"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#gab5a34da70648f89842d9eea850b9fedf">GFt::FillStyle</a></div><div class="ttdeci">FillStyle</div><div class="ttdoc">填充样式</div><div class="ttdef"><b>定义</b> BrushSet.h:17</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_gaead79709b6eced8a1f3c38677ddc8224"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#gaead79709b6eced8a1f3c38677ddc8224">GFt::BrushStyle</a></div><div class="ttdeci">BrushStyle</div><div class="ttdoc">画刷模式</div><div class="ttdef"><b>定义</b> BrushSet.h:24</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_ggab5a34da70648f89842d9eea850b9fedface2c8aed9c2fa0cfbed56cbda4d8bf07"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedface2c8aed9c2fa0cfbed56cbda4d8bf07">GFt::FillStyle::Empty</a></div><div class="ttdeci">@ Empty</div><div class="ttdoc">无填充</div><div class="ttdef"><b>定义</b> BrushSet.h:18</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_ggab5a34da70648f89842d9eea850b9fedfae41480b6bbfbf7407974a88d3d34f4fa"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedfae41480b6bbfbf7407974a88d3d34f4fa">GFt::FillStyle::Solid</a></div><div class="ttdeci">@ Solid</div><div class="ttdoc">纯色填充</div><div class="ttdef"><b>定义</b> BrushSet.h:19</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_ggaead79709b6eced8a1f3c38677ddc8224a20d7facaebd18492399cb928a3f10a0e"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a20d7facaebd18492399cb928a3f10a0e">GFt::BrushStyle::RadialGradient</a></div><div class="ttdeci">@ RadialGradient</div><div class="ttdoc">椭圆径向渐变画刷模式</div><div class="ttdef"><b>定义</b> BrushSet.h:28</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_ggaead79709b6eced8a1f3c38677ddc8224a2a7a5ee931feedab83c9c05a3a707a71"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a2a7a5ee931feedab83c9c05a3a707a71">GFt::BrushStyle::LinearGradient</a></div><div class="ttdeci">@ LinearGradient</div><div class="ttdoc">线性渐变画刷模式</div><div class="ttdef"><b>定义</b> BrushSet.h:27</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_ggaead79709b6eced8a1f3c38677ddc8224a7a1920d61156abc05a60135aefe8bc67"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a7a1920d61156abc05a60135aefe8bc67">GFt::BrushStyle::Default</a></div><div class="ttdeci">@ Default</div><div class="ttdoc">默认画刷模式</div><div class="ttdef"><b>定义</b> BrushSet.h:25</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_ggaead79709b6eced8a1f3c38677ddc8224a9eee2e7decb778788849fbb5b310f0b3"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggaead79709b6eced8a1f3c38677ddc8224a9eee2e7decb778788849fbb5b310f0b3">GFt::BrushStyle::PolygonGradient</a></div><div class="ttdeci">@ PolygonGradient</div><div class="ttdoc">多边形径向渐变画刷模式</div><div class="ttdef"><b>定义</b> BrushSet.h:29</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_ga34803ad6b8a6030e52d0758017c367f9"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga34803ad6b8a6030e52d0758017c367f9">GFt::fRect</a></div><div class="ttdeci">Rect&lt; float &gt; fRect</div><div class="ttdoc">浮点型矩形类型</div><div class="ttdef"><b>定义</b> Rect.hpp:179</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gae272575b72a43dc6c61f12368c158aa9"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gae272575b72a43dc6c61f12368c158aa9">GFt::fPoint</a></div><div class="ttdeci">Point&lt; float &gt; fPoint</div><div class="ttdoc">浮点型点类别别名</div><div class="ttdef"><b>定义</b> Point.hpp:195</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>BrushSet.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

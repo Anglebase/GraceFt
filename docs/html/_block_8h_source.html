@@ -1,0 +1,221 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/Block.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_block_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Block.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;set&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;GraceFt/GraphInterface.h&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;GraceFt/EventMonitor.h&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;GraceFt/Event.h&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;GraceFt/Signal.hpp&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_block.html">   17</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a> : <span class="keyword">public</span> <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a1454812a2eb855681fe43598ff3e1209">GraphInterface</a>, <span class="keyword">public</span> <a class="code hl_class" href="class_g_ft_1_1_event_monitor.html">EventMonitor</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        <span class="keyword">struct </span>CompareByZIndex {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>            <span class="keywordtype">bool</span> operator()(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* a, <span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* b) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        };</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        <span class="keywordtype">int</span> zIndex_;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* parent_;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        std::multiset&lt;Block*, CompareByZIndex&gt; children_;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <span class="keywordtype">bool</span> sortChildren_ = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <span class="keywordtype">bool</span> hide_ = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_block.html#a23f25bcc02a0e94c2f5a4188496b04d0">   27</a></span>        <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_friend" href="class_g_ft_1_1_block.html#a23f25bcc02a0e94c2f5a4188496b04d0">Application</a>;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <span class="keywordtype">void</span> handleOnDraw(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&amp; pos, <span class="keywordtype">bool</span> cilpO);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keywordtype">void</span> handleOnMouseButtonPress(<a class="code hl_class" href="class_g_ft_1_1_mouse_button_press_event.html">MouseButtonPressEvent</a>* event, <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&amp; pos = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>());</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        <span class="keywordtype">void</span> handleOnMouseButtonRelease(<a class="code hl_class" href="class_g_ft_1_1_mouse_button_release_event.html">MouseButtonReleaseEvent</a>* event, <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&amp; pos = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>());</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        <span class="keywordtype">void</span> handleOnMouseMove(<a class="code hl_class" href="class_g_ft_1_1_mouse_move_event.html">MouseMoveEvent</a>* event, <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&amp; pos = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>());</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordtype">void</span> handleOnMouseWheel(<a class="code hl_class" href="class_g_ft_1_1_mouse_wheel_event.html">MouseWheelEvent</a>* event, <span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&amp; pos = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>());</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordtype">void</span> handleOnKeyPress(<a class="code hl_class" href="class_g_ft_1_1_key_press_event.html">KeyPressEvent</a>* event);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordtype">void</span> handleOnKeyRelease(<a class="code hl_class" href="class_g_ft_1_1_key_release_event.html">KeyReleaseEvent</a>* event);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordtype">void</span> handleOnTextInput(<a class="code hl_class" href="class_g_ft_1_1_text_input_event.html">TextInputEvent</a>* event);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a6feeb1a194d653f5513c1ebfb02384fb">onDraw</a>(<a class="code hl_class" href="class_g_ft_1_1_graphics.html">Graphics</a>&amp; g) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a739e089ae53f86757d5c22e8d6d725fa">onMouseButtonPress</a>(<a class="code hl_class" href="class_g_ft_1_1_mouse_button_press_event.html">MouseButtonPressEvent</a>* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a24840527c64b1cc8fc02013e813d749e">onMouseButtonRelease</a>(<a class="code hl_class" href="class_g_ft_1_1_mouse_button_release_event.html">MouseButtonReleaseEvent</a>* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#ae57ed348e20dce6134614565612831bb">onMouseMove</a>(<a class="code hl_class" href="class_g_ft_1_1_mouse_move_event.html">MouseMoveEvent</a>* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a8d78022a44847743b9695242d1819aed">onMouseWheel</a>(<a class="code hl_class" href="class_g_ft_1_1_mouse_wheel_event.html">MouseWheelEvent</a>* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#ae3c1579b1a248d8f2dc32c599822df70">onKeyPress</a>(<a class="code hl_class" href="class_g_ft_1_1_key_press_event.html">KeyPressEvent</a>* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a100661f60d285f4829e4a6598bfeacf8">onKeyRelease</a>(<a class="code hl_class" href="class_g_ft_1_1_key_release_event.html">KeyReleaseEvent</a>* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#ad6c35f17955ab6e87898f88d6f6b9bc4">onTextInput</a>(<a class="code hl_class" href="class_g_ft_1_1_text_input_event.html">TextInputEvent</a>* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>        <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>, <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* parent = <span class="keyword">nullptr</span>, <span class="keywordtype">int</span> zIndex = 0);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        <span class="keyword">virtual</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a899e7c9e34803106fd05b95de18fcc67">~Block</a>();</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#afa17ae2b61a7af0ba3530d87e7a6a5d1">addChild</a>(<a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* child);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#ad9082b218a2ebfadc249eb9469532088">removeChild</a>(<a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* child);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a3e1554d34e6520a7a2c1fa5d3f3ec2c5">setZIndex</a>(<span class="keywordtype">int</span> zIndex);</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#ac47724e32dd61b83bcadc907fc4efabe">setParent</a>(<a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* parent);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a5ea62ba84b390e284db100fdf96775a3">hide</a>();</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a6134e1d136284b60ce443f5c40033be2">show</a>();</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a08a37a0e1c1ab0aa05942909a4ad6919">isHide</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>        <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#ab5a954ef438e4694de271b46e746ce56">getZIndex</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        <a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* <a class="code hl_function" href="class_g_ft_1_1_block.html#a478795a68b66001db32edb1544009060">getParent</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a> <a class="code hl_function" href="class_g_ft_1_1_block.html#a0549aff184d697abe5f825da0342a779">relativePosFrom</a>(<a class="code hl_function" href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">Block</a>* block) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>        <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a> <a class="code hl_function" href="class_g_ft_1_1_block.html#ac953fd57cd0fc2ce7820e9db3666dda9">absolutePosition</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_block.html#a5301d542cb3c85aa8381f19d2efeecca">  140</a></span>        <a class="code hl_class" href="class_g_ft_1_1_signal.html">Signal&lt;Block*&gt;</a> <a class="code hl_variable" href="class_g_ft_1_1_block.html#a5301d542cb3c85aa8381f19d2efeecca">HoverOn</a>;     </div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_block.html#a8fca38ee5cc6098c6f2d8219f61b33cb">  141</a></span>        <a class="code hl_class" href="class_g_ft_1_1_signal.html">Signal&lt;Block*&gt;</a> <a class="code hl_variable" href="class_g_ft_1_1_block.html#a8fca38ee5cc6098c6f2d8219f61b33cb">HoverOff</a>;    </div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_block.html#a364b56258a83062f97e40b1464901aa9">  142</a></span>        <a class="code hl_class" href="class_g_ft_1_1_signal.html">Signal&lt;Block*&gt;</a> <a class="code hl_variable" href="class_g_ft_1_1_block.html#a364b56258a83062f97e40b1464901aa9">FocusOn</a>;     </div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_block.html#ab0b56b6e60a79a389522d554313465d5">  143</a></span>        <a class="code hl_class" href="class_g_ft_1_1_signal.html">Signal&lt;Block*&gt;</a> <a class="code hl_variable" href="class_g_ft_1_1_block.html#ab0b56b6e60a79a389522d554313465d5">FocusOff</a>;    </div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_block.html#a5d4f7076dba4a67c0c4ecf5247e8de5f">  144</a></span>        <a class="code hl_class" href="class_g_ft_1_1_signal.html">Signal&lt; bool &gt;</a> <a class="code hl_variable" href="class_g_ft_1_1_block.html#a5d4f7076dba4a67c0c4ecf5247e8de5f">ViewChanged</a>;      </div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    };</div>
+</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a0549aff184d697abe5f825da0342a779"><div class="ttname"><a href="class_g_ft_1_1_block.html#a0549aff184d697abe5f825da0342a779">GFt::Block::relativePosFrom</a></div><div class="ttdeci">iPoint relativePosFrom(Block *block) const</div><div class="ttdoc">计算相对于指定对象的相对坐标</div><div class="ttdef"><b>定义</b> Block.cpp:145</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a08a37a0e1c1ab0aa05942909a4ad6919"><div class="ttname"><a href="class_g_ft_1_1_block.html#a08a37a0e1c1ab0aa05942909a4ad6919">GFt::Block::isHide</a></div><div class="ttdeci">bool isHide() const</div><div class="ttdoc">获取块当前是否被隐藏</div><div class="ttdef"><b>定义</b> Block.cpp:139</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a100661f60d285f4829e4a6598bfeacf8"><div class="ttname"><a href="class_g_ft_1_1_block.html#a100661f60d285f4829e4a6598bfeacf8">GFt::Block::onKeyRelease</a></div><div class="ttdeci">void onKeyRelease(KeyReleaseEvent *event) override</div><div class="ttdoc">此函数用于处理键盘按键释放事件</div><div class="ttdef"><b>定义</b> Block.cpp:61</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a23f25bcc02a0e94c2f5a4188496b04d0"><div class="ttname"><a href="class_g_ft_1_1_block.html#a23f25bcc02a0e94c2f5a4188496b04d0">GFt::Block::Application</a></div><div class="ttdeci">friend class Application</div><div class="ttdef"><b>定义</b> Block.h:27</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a24840527c64b1cc8fc02013e813d749e"><div class="ttname"><a href="class_g_ft_1_1_block.html#a24840527c64b1cc8fc02013e813d749e">GFt::Block::onMouseButtonRelease</a></div><div class="ttdeci">void onMouseButtonRelease(MouseButtonReleaseEvent *event) override</div><div class="ttdoc">此函数用于处理鼠标按钮释放事件</div><div class="ttdef"><b>定义</b> Block.cpp:57</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a364b56258a83062f97e40b1464901aa9"><div class="ttname"><a href="class_g_ft_1_1_block.html#a364b56258a83062f97e40b1464901aa9">GFt::Block::FocusOn</a></div><div class="ttdeci">Signal&lt; Block * &gt; FocusOn</div><div class="ttdoc">当该对象获得焦点时触发该信号</div><div class="ttdef"><b>定义</b> Block.h:142</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a3e1554d34e6520a7a2c1fa5d3f3ec2c5"><div class="ttname"><a href="class_g_ft_1_1_block.html#a3e1554d34e6520a7a2c1fa5d3f3ec2c5">GFt::Block::setZIndex</a></div><div class="ttdeci">void setZIndex(int zIndex)</div><div class="ttdoc">设置层级</div><div class="ttdef"><b>定义</b> Block.cpp:105</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a478795a68b66001db32edb1544009060"><div class="ttname"><a href="class_g_ft_1_1_block.html#a478795a68b66001db32edb1544009060">GFt::Block::getParent</a></div><div class="ttdeci">Block * getParent() const</div><div class="ttdoc">获取父对象</div><div class="ttdef"><b>定义</b> Block.cpp:143</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a5301d542cb3c85aa8381f19d2efeecca"><div class="ttname"><a href="class_g_ft_1_1_block.html#a5301d542cb3c85aa8381f19d2efeecca">GFt::Block::HoverOn</a></div><div class="ttdeci">Signal&lt; Block * &gt; HoverOn</div><div class="ttdoc">当鼠标悬停该对象时之上时触发该信号</div><div class="ttdef"><b>定义</b> Block.h:140</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a5d4f7076dba4a67c0c4ecf5247e8de5f"><div class="ttname"><a href="class_g_ft_1_1_block.html#a5d4f7076dba4a67c0c4ecf5247e8de5f">GFt::Block::ViewChanged</a></div><div class="ttdeci">Signal&lt; bool &gt; ViewChanged</div><div class="ttdoc">当该对象显示状态变化时触发该信号</div><div class="ttdef"><b>定义</b> Block.h:144</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a5ea62ba84b390e284db100fdf96775a3"><div class="ttname"><a href="class_g_ft_1_1_block.html#a5ea62ba84b390e284db100fdf96775a3">GFt::Block::hide</a></div><div class="ttdeci">void hide()</div><div class="ttdoc">隐藏块对象</div><div class="ttdef"><b>定义</b> Block.cpp:127</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a6134e1d136284b60ce443f5c40033be2"><div class="ttname"><a href="class_g_ft_1_1_block.html#a6134e1d136284b60ce443f5c40033be2">GFt::Block::show</a></div><div class="ttdeci">void show()</div><div class="ttdoc">显示块对象</div><div class="ttdef"><b>定义</b> Block.cpp:133</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a6feeb1a194d653f5513c1ebfb02384fb"><div class="ttname"><a href="class_g_ft_1_1_block.html#a6feeb1a194d653f5513c1ebfb02384fb">GFt::Block::onDraw</a></div><div class="ttdeci">void onDraw(Graphics &amp;g) override</div><div class="ttdoc">此函数用于绘制内容</div><div class="ttdef"><b>定义</b> Block.cpp:50</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a739e089ae53f86757d5c22e8d6d725fa"><div class="ttname"><a href="class_g_ft_1_1_block.html#a739e089ae53f86757d5c22e8d6d725fa">GFt::Block::onMouseButtonPress</a></div><div class="ttdeci">void onMouseButtonPress(MouseButtonPressEvent *event) override</div><div class="ttdoc">此函数用于处理鼠标按钮按下事件</div><div class="ttdef"><b>定义</b> Block.cpp:51</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a899e7c9e34803106fd05b95de18fcc67"><div class="ttname"><a href="class_g_ft_1_1_block.html#a899e7c9e34803106fd05b95de18fcc67">GFt::Block::~Block</a></div><div class="ttdeci">virtual ~Block()</div><div class="ttdef"><b>定义</b> Block.cpp:69</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a8d78022a44847743b9695242d1819aed"><div class="ttname"><a href="class_g_ft_1_1_block.html#a8d78022a44847743b9695242d1819aed">GFt::Block::onMouseWheel</a></div><div class="ttdeci">void onMouseWheel(MouseWheelEvent *event) override</div><div class="ttdoc">此函数用于处理鼠标滚轮事件</div><div class="ttdef"><b>定义</b> Block.cpp:59</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a8fca38ee5cc6098c6f2d8219f61b33cb"><div class="ttname"><a href="class_g_ft_1_1_block.html#a8fca38ee5cc6098c6f2d8219f61b33cb">GFt::Block::HoverOff</a></div><div class="ttdeci">Signal&lt; Block * &gt; HoverOff</div><div class="ttdoc">当鼠标移开该对象时之上时触发该信号</div><div class="ttdef"><b>定义</b> Block.h:141</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_ab0b56b6e60a79a389522d554313465d5"><div class="ttname"><a href="class_g_ft_1_1_block.html#ab0b56b6e60a79a389522d554313465d5">GFt::Block::FocusOff</a></div><div class="ttdeci">Signal&lt; Block * &gt; FocusOff</div><div class="ttdoc">当该对象失去焦点时触发该信号</div><div class="ttdef"><b>定义</b> Block.h:143</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_ab5a954ef438e4694de271b46e746ce56"><div class="ttname"><a href="class_g_ft_1_1_block.html#ab5a954ef438e4694de271b46e746ce56">GFt::Block::getZIndex</a></div><div class="ttdeci">int getZIndex() const</div><div class="ttdoc">获取层级</div><div class="ttdef"><b>定义</b> Block.cpp:142</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_ac47724e32dd61b83bcadc907fc4efabe"><div class="ttname"><a href="class_g_ft_1_1_block.html#ac47724e32dd61b83bcadc907fc4efabe">GFt::Block::setParent</a></div><div class="ttdeci">void setParent(Block *parent)</div><div class="ttdoc">设置父对象</div><div class="ttdef"><b>定义</b> Block.cpp:110</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_ac953fd57cd0fc2ce7820e9db3666dda9"><div class="ttname"><a href="class_g_ft_1_1_block.html#ac953fd57cd0fc2ce7820e9db3666dda9">GFt::Block::absolutePosition</a></div><div class="ttdeci">iPoint absolutePosition() const</div><div class="ttdoc">计算相对于屏幕的绝对坐标</div><div class="ttdef"><b>定义</b> Block.cpp:149</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_ad6c35f17955ab6e87898f88d6f6b9bc4"><div class="ttname"><a href="class_g_ft_1_1_block.html#ad6c35f17955ab6e87898f88d6f6b9bc4">GFt::Block::onTextInput</a></div><div class="ttdeci">void onTextInput(TextInputEvent *event) override</div><div class="ttdoc">此函数用于处理文本输入事件</div><div class="ttdef"><b>定义</b> Block.cpp:62</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_ad9082b218a2ebfadc249eb9469532088"><div class="ttname"><a href="class_g_ft_1_1_block.html#ad9082b218a2ebfadc249eb9469532088">GFt::Block::removeChild</a></div><div class="ttdeci">void removeChild(Block *child)</div><div class="ttdoc">移除子对象</div><div class="ttdef"><b>定义</b> Block.cpp:89</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_ae3c1579b1a248d8f2dc32c599822df70"><div class="ttname"><a href="class_g_ft_1_1_block.html#ae3c1579b1a248d8f2dc32c599822df70">GFt::Block::onKeyPress</a></div><div class="ttdeci">void onKeyPress(KeyPressEvent *event) override</div><div class="ttdoc">此函数用于处理键盘按键按下事件</div><div class="ttdef"><b>定义</b> Block.cpp:60</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_ae57ed348e20dce6134614565612831bb"><div class="ttname"><a href="class_g_ft_1_1_block.html#ae57ed348e20dce6134614565612831bb">GFt::Block::onMouseMove</a></div><div class="ttdeci">void onMouseMove(MouseMoveEvent *event) override</div><div class="ttdoc">此函数用于处理鼠标移动事件</div><div class="ttdef"><b>定义</b> Block.cpp:58</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_aed3aa46411c98699bbcbba44667a8900"><div class="ttname"><a href="class_g_ft_1_1_block.html#aed3aa46411c98699bbcbba44667a8900">GFt::Block::Block</a></div><div class="ttdeci">Block(const iRect &amp;rect, Block *parent=nullptr, int zIndex=0)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> Block.cpp:63</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_afa17ae2b61a7af0ba3530d87e7a6a5d1"><div class="ttname"><a href="class_g_ft_1_1_block.html#afa17ae2b61a7af0ba3530d87e7a6a5d1">GFt::Block::addChild</a></div><div class="ttdeci">void addChild(Block *child)</div><div class="ttdoc">添加子对象</div><div class="ttdef"><b>定义</b> Block.cpp:70</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_event_monitor_html"><div class="ttname"><a href="class_g_ft_1_1_event_monitor.html">GFt::EventMonitor</a></div><div class="ttdoc">事件监视器接口类</div><div class="ttdef"><b>定义</b> EventMonitor.h:145</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a1454812a2eb855681fe43598ff3e1209"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a1454812a2eb855681fe43598ff3e1209">GFt::GraphInterface::GraphInterface</a></div><div class="ttdeci">GraphInterface(iRect rect)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:4</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a99c0544fcbbb56c689fe6e3964b6a55d"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">GFt::GraphInterface::rect</a></div><div class="ttdeci">const iRect &amp; rect() const</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:40</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graphics_html"><div class="ttname"><a href="class_g_ft_1_1_graphics.html">GFt::Graphics</a></div><div class="ttdoc">绘图接口类</div><div class="ttdef"><b>定义</b> Graphics.h:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_key_press_event_html"><div class="ttname"><a href="class_g_ft_1_1_key_press_event.html">GFt::KeyPressEvent</a></div><div class="ttdoc">键盘按键按下事件</div><div class="ttdef"><b>定义</b> Event.h:289</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_key_release_event_html"><div class="ttname"><a href="class_g_ft_1_1_key_release_event.html">GFt::KeyReleaseEvent</a></div><div class="ttdoc">键盘按键弹起事件</div><div class="ttdef"><b>定义</b> Event.h:298</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_mouse_button_press_event_html"><div class="ttname"><a href="class_g_ft_1_1_mouse_button_press_event.html">GFt::MouseButtonPressEvent</a></div><div class="ttdoc">鼠标按钮按下事件</div><div class="ttdef"><b>定义</b> Event.h:307</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_mouse_button_release_event_html"><div class="ttname"><a href="class_g_ft_1_1_mouse_button_release_event.html">GFt::MouseButtonReleaseEvent</a></div><div class="ttdoc">鼠标按钮弹起事件</div><div class="ttdef"><b>定义</b> Event.h:316</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_mouse_move_event_html"><div class="ttname"><a href="class_g_ft_1_1_mouse_move_event.html">GFt::MouseMoveEvent</a></div><div class="ttdoc">鼠标移动事件</div><div class="ttdef"><b>定义</b> Event.h:280</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_mouse_wheel_event_html"><div class="ttname"><a href="class_g_ft_1_1_mouse_wheel_event.html">GFt::MouseWheelEvent</a></div><div class="ttdoc">鼠标滚轮事件</div><div class="ttdef"><b>定义</b> Event.h:266</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_signal_html"><div class="ttname"><a href="class_g_ft_1_1_signal.html">GFt::Signal</a></div><div class="ttdoc">信号-槽机制支持</div><div class="ttdef"><b>定义</b> Signal.hpp:25</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_input_event_html"><div class="ttname"><a href="class_g_ft_1_1_text_input_event.html">GFt::TextInputEvent</a></div><div class="ttdoc">文本输入事件</div><div class="ttdef"><b>定义</b> Event.h:238</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_ga4db4aab9932601699d1d1c63845e79bf"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">GFt::iPoint</a></div><div class="ttdeci">Point&lt; int &gt; iPoint</div><div class="ttdoc">整数型点类别别名</div><div class="ttdef"><b>定义</b> Point.hpp:191</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaabf19a3333049b895935c4ff20d7fded"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a></div><div class="ttdeci">Rect&lt; int &gt; iRect</div><div class="ttdoc">整数型矩形类型</div><div class="ttdef"><b>定义</b> Rect.hpp:176</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>Block.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/PixelMap.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_pixel_map_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">PixelMap.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;GraceFt/Size.hpp&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;GraceFt/Rect.hpp&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_pixel_map.html">   12</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a> {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_pixel_map.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">   13</a></span>        <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_friend" href="class_g_ft_1_1_pixel_map.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">Graphics</a>;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_pixel_map.html#af7f909106d08e36cd50aa58e36f9bf47">   14</a></span>        <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_friend" href="class_g_ft_1_1_pixel_map.html#af7f909106d08e36cd50aa58e36f9bf47">Texture</a>;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keywordtype">void</span>* pixmap_;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaf4ecf8d7ef9d91eb5bf799893c6d72fb">iSize</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ab8422bd0011ad1d9e614474a41a102d0">size</a> = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaf4ecf8d7ef9d91eb5bf799893c6d72fb">iSize</a>());</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>&amp; other);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#a705cd4e7116db9a6f12516e7ae8d9e4b">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>&amp; other);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>(<a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>&amp;&amp; other);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#a705cd4e7116db9a6f12516e7ae8d9e4b">operator=</a>(<a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a>&amp;&amp; other);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#afc42cf5a1f3f56d847bbe2bda20e26c5">~PixelMap</a>();</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#a9a9ddfdb2b75028fd85f660fe6c54c96">clip</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>&amp; rect) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaf4ecf8d7ef9d91eb5bf799893c6d72fb">iSize</a> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ab8422bd0011ad1d9e614474a41a102d0">size</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#a1e68d3d19d87ba0c2e99e0b186d70c6b">setAlpha</a>(<span class="keywordtype">int</span> alpha);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#a200c8e0d1389874dbdba1f6962f1ea3e">saveToFile</a>(<span class="keyword">const</span> std::wstring&amp; filename, <span class="keywordtype">bool</span> withAlpha = <span class="keyword">false</span>) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keyword">static</span> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#aaf68a9d011fec92b7cb2f6e1985839d9">loadFromFile</a>(<span class="keyword">const</span> std::wstring&amp; filename);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keyword">static</span> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">PixelMap</a> <a class="code hl_function" href="class_g_ft_1_1_pixel_map.html#a7f8361f9760503921fc8aefb07c128f5">loadFromWindow</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>&amp; rect);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    };</div>
+</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_a1e68d3d19d87ba0c2e99e0b186d70c6b"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#a1e68d3d19d87ba0c2e99e0b186d70c6b">GFt::PixelMap::setAlpha</a></div><div class="ttdeci">void setAlpha(int alpha)</div><div class="ttdoc">为位图的每个像素统一设置Alpha通道</div><div class="ttdef"><b>定义</b> PixelMap.cpp:55</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_a200c8e0d1389874dbdba1f6962f1ea3e"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#a200c8e0d1389874dbdba1f6962f1ea3e">GFt::PixelMap::saveToFile</a></div><div class="ttdeci">void saveToFile(const std::wstring &amp;filename, bool withAlpha=false) const</div><div class="ttdoc">将位图保存到文件</div><div class="ttdef"><b>定义</b> PixelMap.cpp:58</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_a705cd4e7116db9a6f12516e7ae8d9e4b"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#a705cd4e7116db9a6f12516e7ae8d9e4b">GFt::PixelMap::operator=</a></div><div class="ttdeci">PixelMap &amp; operator=(const PixelMap &amp;other)</div><div class="ttdef"><b>定义</b> PixelMap.cpp:22</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_a7f8361f9760503921fc8aefb07c128f5"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#a7f8361f9760503921fc8aefb07c128f5">GFt::PixelMap::loadFromWindow</a></div><div class="ttdeci">static PixelMap loadFromWindow(const iRect &amp;rect)</div><div class="ttdoc">从窗口中加载位图</div><div class="ttdef"><b>定义</b> PixelMap.cpp:79</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_a9a9ddfdb2b75028fd85f660fe6c54c96"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#a9a9ddfdb2b75028fd85f660fe6c54c96">GFt::PixelMap::clip</a></div><div class="ttdeci">PixelMap clip(const iRect &amp;rect) const</div><div class="ttdoc">从当前位图中裁剪出一个新的位图</div><div class="ttdef"><b>定义</b> PixelMap.cpp:47</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_aaf68a9d011fec92b7cb2f6e1985839d9"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#aaf68a9d011fec92b7cb2f6e1985839d9">GFt::PixelMap::loadFromFile</a></div><div class="ttdeci">static PixelMap loadFromFile(const std::wstring &amp;filename)</div><div class="ttdoc">加载位图文件</div><div class="ttdef"><b>定义</b> PixelMap.cpp:63</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_ab8422bd0011ad1d9e614474a41a102d0"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#ab8422bd0011ad1d9e614474a41a102d0">GFt::PixelMap::size</a></div><div class="ttdeci">iSize size() const</div><div class="ttdoc">获取位图大小</div><div class="ttdef"><b>定义</b> PixelMap.cpp:52</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_ae5cfe0c0e0b06d536d5814bd1ff4818f"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">GFt::PixelMap::Graphics</a></div><div class="ttdeci">friend class Graphics</div><div class="ttdef"><b>定义</b> PixelMap.h:13</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_ae9a4c7efead42232cbd054b98a3bdc9a"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#ae9a4c7efead42232cbd054b98a3bdc9a">GFt::PixelMap::PixelMap</a></div><div class="ttdeci">PixelMap(const iSize &amp;size=iSize())</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> PixelMap.cpp:10</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_af7f909106d08e36cd50aa58e36f9bf47"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#af7f909106d08e36cd50aa58e36f9bf47">GFt::PixelMap::Texture</a></div><div class="ttdeci">friend class Texture</div><div class="ttdef"><b>定义</b> PixelMap.h:14</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_pixel_map_html_afc42cf5a1f3f56d847bbe2bda20e26c5"><div class="ttname"><a href="class_g_ft_1_1_pixel_map.html#afc42cf5a1f3f56d847bbe2bda20e26c5">GFt::PixelMap::~PixelMap</a></div><div class="ttdeci">~PixelMap()</div><div class="ttdef"><b>定义</b> PixelMap.cpp:42</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaabf19a3333049b895935c4ff20d7fded"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a></div><div class="ttdeci">Rect&lt; int &gt; iRect</div><div class="ttdoc">整数型矩形类型</div><div class="ttdef"><b>定义</b> Rect.hpp:176</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaf4ecf8d7ef9d91eb5bf799893c6d72fb"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaf4ecf8d7ef9d91eb5bf799893c6d72fb">GFt::iSize</a></div><div class="ttdeci">Size&lt; int &gt; iSize</div><div class="ttdoc">整数型尺寸</div><div class="ttdef"><b>定义</b> Size.hpp:164</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>PixelMap.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

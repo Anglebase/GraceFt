@@ -1,0 +1,985 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: GFt::Block类 参考</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_g_ft_1_1_block.html','','class_g_ft_1_1_block-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">GFt::Block类 参考<div class="ingroups"><a class="el" href="group___xE5_x9F_xBA_xE7_xA1_x80_u_i_xE5_xB0_x81_xE8_xA3_x85_xE5_xBA_x93.html">基础UI封装库</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>块对象  
+ <a href="#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_block_8h_source.html">Block.h</a>&gt;</code></p>
+<div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>类 GFt::Block 继承关系图:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+ <div class="center">
+  <img src="class_g_ft_1_1_block.png" usemap="#GFt_3A_3ABlock_map" alt=""/>
+  <map id="GFt_3A_3ABlock_map" name="GFt_3A_3ABlock_map">
+<area href="class_g_ft_1_1_graph_interface.html" title="图形绘制接口" alt="GFt::GraphInterface" shape="rect" coords="0,168,231,192"/>
+<area href="class_g_ft_1_1_event_monitor.html" title="事件监视器接口类" alt="GFt::EventMonitor" shape="rect" coords="964,168,1195,192"/>
+<area href="class_g_ft_1_1_mouse_event_monitor.html" title="鼠标事件监视器接口类" alt="GFt::MouseEventMonitor" shape="rect" coords="361,112,592,136"/>
+<area href="class_g_ft_1_1_keyboard_event_monitor.html" title="键盘事件监视器接口类" alt="GFt::KeyboardEventMonitor" shape="rect" coords="964,112,1195,136"/>
+<area href="class_g_ft_1_1_text_input_event_monitor.html" title="文本输入事件监视器接口类" alt="GFt::TextInputEventMonitor" shape="rect" coords="1205,112,1436,136"/>
+<area href="class_g_ft_1_1_mouse_button_event_monitor.html" title="鼠标按钮事件监视器接口类" alt="GFt::MouseButtonEventMonitor" shape="rect" coords="120,56,351,80"/>
+<area href="class_g_ft_1_1_mouse_move_event_monitor.html" title="鼠标移动事件监视器接口类" alt="GFt::MouseMoveEventMonitor" shape="rect" coords="361,56,592,80"/>
+<area href="class_g_ft_1_1_mouse_wheel_event_monitor.html" title="鼠标滚轮事件监视器接口类" alt="GFt::MouseWheelEventMonitor" shape="rect" coords="602,56,833,80"/>
+<area href="class_g_ft_1_1_key_press_event_monitor.html" title="键盘按下事件监视器接口类" alt="GFt::KeyPressEventMonitor" shape="rect" coords="843,56,1074,80"/>
+<area href="class_g_ft_1_1_key_release_event_monitor.html" title="键盘释放事件监视器接口类" alt="GFt::KeyReleaseEventMonitor" shape="rect" coords="1084,56,1315,80"/>
+<area href="class_g_ft_1_1_mouse_button_press_event_monitor.html" title="鼠标按钮按下事件监视器接口类" alt="GFt::MouseButtonPressEventMonitor" shape="rect" coords="0,0,231,24"/>
+<area href="class_g_ft_1_1_mouse_button_release_event_monitor.html" title="鼠标按钮释放事件监视器接口类" alt="GFt::MouseButtonReleaseEventMonitor" shape="rect" coords="241,0,472,24"/>
+<area href="class_g_ft_1_1_column_layout.html" title="列布局类" alt="GFt::ColumnLayout" shape="rect" coords="723,280,954,304"/>
+<area href="class_g_ft_1_1_grid_layout.html" title="网格布局类" alt="GFt::GridLayout" shape="rect" coords="723,336,954,360"/>
+<area href="class_g_ft_1_1_row_layout.html" title="行布局类" alt="GFt::RowLayout" shape="rect" coords="723,392,954,416"/>
+<area href="class_g_ft_1_1_widget_1_1_button.html" title="按钮控件" alt="GFt::Widget::Button" shape="rect" coords="723,448,954,472"/>
+<area href="class_g_ft_1_1_widget_1_1_check_box.html" title="复选框" alt="GFt::Widget::CheckBox" shape="rect" coords="723,504,954,528"/>
+<area href="class_g_ft_1_1_widget_1_1_h_scroll_bar.html" title="水平滚动条" alt="GFt::Widget::HScrollBar" shape="rect" coords="723,560,954,584"/>
+<area href="class_g_ft_1_1_widget_1_1_h_slider.html" title="水平滑动条" alt="GFt::Widget::HSlider" shape="rect" coords="723,616,954,640"/>
+<area href="class_g_ft_1_1_widget_1_1_input_box.html" alt="GFt::Widget::InputBox" shape="rect" coords="723,672,954,696"/>
+<area href="class_g_ft_1_1_widget_1_1_label.html" title="文本标签控件" alt="GFt::Widget::Label" shape="rect" coords="723,728,954,752"/>
+<area href="class_g_ft_1_1_widget_1_1_main_window.html" title="主窗口" alt="GFt::Widget::MainWindow" shape="rect" coords="723,784,954,808"/>
+<area href="class_g_ft_1_1_widget_1_1_radio_box.html" title="单选框" alt="GFt::Widget::RadioBox" shape="rect" coords="723,840,954,864"/>
+<area href="class_g_ft_1_1_widget_1_1_v_scroll_bar.html" title="垂直滚动条" alt="GFt::Widget::VScrollBar" shape="rect" coords="723,896,954,920"/>
+<area href="class_g_ft_1_1_widget_1_1_v_slider.html" title="垂直滑动条" alt="GFt::Widget::VSlider" shape="rect" coords="723,952,954,976"/>
+<area href="class_g_ft_1_1_window.html" title="全局窗口对象" alt="GFt::Window" shape="rect" coords="723,1008,954,1032"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aed3aa46411c98699bbcbba44667a8900" id="r_aed3aa46411c98699bbcbba44667a8900"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed3aa46411c98699bbcbba44667a8900">Block</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> &amp;<a class="el" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>, <a class="el" href="class_g_ft_1_1_block.html">Block</a> *parent=nullptr, int zIndex=0)</td></tr>
+<tr class="memdesc:aed3aa46411c98699bbcbba44667a8900"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造函数  <br /></td></tr>
+<tr class="memitem:a899e7c9e34803106fd05b95de18fcc67" id="r_a899e7c9e34803106fd05b95de18fcc67"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a899e7c9e34803106fd05b95de18fcc67">~Block</a> ()</td></tr>
+<tr class="memitem:ac953fd57cd0fc2ce7820e9db3666dda9" id="r_ac953fd57cd0fc2ce7820e9db3666dda9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac953fd57cd0fc2ce7820e9db3666dda9">absolutePosition</a> () const</td></tr>
+<tr class="memdesc:ac953fd57cd0fc2ce7820e9db3666dda9"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算相对于屏幕的绝对坐标  <br /></td></tr>
+<tr class="memitem:afa17ae2b61a7af0ba3530d87e7a6a5d1" id="r_afa17ae2b61a7af0ba3530d87e7a6a5d1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa17ae2b61a7af0ba3530d87e7a6a5d1">addChild</a> (<a class="el" href="class_g_ft_1_1_block.html">Block</a> *child)</td></tr>
+<tr class="memdesc:afa17ae2b61a7af0ba3530d87e7a6a5d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">添加子对象  <br /></td></tr>
+<tr class="memitem:a478795a68b66001db32edb1544009060" id="r_a478795a68b66001db32edb1544009060"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_block.html">Block</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a478795a68b66001db32edb1544009060">getParent</a> () const</td></tr>
+<tr class="memdesc:a478795a68b66001db32edb1544009060"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取父对象  <br /></td></tr>
+<tr class="memitem:ab5a954ef438e4694de271b46e746ce56" id="r_ab5a954ef438e4694de271b46e746ce56"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5a954ef438e4694de271b46e746ce56">getZIndex</a> () const</td></tr>
+<tr class="memdesc:ab5a954ef438e4694de271b46e746ce56"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取层级  <br /></td></tr>
+<tr class="memitem:a5ea62ba84b390e284db100fdf96775a3" id="r_a5ea62ba84b390e284db100fdf96775a3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ea62ba84b390e284db100fdf96775a3">hide</a> ()</td></tr>
+<tr class="memdesc:a5ea62ba84b390e284db100fdf96775a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">隐藏块对象  <br /></td></tr>
+<tr class="memitem:a08a37a0e1c1ab0aa05942909a4ad6919" id="r_a08a37a0e1c1ab0aa05942909a4ad6919"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08a37a0e1c1ab0aa05942909a4ad6919">isHide</a> () const</td></tr>
+<tr class="memdesc:a08a37a0e1c1ab0aa05942909a4ad6919"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取块当前是否被隐藏  <br /></td></tr>
+<tr class="memitem:a0549aff184d697abe5f825da0342a779" id="r_a0549aff184d697abe5f825da0342a779"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0549aff184d697abe5f825da0342a779">relativePosFrom</a> (<a class="el" href="class_g_ft_1_1_block.html">Block</a> *block) const</td></tr>
+<tr class="memdesc:a0549aff184d697abe5f825da0342a779"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算相对于指定对象的相对坐标  <br /></td></tr>
+<tr class="memitem:ad9082b218a2ebfadc249eb9469532088" id="r_ad9082b218a2ebfadc249eb9469532088"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9082b218a2ebfadc249eb9469532088">removeChild</a> (<a class="el" href="class_g_ft_1_1_block.html">Block</a> *child)</td></tr>
+<tr class="memdesc:ad9082b218a2ebfadc249eb9469532088"><td class="mdescLeft">&#160;</td><td class="mdescRight">移除子对象  <br /></td></tr>
+<tr class="memitem:ac47724e32dd61b83bcadc907fc4efabe" id="r_ac47724e32dd61b83bcadc907fc4efabe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac47724e32dd61b83bcadc907fc4efabe">setParent</a> (<a class="el" href="class_g_ft_1_1_block.html">Block</a> *parent)</td></tr>
+<tr class="memdesc:ac47724e32dd61b83bcadc907fc4efabe"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置父对象  <br /></td></tr>
+<tr class="memitem:a3e1554d34e6520a7a2c1fa5d3f3ec2c5" id="r_a3e1554d34e6520a7a2c1fa5d3f3ec2c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e1554d34e6520a7a2c1fa5d3f3ec2c5">setZIndex</a> (int zIndex)</td></tr>
+<tr class="memdesc:a3e1554d34e6520a7a2c1fa5d3f3ec2c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置层级  <br /></td></tr>
+<tr class="memitem:a6134e1d136284b60ce443f5c40033be2" id="r_a6134e1d136284b60ce443f5c40033be2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6134e1d136284b60ce443f5c40033be2">show</a> ()</td></tr>
+<tr class="memdesc:a6134e1d136284b60ce443f5c40033be2"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示块对象  <br /></td></tr>
+<tr class="inherit_header pub_methods_class_g_ft_1_1_graph_interface"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_class_g_ft_1_1_graph_interface')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public 成员函数 继承自 <a class="el" href="class_g_ft_1_1_graph_interface.html">GFt::GraphInterface</a></td></tr>
+<tr class="memitem:a1454812a2eb855681fe43598ff3e1209 inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_a1454812a2eb855681fe43598ff3e1209"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#a1454812a2eb855681fe43598ff3e1209">GraphInterface</a> (<a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> <a class="el" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>)</td></tr>
+<tr class="memdesc:a1454812a2eb855681fe43598ff3e1209 inherit pub_methods_class_g_ft_1_1_graph_interface"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造函数  <br /></td></tr>
+<tr class="memitem:a095e9ff0d0a11908b8a48dce7a4b8dbb inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_a095e9ff0d0a11908b8a48dce7a4b8dbb"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#a095e9ff0d0a11908b8a48dce7a4b8dbb">~GraphInterface</a> ()</td></tr>
+<tr class="memitem:a99c0544fcbbb56c689fe6e3964b6a55d inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_a99c0544fcbbb56c689fe6e3964b6a55d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a> () const</td></tr>
+<tr class="memitem:a37f431ba4ac0484c97b73dd31ee31cc7 inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_a37f431ba4ac0484c97b73dd31ee31cc7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#a37f431ba4ac0484c97b73dd31ee31cc7">setHeight</a> (int height)</td></tr>
+<tr class="memitem:abce31b944e567a0ca91e638e7924cd48 inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_abce31b944e567a0ca91e638e7924cd48"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#abce31b944e567a0ca91e638e7924cd48">setPosition</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a> &amp;pos)</td></tr>
+<tr class="memitem:aace4bf965979812ca5814a983085d74d inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_aace4bf965979812ca5814a983085d74d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#aace4bf965979812ca5814a983085d74d">setRect</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> &amp;<a class="el" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>)</td></tr>
+<tr class="memitem:a955b88aaaf2a49bdea685be52a02cc97 inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_a955b88aaaf2a49bdea685be52a02cc97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#a955b88aaaf2a49bdea685be52a02cc97">setSize</a> (const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaf4ecf8d7ef9d91eb5bf799893c6d72fb">iSize</a> &amp;<a class="el" href="namespace_g_ft.html#a3e5158a7f92d9d8abcdb9c4bcd7c3d82">size</a>)</td></tr>
+<tr class="memitem:afe993d73d9127f1df89248b59e35b359 inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_afe993d73d9127f1df89248b59e35b359"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#afe993d73d9127f1df89248b59e35b359">setWidth</a> (int width)</td></tr>
+<tr class="memitem:a339ed1cf5fb29f5776d7af952f1f114d inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_a339ed1cf5fb29f5776d7af952f1f114d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#a339ed1cf5fb29f5776d7af952f1f114d">setX</a> (int x)</td></tr>
+<tr class="memitem:a3715ba7bf7af8c682de37c4c6b45fac7 inherit pub_methods_class_g_ft_1_1_graph_interface" id="r_a3715ba7bf7af8c682de37c4c6b45fac7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#a3715ba7bf7af8c682de37c4c6b45fac7">setY</a> (int y)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:ab0b56b6e60a79a389522d554313465d5" id="r_ab0b56b6e60a79a389522d554313465d5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; <a class="el" href="class_g_ft_1_1_block.html">Block</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0b56b6e60a79a389522d554313465d5">FocusOff</a></td></tr>
+<tr class="memdesc:ab0b56b6e60a79a389522d554313465d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">当该对象失去焦点时触发该信号  <br /></td></tr>
+<tr class="memitem:a364b56258a83062f97e40b1464901aa9" id="r_a364b56258a83062f97e40b1464901aa9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; <a class="el" href="class_g_ft_1_1_block.html">Block</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a364b56258a83062f97e40b1464901aa9">FocusOn</a></td></tr>
+<tr class="memdesc:a364b56258a83062f97e40b1464901aa9"><td class="mdescLeft">&#160;</td><td class="mdescRight">当该对象获得焦点时触发该信号  <br /></td></tr>
+<tr class="memitem:a8fca38ee5cc6098c6f2d8219f61b33cb" id="r_a8fca38ee5cc6098c6f2d8219f61b33cb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; <a class="el" href="class_g_ft_1_1_block.html">Block</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fca38ee5cc6098c6f2d8219f61b33cb">HoverOff</a></td></tr>
+<tr class="memdesc:a8fca38ee5cc6098c6f2d8219f61b33cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">当鼠标移开该对象时之上时触发该信号  <br /></td></tr>
+<tr class="memitem:a5301d542cb3c85aa8381f19d2efeecca" id="r_a5301d542cb3c85aa8381f19d2efeecca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; <a class="el" href="class_g_ft_1_1_block.html">Block</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5301d542cb3c85aa8381f19d2efeecca">HoverOn</a></td></tr>
+<tr class="memdesc:a5301d542cb3c85aa8381f19d2efeecca"><td class="mdescLeft">&#160;</td><td class="mdescRight">当鼠标悬停该对象时之上时触发该信号  <br /></td></tr>
+<tr class="memitem:a5d4f7076dba4a67c0c4ecf5247e8de5f" id="r_a5d4f7076dba4a67c0c4ecf5247e8de5f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d4f7076dba4a67c0c4ecf5247e8de5f">ViewChanged</a></td></tr>
+<tr class="memdesc:a5d4f7076dba4a67c0c4ecf5247e8de5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">当该对象显示状态变化时触发该信号  <br /></td></tr>
+<tr class="inherit_header pub_attribs_class_g_ft_1_1_graph_interface"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_attribs_class_g_ft_1_1_graph_interface')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public 属性 继承自 <a class="el" href="class_g_ft_1_1_graph_interface.html">GFt::GraphInterface</a></td></tr>
+<tr class="memitem:a75e774a2c87f5e8e669cf8181d2341dc inherit pub_attribs_class_g_ft_1_1_graph_interface" id="r_a75e774a2c87f5e8e669cf8181d2341dc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a> &amp; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#a75e774a2c87f5e8e669cf8181d2341dc">onPositionChanged</a></td></tr>
+<tr class="memitem:af23ee5c24fe6d905884dac538ed4c501 inherit pub_attribs_class_g_ft_1_1_graph_interface" id="r_af23ee5c24fe6d905884dac538ed4c501"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaf4ecf8d7ef9d91eb5bf799893c6d72fb">iSize</a> &amp; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_g_ft_1_1_graph_interface.html#af23ee5c24fe6d905884dac538ed4c501">onSizeChanged</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a6feeb1a194d653f5513c1ebfb02384fb" id="r_a6feeb1a194d653f5513c1ebfb02384fb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6feeb1a194d653f5513c1ebfb02384fb">onDraw</a> (<a class="el" href="class_g_ft_1_1_graphics.html">Graphics</a> &amp;g) override</td></tr>
+<tr class="memdesc:a6feeb1a194d653f5513c1ebfb02384fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">此函数用于绘制内容  <br /></td></tr>
+<tr class="memitem:ae3c1579b1a248d8f2dc32c599822df70" id="r_ae3c1579b1a248d8f2dc32c599822df70"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3c1579b1a248d8f2dc32c599822df70">onKeyPress</a> (<a class="el" href="class_g_ft_1_1_key_press_event.html">KeyPressEvent</a> *event) override</td></tr>
+<tr class="memdesc:ae3c1579b1a248d8f2dc32c599822df70"><td class="mdescLeft">&#160;</td><td class="mdescRight">此函数用于处理键盘按键按下事件  <br /></td></tr>
+<tr class="memitem:a100661f60d285f4829e4a6598bfeacf8" id="r_a100661f60d285f4829e4a6598bfeacf8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a100661f60d285f4829e4a6598bfeacf8">onKeyRelease</a> (<a class="el" href="class_g_ft_1_1_key_release_event.html">KeyReleaseEvent</a> *event) override</td></tr>
+<tr class="memdesc:a100661f60d285f4829e4a6598bfeacf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">此函数用于处理键盘按键释放事件  <br /></td></tr>
+<tr class="memitem:a739e089ae53f86757d5c22e8d6d725fa" id="r_a739e089ae53f86757d5c22e8d6d725fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a739e089ae53f86757d5c22e8d6d725fa">onMouseButtonPress</a> (<a class="el" href="class_g_ft_1_1_mouse_button_press_event.html">MouseButtonPressEvent</a> *event) override</td></tr>
+<tr class="memdesc:a739e089ae53f86757d5c22e8d6d725fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">此函数用于处理鼠标按钮按下事件  <br /></td></tr>
+<tr class="memitem:a24840527c64b1cc8fc02013e813d749e" id="r_a24840527c64b1cc8fc02013e813d749e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24840527c64b1cc8fc02013e813d749e">onMouseButtonRelease</a> (<a class="el" href="class_g_ft_1_1_mouse_button_release_event.html">MouseButtonReleaseEvent</a> *event) override</td></tr>
+<tr class="memdesc:a24840527c64b1cc8fc02013e813d749e"><td class="mdescLeft">&#160;</td><td class="mdescRight">此函数用于处理鼠标按钮释放事件  <br /></td></tr>
+<tr class="memitem:ae57ed348e20dce6134614565612831bb" id="r_ae57ed348e20dce6134614565612831bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae57ed348e20dce6134614565612831bb">onMouseMove</a> (<a class="el" href="class_g_ft_1_1_mouse_move_event.html">MouseMoveEvent</a> *event) override</td></tr>
+<tr class="memdesc:ae57ed348e20dce6134614565612831bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">此函数用于处理鼠标移动事件  <br /></td></tr>
+<tr class="memitem:a8d78022a44847743b9695242d1819aed" id="r_a8d78022a44847743b9695242d1819aed"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d78022a44847743b9695242d1819aed">onMouseWheel</a> (<a class="el" href="class_g_ft_1_1_mouse_wheel_event.html">MouseWheelEvent</a> *event) override</td></tr>
+<tr class="memdesc:a8d78022a44847743b9695242d1819aed"><td class="mdescLeft">&#160;</td><td class="mdescRight">此函数用于处理鼠标滚轮事件  <br /></td></tr>
+<tr class="memitem:ad6c35f17955ab6e87898f88d6f6b9bc4" id="r_ad6c35f17955ab6e87898f88d6f6b9bc4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6c35f17955ab6e87898f88d6f6b9bc4">onTextInput</a> (<a class="el" href="class_g_ft_1_1_text_input_event.html">TextInputEvent</a> *event) override</td></tr>
+<tr class="memdesc:ad6c35f17955ab6e87898f88d6f6b9bc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">此函数用于处理文本输入事件  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a23f25bcc02a0e94c2f5a4188496b04d0" id="r_a23f25bcc02a0e94c2f5a4188496b04d0"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23f25bcc02a0e94c2f5a4188496b04d0">Application</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
+<div class="textblock"><p>块对象 </p>
+<p>块对象是UI的基本构件, 它提供了对象嵌入UI的基础设施 它掌管了整个UI的对象树, 管理事件的分发、传递和处理, 同时也负责视图重绘 </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
+<a id="aed3aa46411c98699bbcbba44667a8900" name="aed3aa46411c98699bbcbba44667a8900"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed3aa46411c98699bbcbba44667a8900">&#9670;&#160;</a></span>Block()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">GFt::Block::Block </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rect</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_block.html">Block</a> *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>zIndex</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>构造函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rect</td><td>所在区域 </td></tr>
+    <tr><td class="paramname">parent</td><td>父对象 </td></tr>
+    <tr><td class="paramname">zIndex</td><td>层级</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>层级用于决定绘制事件的先后顺序和事件传递的优先级 </p>
+
+</div>
+</div>
+<a id="a899e7c9e34803106fd05b95de18fcc67" name="a899e7c9e34803106fd05b95de18fcc67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a899e7c9e34803106fd05b95de18fcc67">&#9670;&#160;</a></span>~Block()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">GFt::Block::~Block </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
+<a id="ac953fd57cd0fc2ce7820e9db3666dda9" name="ac953fd57cd0fc2ce7820e9db3666dda9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac953fd57cd0fc2ce7820e9db3666dda9">&#9670;&#160;</a></span>absolutePosition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a> GFt::Block::absolutePosition </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>计算相对于屏幕的绝对坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>绝对坐标 </dd></dl>
+
+</div>
+</div>
+<a id="afa17ae2b61a7af0ba3530d87e7a6a5d1" name="afa17ae2b61a7af0ba3530d87e7a6a5d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa17ae2b61a7af0ba3530d87e7a6a5d1">&#9670;&#160;</a></span>addChild()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::addChild </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_block.html">Block</a> *</td>          <td class="paramname"><span class="paramname"><em>child</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>添加子对象 </p>
+<dl class="section note"><dt>注解</dt><dd>如果子类为Layout的子类，且希望更新布局，则应当调用子类的 addItem() 方法添加子对象，否则将不会引发布局更新 </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">child</td><td>子对象 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="class_g_ft_1_1_row_layout.html#a9422c2a31cb4dbe3602863e83124a8c9" title="添加参与布局的块对象">RowLayout::addItem()</a> <a class="el" href="class_g_ft_1_1_column_layout.html#a67109af66b99f89ecfa87c330445fdd2" title="添加参与布局的块对象">ColumnLayout::addItem()</a> <a class="el" href="class_g_ft_1_1_grid_layout.html#a7988865493408a9deb7e9e2c3a80ce2c" title="添加子布局块">GridLayout::addItem()</a> </dd></dl>
+
+</div>
+</div>
+<a id="a478795a68b66001db32edb1544009060" name="a478795a68b66001db32edb1544009060"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a478795a68b66001db32edb1544009060">&#9670;&#160;</a></span>getParent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_block.html">Block</a> * GFt::Block::getParent </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>获取父对象 </p>
+<dl class="section return"><dt>返回</dt><dd>父对象 </dd></dl>
+
+</div>
+</div>
+<a id="ab5a954ef438e4694de271b46e746ce56" name="ab5a954ef438e4694de271b46e746ce56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5a954ef438e4694de271b46e746ce56">&#9670;&#160;</a></span>getZIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GFt::Block::getZIndex </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>获取层级 </p>
+<dl class="section return"><dt>返回</dt><dd>层级 </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="#a3e1554d34e6520a7a2c1fa5d3f3ec2c5" title="设置层级">setZIndex</a> </dd></dl>
+
+</div>
+</div>
+<a id="a5ea62ba84b390e284db100fdf96775a3" name="a5ea62ba84b390e284db100fdf96775a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ea62ba84b390e284db100fdf96775a3">&#9670;&#160;</a></span>hide()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::hide </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>隐藏块对象 </p>
+<p>此操作影响当前对象及其所有子对象，被隐藏的对象将不会被触发任何事件 </p>
+
+</div>
+</div>
+<a id="a08a37a0e1c1ab0aa05942909a4ad6919" name="a08a37a0e1c1ab0aa05942909a4ad6919"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08a37a0e1c1ab0aa05942909a4ad6919">&#9670;&#160;</a></span>isHide()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GFt::Block::isHide </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>获取块当前是否被隐藏 </p>
+<dl class="section return"><dt>返回</dt><dd>是否被隐藏 </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="#a5ea62ba84b390e284db100fdf96775a3" title="隐藏块对象">hide()</a> <a class="el" href="#a6134e1d136284b60ce443f5c40033be2" title="显示块对象">show()</a> </dd></dl>
+
+</div>
+</div>
+<a id="a6feeb1a194d653f5513c1ebfb02384fb" name="a6feeb1a194d653f5513c1ebfb02384fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6feeb1a194d653f5513c1ebfb02384fb">&#9670;&#160;</a></span>onDraw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::onDraw </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_graphics.html">Graphics</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>g</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>此函数用于绘制内容 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">g</td><td>绘图设备对象</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>此函数会在每一帧绘制时被调用, 用于绘制内容 </p><dl class="section note"><dt>注解</dt><dd>若启用了裁剪优化，且此对象所在位置不与父对象的区域存在交集, 则此函数不会被调用</dd>
+<dd>
+由于此函数会在每帧渲染时调用，因而应尽量避免过多的计算、创建和销毁临时对象，以提高效率。 </dd>
+<dd>
+渲染帧时长(可通过 <a class="el" href="class_g_ft_1_1_application.html#a259c6844da432c0320e0598584aa91e7" title="获取渲染帧时长">Application::getRenderTime()</a> 获取)最好控制在16ms以内，否则会引发较为明显的卡顿 </dd></dl>
+
+<p>实现了 <a class="el" href="class_g_ft_1_1_graph_interface.html#af14696839f56ecd35ace458fe226578c">GFt::GraphInterface</a>.</p>
+
+<p>被 <a class="el" href="class_g_ft_1_1_column_layout.html#aea28d2d70d1d5ee608909cb78b59f5be">GFt::ColumnLayout</a>, <a class="el" href="class_g_ft_1_1_grid_layout.html#a72c51ca3b6d213031568f17938878958">GFt::GridLayout</a>, <a class="el" href="class_g_ft_1_1_row_layout.html#aab2d895f15fd5905886e86e8c151467d">GFt::RowLayout</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_button.html#a6465cac42ed8a8c3d735c90c3e3ec7c7">GFt::Widget::Button</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_check_box.html#a496751577c349dbb91ea20fab7d94920">GFt::Widget::CheckBox</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_h_scroll_bar.html#a06b4c6de73687afe878863af2a01dbaf">GFt::Widget::HScrollBar</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_h_slider.html#ad1db3c5914a9743a85c612d7bd03864f">GFt::Widget::HSlider</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_input_box.html#a9e5886cabcf9e1e2a39a685a4ff29c55">GFt::Widget::InputBox</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_label.html#a533a048e6d696c10e1e425b2879656e0">GFt::Widget::Label</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_radio_box.html#a4824979f2080b51ca544f788b495d99d">GFt::Widget::RadioBox</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_v_scroll_bar.html#ad77bc6d18f6cf271468fb143535afa85">GFt::Widget::VScrollBar</a> , 以及 <a class="el" href="class_g_ft_1_1_widget_1_1_v_slider.html#a25c96f305b037e01196c7848e03a1a56">GFt::Widget::VSlider</a> 重载.</p>
+
+</div>
+</div>
+<a id="ae3c1579b1a248d8f2dc32c599822df70" name="ae3c1579b1a248d8f2dc32c599822df70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3c1579b1a248d8f2dc32c599822df70">&#9670;&#160;</a></span>onKeyPress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::onKeyPress </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_key_press_event.html">KeyPressEvent</a> *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>此函数用于处理键盘按键按下事件 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>键盘按键按下事件 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>键盘处理函数会依据当前焦点块进行事件的捕获决断, 并将事件传递给相应的对象进行处理 </dd>
+<dd>
+具体的决断逻辑为：从当前焦点块开始，调用其事件处理函数，之后若冒泡行为未被阻止， 则再向上冒泡(即向父对象传递事件)，直到根节点。 <div class="image">
+<object type="image/svg+xml" data="handlekey.svg" style="pointer-events: none;"></object>
+<div class="caption">
+键盘事件处理示意图</div></div>
+ </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="class_g_ft_1_1_block_focus_manager.html" title="焦点块管理器，用于管理当前焦点块">BlockFocusManager</a> </dd></dl>
+
+<p>实现了 <a class="el" href="class_g_ft_1_1_key_press_event_monitor.html#a9c40b0145f33d7f1805cdde76883620f">GFt::KeyPressEventMonitor</a>.</p>
+
+</div>
+</div>
+<a id="a100661f60d285f4829e4a6598bfeacf8" name="a100661f60d285f4829e4a6598bfeacf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a100661f60d285f4829e4a6598bfeacf8">&#9670;&#160;</a></span>onKeyRelease()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::onKeyRelease </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_key_release_event.html">KeyReleaseEvent</a> *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>此函数用于处理键盘按键释放事件 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>键盘按键释放事件 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="#ae3c1579b1a248d8f2dc32c599822df70" title="此函数用于处理键盘按键按下事件">onKeyPress</a> </dd></dl>
+
+<p>实现了 <a class="el" href="class_g_ft_1_1_key_release_event_monitor.html#a061b1af60338266557534653c362862b">GFt::KeyReleaseEventMonitor</a>.</p>
+
+</div>
+</div>
+<a id="a739e089ae53f86757d5c22e8d6d725fa" name="a739e089ae53f86757d5c22e8d6d725fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a739e089ae53f86757d5c22e8d6d725fa">&#9670;&#160;</a></span>onMouseButtonPress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::onMouseButtonPress </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_mouse_button_press_event.html">MouseButtonPressEvent</a> *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>此函数用于处理鼠标按钮按下事件 </p>
+<p>此函数存在默认行为：当此对象被点击时捕获焦点 </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>鼠标按钮按下事件 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>鼠标处理函数会依据鼠标位置进行事件的捕获决断, 并将事件传递给相应的对象进行处理 </dd>
+<dd>
+具体的决断逻辑为：从根节点开始，查找首个满足鼠标位置在其区域内的对象，以该对象 为根节点再次重复此操作，直到某个对象不存在满足条件的子对象，则将事件传递给该对 象进行处理。该对象处理后若冒泡行为未被阻止，则再向上冒泡(即向父对象传递事件)， 直到根节点。 <div class="image">
+<object type="image/svg+xml" data="handlemouse.svg" style="pointer-events: none;"></object>
+<div class="caption">
+鼠标事件处理示意图</div></div>
+ </dd></dl>
+
+<p>实现了 <a class="el" href="class_g_ft_1_1_mouse_button_press_event_monitor.html#ac4c0b820576692c439aaff1e1fec9156">GFt::MouseButtonPressEventMonitor</a>.</p>
+
+<p>被 <a class="el" href="class_g_ft_1_1_widget_1_1_button.html#a3c791621c5275f8458c9baa4647c5514">GFt::Widget::Button</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_check_box.html#a7409bd5417bef0c45bab41d4d51dd77b">GFt::Widget::CheckBox</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_h_scroll_bar.html#a9289192ec8dffd3a4fb0daec98c8c691">GFt::Widget::HScrollBar</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_h_slider.html#a6133e2ca615c53dc8e8755e99df763e5">GFt::Widget::HSlider</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_label.html#a8395862118b376073f79253c2f814023">GFt::Widget::Label</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_radio_box.html#af20c10fa3eed4227d6cde4853170fce8">GFt::Widget::RadioBox</a>, <a class="el" href="class_g_ft_1_1_widget_1_1_v_scroll_bar.html#aae165c7fc528f39febcf38cf643dcfff">GFt::Widget::VScrollBar</a> , 以及 <a class="el" href="class_g_ft_1_1_widget_1_1_v_slider.html#ab227f6aedfba845bbb11f90394ca8e00">GFt::Widget::VSlider</a> 重载.</p>
+
+</div>
+</div>
+<a id="a24840527c64b1cc8fc02013e813d749e" name="a24840527c64b1cc8fc02013e813d749e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24840527c64b1cc8fc02013e813d749e">&#9670;&#160;</a></span>onMouseButtonRelease()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::onMouseButtonRelease </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_mouse_button_release_event.html">MouseButtonReleaseEvent</a> *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>此函数用于处理鼠标按钮释放事件 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>鼠标按钮释放事件 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="#a739e089ae53f86757d5c22e8d6d725fa" title="此函数用于处理鼠标按钮按下事件">onMouseButtonPress</a> </dd></dl>
+
+<p>实现了 <a class="el" href="class_g_ft_1_1_mouse_button_release_event_monitor.html#ac41f2713c3b54c4e8a7cf878225dfb8a">GFt::MouseButtonReleaseEventMonitor</a>.</p>
+
+<p>被 <a class="el" href="class_g_ft_1_1_widget_1_1_button.html#a705f88b5fb404906dc0e2794a38932b7">GFt::Widget::Button</a> 重载.</p>
+
+</div>
+</div>
+<a id="ae57ed348e20dce6134614565612831bb" name="ae57ed348e20dce6134614565612831bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae57ed348e20dce6134614565612831bb">&#9670;&#160;</a></span>onMouseMove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::onMouseMove </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_mouse_move_event.html">MouseMoveEvent</a> *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>此函数用于处理鼠标移动事件 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>鼠标移动事件 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="#a739e089ae53f86757d5c22e8d6d725fa" title="此函数用于处理鼠标按钮按下事件">onMouseButtonPress</a> </dd></dl>
+
+<p>实现了 <a class="el" href="class_g_ft_1_1_mouse_move_event_monitor.html#a06fc40c7334784dd07c29e2c2d2aeea6">GFt::MouseMoveEventMonitor</a>.</p>
+
+</div>
+</div>
+<a id="a8d78022a44847743b9695242d1819aed" name="a8d78022a44847743b9695242d1819aed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d78022a44847743b9695242d1819aed">&#9670;&#160;</a></span>onMouseWheel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::onMouseWheel </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_mouse_wheel_event.html">MouseWheelEvent</a> *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>此函数用于处理鼠标滚轮事件 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>鼠标滚轮事件 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="#a739e089ae53f86757d5c22e8d6d725fa" title="此函数用于处理鼠标按钮按下事件">onMouseButtonPress</a> </dd></dl>
+
+<p>实现了 <a class="el" href="class_g_ft_1_1_mouse_wheel_event_monitor.html#acd46f418d6c3a7fb44841d772bca270d">GFt::MouseWheelEventMonitor</a>.</p>
+
+<p>被 <a class="el" href="class_g_ft_1_1_widget_1_1_h_scroll_bar.html#ad67c07118fd17cc8c7f2e3124a2d280c">GFt::Widget::HScrollBar</a> , 以及 <a class="el" href="class_g_ft_1_1_widget_1_1_v_scroll_bar.html#a347ff8400973e1da9c57193d0828696b">GFt::Widget::VScrollBar</a> 重载.</p>
+
+</div>
+</div>
+<a id="ad6c35f17955ab6e87898f88d6f6b9bc4" name="ad6c35f17955ab6e87898f88d6f6b9bc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6c35f17955ab6e87898f88d6f6b9bc4">&#9670;&#160;</a></span>onTextInput()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::onTextInput </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_text_input_event.html">TextInputEvent</a> *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>此函数用于处理文本输入事件 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>文本输入事件 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="#ae3c1579b1a248d8f2dc32c599822df70" title="此函数用于处理键盘按键按下事件">onKeyPress</a> </dd></dl>
+
+<p>实现了 <a class="el" href="class_g_ft_1_1_text_input_event_monitor.html#a4b6b656cc37e78424797bd620e132c41">GFt::TextInputEventMonitor</a>.</p>
+
+<p>被 <a class="el" href="class_g_ft_1_1_widget_1_1_input_box.html#aa0c14c846d59a995a0d12e6780208a55">GFt::Widget::InputBox</a> 重载.</p>
+
+</div>
+</div>
+<a id="a0549aff184d697abe5f825da0342a779" name="a0549aff184d697abe5f825da0342a779"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0549aff184d697abe5f825da0342a779">&#9670;&#160;</a></span>relativePosFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a> GFt::Block::relativePosFrom </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_block.html">Block</a> *</td>          <td class="paramname"><span class="paramname"><em>block</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>计算相对于指定对象的相对坐标 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">block</td><td>指定对象 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>相对坐标</dd></dl>
+<p>计算相对于指定对象的相对坐标，以此对象的左上角为原点，计算出相对于指定对象的坐标 </p><dl class="section note"><dt>注解</dt><dd>若指定对象为nullptr，则返回相对于屏幕的绝对坐标 </dd></dl>
+
+</div>
+</div>
+<a id="ad9082b218a2ebfadc249eb9469532088" name="ad9082b218a2ebfadc249eb9469532088"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9082b218a2ebfadc249eb9469532088">&#9670;&#160;</a></span>removeChild()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::removeChild </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_block.html">Block</a> *</td>          <td class="paramname"><span class="paramname"><em>child</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>移除子对象 </p>
+<dl class="section note"><dt>注解</dt><dd>如果子类为Layout的子类，且希望更新布局，则应当调用子类的 removeItem() 方法移除子对象，否则将不会引发布局更新 </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">child</td><td>子对象 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="class_g_ft_1_1_row_layout.html#a873231222b8773382fc5fd05cdb0e2ba" title="移除参与布局的块对象">RowLayout::removeItem()</a> <a class="el" href="class_g_ft_1_1_column_layout.html#af81c6c9729d2aff1731a5440119cc2a3" title="移除参与布局的块对象">ColumnLayout::removeItem()</a> <a class="el" href="class_g_ft_1_1_grid_layout.html#a19cc595be711e2c80e4f94e288df60d0" title="移除子布局块">GridLayout::removeItem()</a> </dd></dl>
+
+</div>
+</div>
+<a id="ac47724e32dd61b83bcadc907fc4efabe" name="ac47724e32dd61b83bcadc907fc4efabe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac47724e32dd61b83bcadc907fc4efabe">&#9670;&#160;</a></span>setParent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::setParent </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_block.html">Block</a> *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>设置父对象 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">parent</td><td>父对象 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3e1554d34e6520a7a2c1fa5d3f3ec2c5" name="a3e1554d34e6520a7a2c1fa5d3f3ec2c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e1554d34e6520a7a2c1fa5d3f3ec2c5">&#9670;&#160;</a></span>setZIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::setZIndex </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>zIndex</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>设置层级 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">zIndex</td><td>层级</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>层级用于决定绘制事件和输入事件的先后顺序，层级越高，越先捕获输入事件，越后触发绘制事件</p>
+<p>若层级相同，则根据添加顺序决定先后顺序</p>
+<p>层级只决定同一对象的子对象之间的顺序 </p><div class="image">
+<object type="image/svg+xml" data="zindex.svg" style="pointer-events: none;"></object>
+<div class="caption">
+层级关系示意图</div></div>
+ 
+</div>
+</div>
+<a id="a6134e1d136284b60ce443f5c40033be2" name="a6134e1d136284b60ce443f5c40033be2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6134e1d136284b60ce443f5c40033be2">&#9670;&#160;</a></span>show()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Block::show </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>显示块对象 </p>
+<p>此操作影响当前对象及其所有子对象 </p><dl class="section see"><dt>参见</dt><dd><a class="el" href="#a5ea62ba84b390e284db100fdf96775a3" title="隐藏块对象">hide()</a> </dd></dl>
+
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">友元及相关符号说明</h2>
+<a id="a23f25bcc02a0e94c2f5a4188496b04d0" name="a23f25bcc02a0e94c2f5a4188496b04d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23f25bcc02a0e94c2f5a4188496b04d0">&#9670;&#160;</a></span>Application</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class <a class="el" href="class_g_ft_1_1_application.html">Application</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">类成员变量说明</h2>
+<a id="ab0b56b6e60a79a389522d554313465d5" name="ab0b56b6e60a79a389522d554313465d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0b56b6e60a79a389522d554313465d5">&#9670;&#160;</a></span>FocusOff</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt;<a class="el" href="class_g_ft_1_1_block.html">Block</a>*&gt; GFt::Block::FocusOff</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>当该对象失去焦点时触发该信号 </p>
+
+</div>
+</div>
+<a id="a364b56258a83062f97e40b1464901aa9" name="a364b56258a83062f97e40b1464901aa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a364b56258a83062f97e40b1464901aa9">&#9670;&#160;</a></span>FocusOn</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt;<a class="el" href="class_g_ft_1_1_block.html">Block</a>*&gt; GFt::Block::FocusOn</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>当该对象获得焦点时触发该信号 </p>
+
+</div>
+</div>
+<a id="a8fca38ee5cc6098c6f2d8219f61b33cb" name="a8fca38ee5cc6098c6f2d8219f61b33cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fca38ee5cc6098c6f2d8219f61b33cb">&#9670;&#160;</a></span>HoverOff</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt;<a class="el" href="class_g_ft_1_1_block.html">Block</a>*&gt; GFt::Block::HoverOff</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>当鼠标移开该对象时之上时触发该信号 </p>
+
+</div>
+</div>
+<a id="a5301d542cb3c85aa8381f19d2efeecca" name="a5301d542cb3c85aa8381f19d2efeecca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5301d542cb3c85aa8381f19d2efeecca">&#9670;&#160;</a></span>HoverOn</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt;<a class="el" href="class_g_ft_1_1_block.html">Block</a>*&gt; GFt::Block::HoverOn</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>当鼠标悬停该对象时之上时触发该信号 </p>
+
+</div>
+</div>
+<a id="a5d4f7076dba4a67c0c4ecf5247e8de5f" name="a5d4f7076dba4a67c0c4ecf5247e8de5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d4f7076dba4a67c0c4ecf5247e8de5f">&#9670;&#160;</a></span>ViewChanged</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; bool &gt; GFt::Block::ViewChanged</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>当该对象显示状态变化时触发该信号 </p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespace_g_ft.html">GFt</a></li><li class="navelem"><a href="class_g_ft_1_1_block.html">Block</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

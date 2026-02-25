@@ -1,0 +1,382 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: GFt::Signal&lt; Args &gt; 模板类 参考</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_g_ft_1_1_signal.html','','class_g_ft_1_1_signal-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">GFt::Signal&lt; Args &gt; 模板类 参考<div class="ingroups"><a class="el" href="group___xE5_xB7_xA5_xE5_x85_xB7_xE9_x9B_x86.html">工具集</a> &raquo; <a class="el" href="group___xE7_xB3_x96_xE8_xA1_xA3_xE5_xB7_xA5_xE5_x85_xB7.html">糖衣工具</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>信号-槽机制支持  
+ <a href="#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_signal_8hpp_source.html">Signal.hpp</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:aa02d3f0d72bb1a637b57d2f684f050f1" id="r_aa02d3f0d72bb1a637b57d2f684f050f1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa02d3f0d72bb1a637b57d2f684f050f1">Signal</a> ()=default</td></tr>
+<tr class="memitem:aae4ce8bf87cc2e87252a2f1b4a21ed7b" id="r_aae4ce8bf87cc2e87252a2f1b4a21ed7b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_g_ft.html#ae27f15d5da089c5645e8ef84a1eadab4">SlotId</a>&lt; Args... &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae4ce8bf87cc2e87252a2f1b4a21ed7b">connect</a> (const Slot &amp;slot)</td></tr>
+<tr class="memdesc:aae4ce8bf87cc2e87252a2f1b4a21ed7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">连接槽函数  <br /></td></tr>
+<tr class="memitem:a04f31cf1688758ca84c8c147112a14f2" id="r_a04f31cf1688758ca84c8c147112a14f2"><td class="memTemplParams" colspan="2">template&lt;typename Derived, typename Base&gt; <br />
+requires std::derived_from&lt;Derived, Base&gt;</td></tr>
+<tr class="memitem:a04f31cf1688758ca84c8c147112a14f2 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_g_ft.html#ae27f15d5da089c5645e8ef84a1eadab4">SlotId</a>&lt; Args... &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a04f31cf1688758ca84c8c147112a14f2">connect</a> (Derived *object, void(Base::*method)(Args...))</td></tr>
+<tr class="memdesc:a04f31cf1688758ca84c8c147112a14f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">将成员函数作为槽函数连接  <br /></td></tr>
+<tr class="memitem:ad43e8a759c52d8b0f3e162b845aeafa0" id="r_ad43e8a759c52d8b0f3e162b845aeafa0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad43e8a759c52d8b0f3e162b845aeafa0">disconnect</a> (<a class="el" href="namespace_g_ft.html#ae27f15d5da089c5645e8ef84a1eadab4">SlotId</a>&lt; Args... &gt; id)</td></tr>
+<tr class="memdesc:ad43e8a759c52d8b0f3e162b845aeafa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">断开槽函数  <br /></td></tr>
+<tr class="memitem:a9d9f0296f4d0cc7ad8e97de077be6a61" id="r_a9d9f0296f4d0cc7ad8e97de077be6a61"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d9f0296f4d0cc7ad8e97de077be6a61">emit</a> (Args... args)</td></tr>
+<tr class="memdesc:a9d9f0296f4d0cc7ad8e97de077be6a61"><td class="mdescLeft">&#160;</td><td class="mdescRight">发送信号  <br /></td></tr>
+<tr class="memitem:a0fdef83ea015a32ded171ae7b93c83e5" id="r_a0fdef83ea015a32ded171ae7b93c83e5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0fdef83ea015a32ded171ae7b93c83e5">operator()</a> (Args... args)</td></tr>
+<tr class="memdesc:a0fdef83ea015a32ded171ae7b93c83e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">发送信号  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename... Args&gt;<br />
+class GFt::Signal&lt; Args &gt;</div><p>信号-槽机制支持 </p>
+<p>支持任意数量的槽函数，支持任意数量的参数，支持任意类型的参数</p>
+<p>此类是线程安全的，这意味着你可以在另一线程执行槽函数时添加或移除槽函数，但不保证槽函数运行的线程安全性 </p><dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Args</td><td>信号参数类型 </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
+<a id="aa02d3f0d72bb1a637b57d2f684f050f1" name="aa02d3f0d72bb1a637b57d2f684f050f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa02d3f0d72bb1a637b57d2f684f050f1">&#9670;&#160;</a></span>Signal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_signal.html">GFt::Signal</a>&lt; Args &gt;::Signal </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
+<a id="aae4ce8bf87cc2e87252a2f1b4a21ed7b" name="aae4ce8bf87cc2e87252a2f1b4a21ed7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae4ce8bf87cc2e87252a2f1b4a21ed7b">&#9670;&#160;</a></span>connect() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_g_ft.html#ae27f15d5da089c5645e8ef84a1eadab4">SlotId</a>&lt; Args... &gt; <a class="el" href="class_g_ft_1_1_signal.html">GFt::Signal</a>&lt; Args &gt;::connect </td>
+          <td>(</td>
+          <td class="paramtype">const Slot &amp;</td>          <td class="paramname"><span class="paramname"><em>slot</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>连接槽函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">slot</td><td>槽函数 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>槽函数ID</dd></dl>
+<p>连接的槽函数会在信号发出时被调用</p>
+<p>槽函数ID是按顺序生成的，从0开始 </p><dl class="section note"><dt>注解</dt><dd>生成的槽函数ID时只保证唯一性，不保证其连续性 </dd>
+<dd>
+调用槽函数时不保证调用顺序与连接顺序一致 </dd></dl>
+
+</div>
+</div>
+<a id="a04f31cf1688758ca84c8c147112a14f2" name="a04f31cf1688758ca84c8c147112a14f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04f31cf1688758ca84c8c147112a14f2">&#9670;&#160;</a></span>connect() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<div class="memtemplate">
+template&lt;typename Derived, typename Base&gt; <br />
+requires std::derived_from&lt;Derived, Base&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_g_ft.html#ae27f15d5da089c5645e8ef84a1eadab4">SlotId</a>&lt; Args... &gt; <a class="el" href="class_g_ft_1_1_signal.html">GFt::Signal</a>&lt; Args &gt;::connect </td>
+          <td>(</td>
+          <td class="paramtype">Derived *</td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void(Base::*</td>          <td class="paramname"><span class="paramname"><em>method&#160;</em></span>)(Args...)&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>将成员函数作为槽函数连接 </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Derived</td><td>对象类类型 </td></tr>
+    <tr><td class="paramname">Base</td><td>成员函数所在类类型 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>要求 Derived 必须是 Base 的派生类(子类)或 Base 本身 </dd></dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">object</td><td>成员函数所在类的实例 </td></tr>
+    <tr><td class="paramname">method</td><td>成员函数指针 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>槽函数ID </dd></dl>
+
+</div>
+</div>
+<a id="ad43e8a759c52d8b0f3e162b845aeafa0" name="ad43e8a759c52d8b0f3e162b845aeafa0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad43e8a759c52d8b0f3e162b845aeafa0">&#9670;&#160;</a></span>disconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_g_ft_1_1_signal.html">GFt::Signal</a>&lt; Args &gt;::disconnect </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespace_g_ft.html#ae27f15d5da089c5645e8ef84a1eadab4">SlotId</a>&lt; Args... &gt;</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>断开槽函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>槽函数ID </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a9d9f0296f4d0cc7ad8e97de077be6a61" name="a9d9f0296f4d0cc7ad8e97de077be6a61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d9f0296f4d0cc7ad8e97de077be6a61">&#9670;&#160;</a></span>emit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_g_ft_1_1_signal.html">GFt::Signal</a>&lt; Args &gt;::emit </td>
+          <td>(</td>
+          <td class="paramtype">Args...</td>          <td class="paramname"><span class="paramname"><em>args</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>发送信号 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">args</td><td>信号参数 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>调用槽函数时不保证调用顺序与连接顺序一致 </dd>
+<dd>
+此函数是线程安全的，但不保证槽函数的线程安全性 </dd></dl>
+
+</div>
+</div>
+<a id="a0fdef83ea015a32ded171ae7b93c83e5" name="a0fdef83ea015a32ded171ae7b93c83e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fdef83ea015a32ded171ae7b93c83e5">&#9670;&#160;</a></span>operator()()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_g_ft_1_1_signal.html">GFt::Signal</a>&lt; Args &gt;::operator() </td>
+          <td>(</td>
+          <td class="paramtype">Args...</td>          <td class="paramname"><span class="paramname"><em>args</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>发送信号 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">args</td><td>信号参数</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>效果同 <a class="el" href="#a9d9f0296f4d0cc7ad8e97de077be6a61" title="发送信号">emit()</a> </p><dl class="section see"><dt>参见</dt><dd><a class="el" href="#a9d9f0296f4d0cc7ad8e97de077be6a61" title="发送信号">emit()</a> </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespace_g_ft.html">GFt</a></li><li class="navelem"><a href="class_g_ft_1_1_signal.html">Signal</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

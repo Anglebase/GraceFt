@@ -1,0 +1,231 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/Line.hpp 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_line_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Line.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;type_traits&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;GraceFt/_private.inl&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;GraceFt/Point.hpp&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html">   18</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_line.html#a9328f49acee06d4010da499e974f745e">Line</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a> p1, p2;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a9328f49acee06d4010da499e974f745e">   24</a></span>        <span class="keyword">constexpr</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a9328f49acee06d4010da499e974f745e">Line</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; p1, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; p2) : p1(p1), p2(p2) {}</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#ab9d06c353ff624d97f5bcaed44bed885">   28</a></span>        <span class="keyword">constexpr</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_line.html#ab9d06c353ff624d97f5bcaed44bed885">P1</a>() { <span class="keywordflow">return</span> p1; }</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a2a72ca37528413a826c06af019fa994d">   31</a></span>        <span class="keyword">constexpr</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_line.html#a2a72ca37528413a826c06af019fa994d">P2</a>() { <span class="keywordflow">return</span> p2; }</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a19ab904acacf963e096416f8c46d51ec">   34</a></span>        <span class="keyword">constexpr</span> <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_line.html#a19ab904acacf963e096416f8c46d51ec">P1</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> p1; }</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a8918ca68cf42dfad688f98bc152bf6b9">   37</a></span>        <span class="keyword">constexpr</span> <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_line.html#a8918ca68cf42dfad688f98bc152bf6b9">P2</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> p2; }</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#ad678214c5f1a82ae46f24ef91514e1f8">   41</a></span>        <span class="keyword">constexpr</span> <span class="keyword">explicit</span> <span class="keyword">operator</span> bool()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> p1 != p2; }</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a8cbd2c1628cb79ec32fa6a748f47d2e0">   45</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a8cbd2c1628cb79ec32fa6a748f47d2e0">operator!</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span>!<span class="keyword">static_cast&lt;</span><span class="keywordtype">bool</span><span class="keyword">&gt;</span>(*this); }</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#afb9ef14ed7944d85d9c1d5fc577be458">   49</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#afb9ef14ed7944d85d9c1d5fc577be458">operator==</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a9328f49acee06d4010da499e974f745e">Line&lt;T&gt;</a>&amp; other)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> p1 == other.p1 &amp;&amp; p2 == other.p2; }</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a33bc525d13de7e787416fb82ef021c32">   53</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a33bc525d13de7e787416fb82ef021c32">operator!=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a9328f49acee06d4010da499e974f745e">Line&lt;T&gt;</a>&amp; other)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> p1 != other.p1 || p2 != other.p2; }</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a283b9240529365ae2bb6657aa97a5937">   57</a></span>        <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a283b9240529365ae2bb6657aa97a5937">distance</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> (p2 - p1).norm(); }</div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="}">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a584957552369e5b3519974fd01b3be66">   60</a></span>        <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a584957552369e5b3519974fd01b3be66">manhatten_distance</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>            <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a> diff = p2 - p1;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>            <span class="keywordflow">return</span> std::abs(diff.<a class="code hl_function" href="class_g_ft_1_1_point.html#ae006f6e0a86f50614f486c1c0e9daba3">x</a>()) + std::abs(diff.<a class="code hl_function" href="class_g_ft_1_1_point.html#a4721af97bf9652e5065865bff1a5b82d">y</a>());</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        }</div>
+</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span></div>
+<div class="foldopen" id="foldopen00067" data-start="{" data-end="}">
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#ac1590651471fc4cd4d8624e63d2bdf14">   67</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#ac1590651471fc4cd4d8624e63d2bdf14">isCollinearWith</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a9328f49acee06d4010da499e974f745e">Line&lt;T&gt;</a>&amp; other)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>            <span class="keyword">using namespace </span>_GFt_private_;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>            <span class="keywordflow">if</span> (!(*<span class="keyword">this</span>))</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>            <span class="keyword">auto</span> tdx = p2.x() - p1.x();</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>            <span class="keyword">auto</span> tdy = p2.y() - p1.y();</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>            <span class="keyword">auto</span> odx = other.p2.x() - other.p1.x();</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            <span class="keyword">auto</span> ody = other.p2.y() - other.p1.y();</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>            <span class="keywordtype">bool</span> ret = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_floating_point_v&lt;T&gt;) {</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>                <span class="keywordflow">if</span> (_fsafe_equal(tdx, <span class="keyword">static_cast&lt;</span><a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a><span class="keyword">&gt;</span>(0)) &amp;&amp; _fsafe_equal(ody, <span class="keyword">static_cast&lt;</span><a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a><span class="keyword">&gt;</span>(0)))</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>                    <span class="keywordflow">return</span> p2.x() == other.p2.x();</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>                <span class="keywordflow">if</span> (_fsafe_equal(tdx, <span class="keyword">static_cast&lt;</span><a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a><span class="keyword">&gt;</span>(0)) || _fsafe_equal(ody, <span class="keyword">static_cast&lt;</span><a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a><span class="keyword">&gt;</span>(0)))</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>                    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>                <span class="keyword">auto</span> tk = tdy / tdx;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>                <span class="keyword">auto</span> ok = ody / odx;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>                ret = _fsafe_equal(tk, ok)</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>                    &amp;&amp; _fsafe_equal(</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>                        p1.y() - p1.x() * tk,</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>                        other.p1.y() - other.p1.x() * ok</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>                    );</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            }</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>            <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>                <span class="keywordflow">if</span> (tdx == 0 &amp;&amp; odx == 0)</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>                    <span class="keywordflow">return</span> p2.x() == other.p2.x();</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>                <span class="keywordflow">if</span> (tdx == 0 || odx == 0)</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>                    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>                <span class="keywordtype">double</span> tk = tdy / <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(tdx);</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>                <span class="keywordtype">double</span> ok = ody / <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(odx);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>                ret = _fsafe_equal(tk, ok)</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>                    &amp;&amp; _fsafe_equal(</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>                        p1.y() - p1.x() * tk,</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>                        other.p1.y() - other.p1.x() * ok</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>                    );</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>            }</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>            <span class="keywordflow">return</span> ret;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        }</div>
+</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span></div>
+<div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a7c5ba189f4227c5810f01cec4ab0355c">  108</a></span>        <span class="keyword">friend</span> std::ostream&amp; <a class="code hl_friend" href="class_g_ft_1_1_line.html#a7c5ba189f4227c5810f01cec4ab0355c">operator&lt;&lt;</a>(std::ostream&amp; os, <span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_line.html#a9328f49acee06d4010da499e974f745e">Line&lt;T&gt;</a>&amp; line) {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>            os &lt;&lt; <span class="stringliteral">&quot;Line{&quot;</span> &lt;&lt; line.p1 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; line.p2 &lt;&lt; <span class="stringliteral">&quot;}&quot;</span>;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>            <span class="keywordflow">return</span> os;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        }</div>
+</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> U&gt;</div>
+<div class="foldopen" id="foldopen00116" data-start="{" data-end="}">
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_line.html#a45f74b775df0b3ca324acf45628f326e">  116</a></span>        <span class="keyword">constexpr</span> <span class="keyword">operator</span> <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedfa4803e6b9e63dabf04de980788d6a13c4">Line&lt;U&gt;</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedfa4803e6b9e63dabf04de980788d6a13c4">Line&lt;U&gt;</a>(this-&gt;p1, this-&gt;p2);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        }</div>
+</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    };</div>
+</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno"><a class="line" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga135146abce04e8acb61b011b239a719f">  129</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga135146abce04e8acb61b011b239a719f">iLine</a> = <a class="code hl_class" href="class_g_ft_1_1_line.html">Line&lt;int&gt;</a>;</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno"><a class="line" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gad96dc0fffa699b9daccd58f4c45a5ecf">  133</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gad96dc0fffa699b9daccd58f4c45a5ecf">fLine</a> = <a class="code hl_class" href="class_g_ft_1_1_line.html">Line&lt;float&gt;</a>;</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html"><div class="ttname"><a href="class_g_ft_1_1_line.html">GFt::Line</a></div><div class="ttdoc">几何线模板类</div><div class="ttdef"><b>定义</b> Line.hpp:18</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a19ab904acacf963e096416f8c46d51ec"><div class="ttname"><a href="class_g_ft_1_1_line.html#a19ab904acacf963e096416f8c46d51ec">GFt::Line::P1</a></div><div class="ttdeci">constexpr const Point&lt; T &gt; &amp; P1() const</div><div class="ttdoc">获取直线的锚定点1的 const 版本</div><div class="ttdef"><b>定义</b> Line.hpp:34</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a283b9240529365ae2bb6657aa97a5937"><div class="ttname"><a href="class_g_ft_1_1_line.html#a283b9240529365ae2bb6657aa97a5937">GFt::Line::distance</a></div><div class="ttdeci">constexpr auto distance() const</div><div class="ttdoc">计算给定的两个锚定点之间的欧式距离</div><div class="ttdef"><b>定义</b> Line.hpp:57</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a2a72ca37528413a826c06af019fa994d"><div class="ttname"><a href="class_g_ft_1_1_line.html#a2a72ca37528413a826c06af019fa994d">GFt::Line::P2</a></div><div class="ttdeci">constexpr Point&lt; T &gt; &amp; P2()</div><div class="ttdoc">获取直线的锚定点2</div><div class="ttdef"><b>定义</b> Line.hpp:31</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a33bc525d13de7e787416fb82ef021c32"><div class="ttname"><a href="class_g_ft_1_1_line.html#a33bc525d13de7e787416fb82ef021c32">GFt::Line::operator!=</a></div><div class="ttdeci">constexpr bool operator!=(const Line&lt; T &gt; &amp;other) const</div><div class="ttdoc">判断两个直线对象是否不同</div><div class="ttdef"><b>定义</b> Line.hpp:53</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a584957552369e5b3519974fd01b3be66"><div class="ttname"><a href="class_g_ft_1_1_line.html#a584957552369e5b3519974fd01b3be66">GFt::Line::manhatten_distance</a></div><div class="ttdeci">constexpr auto manhatten_distance() const</div><div class="ttdoc">计算给定的两个锚定点之间的曼哈顿距离</div><div class="ttdef"><b>定义</b> Line.hpp:60</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a7c5ba189f4227c5810f01cec4ab0355c"><div class="ttname"><a href="class_g_ft_1_1_line.html#a7c5ba189f4227c5810f01cec4ab0355c">GFt::Line::operator&lt;&lt;</a></div><div class="ttdeci">friend std::ostream &amp; operator&lt;&lt;(std::ostream &amp;os, const Line&lt; T &gt; &amp;line)</div><div class="ttdoc">流操作运算符重载</div><div class="ttdef"><b>定义</b> Line.hpp:108</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a8918ca68cf42dfad688f98bc152bf6b9"><div class="ttname"><a href="class_g_ft_1_1_line.html#a8918ca68cf42dfad688f98bc152bf6b9">GFt::Line::P2</a></div><div class="ttdeci">constexpr const Point&lt; T &gt; &amp; P2() const</div><div class="ttdoc">获取直线的锚定点2的 const 版本</div><div class="ttdef"><b>定义</b> Line.hpp:37</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a8cbd2c1628cb79ec32fa6a748f47d2e0"><div class="ttname"><a href="class_g_ft_1_1_line.html#a8cbd2c1628cb79ec32fa6a748f47d2e0">GFt::Line::operator!</a></div><div class="ttdeci">constexpr bool operator!() const</div><div class="ttdoc">逻辑非运算符重载</div><div class="ttdef"><b>定义</b> Line.hpp:45</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_a9328f49acee06d4010da499e974f745e"><div class="ttname"><a href="class_g_ft_1_1_line.html#a9328f49acee06d4010da499e974f745e">GFt::Line::Line</a></div><div class="ttdeci">constexpr Line(const Point&lt; T &gt; &amp;p1, const Point&lt; T &gt; &amp;p2)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> Line.hpp:24</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_ab9d06c353ff624d97f5bcaed44bed885"><div class="ttname"><a href="class_g_ft_1_1_line.html#ab9d06c353ff624d97f5bcaed44bed885">GFt::Line::P1</a></div><div class="ttdeci">constexpr Point&lt; T &gt; &amp; P1()</div><div class="ttdoc">获取直线的锚定点1</div><div class="ttdef"><b>定义</b> Line.hpp:28</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_ac1590651471fc4cd4d8624e63d2bdf14"><div class="ttname"><a href="class_g_ft_1_1_line.html#ac1590651471fc4cd4d8624e63d2bdf14">GFt::Line::isCollinearWith</a></div><div class="ttdeci">constexpr bool isCollinearWith(const Line&lt; T &gt; &amp;other) const</div><div class="ttdoc">判断此直线是否与另一个直线共线</div><div class="ttdef"><b>定义</b> Line.hpp:67</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_line_html_afb9ef14ed7944d85d9c1d5fc577be458"><div class="ttname"><a href="class_g_ft_1_1_line.html#afb9ef14ed7944d85d9c1d5fc577be458">GFt::Line::operator==</a></div><div class="ttdeci">constexpr bool operator==(const Line&lt; T &gt; &amp;other) const</div><div class="ttdoc">判断两个直线对象是否相同</div><div class="ttdef"><b>定义</b> Line.hpp:49</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_point_html"><div class="ttname"><a href="class_g_ft_1_1_point.html">GFt::Point</a></div><div class="ttdoc">泛型点类</div><div class="ttdef"><b>定义</b> Point.hpp:22</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_point_html_a4721af97bf9652e5065865bff1a5b82d"><div class="ttname"><a href="class_g_ft_1_1_point.html#a4721af97bf9652e5065865bff1a5b82d">GFt::Point::y</a></div><div class="ttdeci">constexpr T &amp; y()</div><div class="ttdoc">点的 y 坐标</div><div class="ttdef"><b>定义</b> Point.hpp:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_point_html_ae006f6e0a86f50614f486c1c0e9daba3"><div class="ttname"><a href="class_g_ft_1_1_point.html#ae006f6e0a86f50614f486c1c0e9daba3">GFt::Point::x</a></div><div class="ttdeci">constexpr T &amp; x()</div><div class="ttdoc">点的 x 坐标</div><div class="ttdef"><b>定义</b> Point.hpp:36</div></div>
+<div class="ttc" id="agroup___xE6_x9E_x9A_xE4_xB8_xBE_html_ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3"><div class="ttname"><a href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">GFt::Key::T</a></div><div class="ttdeci">@ T</div><div class="ttdoc">T 键</div><div class="ttdef"><b>定义</b> Event.h:93</div></div>
+<div class="ttc" id="agroup___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE_html_ggab5a34da70648f89842d9eea850b9fedfa4803e6b9e63dabf04de980788d6a13c4"><div class="ttname"><a href="group___xE7_x94_xBB_xE5_x88_xB7_xE6_xA0_xB7_xE5_xBC_x8F_xE6_x9E_x9A_xE4_xB8_xBE.html#ggab5a34da70648f89842d9eea850b9fedfa4803e6b9e63dabf04de980788d6a13c4">GFt::FillStyle::Line</a></div><div class="ttdeci">@ Line</div><div class="ttdoc">横线填充</div><div class="ttdef"><b>定义</b> BrushSet.h:20</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_ga135146abce04e8acb61b011b239a719f"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga135146abce04e8acb61b011b239a719f">GFt::iLine</a></div><div class="ttdeci">Line&lt; int &gt; iLine</div><div class="ttdoc">整数型直线类型</div><div class="ttdef"><b>定义</b> Line.hpp:129</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gad96dc0fffa699b9daccd58f4c45a5ecf"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gad96dc0fffa699b9daccd58f4c45a5ecf">GFt::fLine</a></div><div class="ttdeci">Line&lt; float &gt; fLine</div><div class="ttdoc">浮点型直线类型</div><div class="ttdef"><b>定义</b> Line.hpp:133</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>Line.hpp</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

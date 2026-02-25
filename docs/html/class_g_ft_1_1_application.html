@@ -1,0 +1,675 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: GFt::Application类 参考</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_g_ft_1_1_application.html','','class_g_ft_1_1_application-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">GFt::Application类 参考<div class="ingroups"><a class="el" href="group___xE5_x9F_xBA_xE7_xA1_x80_u_i_xE5_xB0_x81_xE8_xA3_x85_xE5_xBA_x93.html">基础UI封装库</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>应用程序类  
+ <a href="#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_application_8h_source.html">Application.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a765adaa476b31f37703d79577778ff8d" id="r_a765adaa476b31f37703d79577778ff8d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a765adaa476b31f37703d79577778ff8d">Application</a> (<a class="el" href="class_g_ft_1_1_window.html">Window</a> *root)</td></tr>
+<tr class="memdesc:a765adaa476b31f37703d79577778ff8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造函数  <br /></td></tr>
+<tr class="memitem:ab3903c3c32b7cdf6e6ac333cb409e0ab" id="r_ab3903c3c32b7cdf6e6ac333cb409e0ab"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3903c3c32b7cdf6e6ac333cb409e0ab">~Application</a> ()</td></tr>
+<tr class="memitem:a08f594ec4c56616bd1990fa354ab80c0" id="r_a08f594ec4c56616bd1990fa354ab80c0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08f594ec4c56616bd1990fa354ab80c0">exec</a> (bool cilpO=true)</td></tr>
+<tr class="memdesc:a08f594ec4c56616bd1990fa354ab80c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">运行程序  <br /></td></tr>
+<tr class="memitem:ace21db24e6d9f04d3c9e7809d5afb4ef" id="r_ace21db24e6d9f04d3c9e7809d5afb4ef"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace21db24e6d9f04d3c9e7809d5afb4ef">run</a> (bool cilpO=true)</td></tr>
+<tr class="memdesc:ace21db24e6d9f04d3c9e7809d5afb4ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">运行程序  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ab951365f61e96b93e02f64a5139f6c9c" id="r_ab951365f61e96b93e02f64a5139f6c9c"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab951365f61e96b93e02f64a5139f6c9c">exit</a> ()</td></tr>
+<tr class="memdesc:ab951365f61e96b93e02f64a5139f6c9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">退出程序  <br /></td></tr>
+<tr class="memitem:a65e03a1186c2b9f1a75df53ab8ea0b42" id="r_a65e03a1186c2b9f1a75df53ab8ea0b42"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65e03a1186c2b9f1a75df53ab8ea0b42">getAbsoluteMousePosition</a> ()</td></tr>
+<tr class="memdesc:a65e03a1186c2b9f1a75df53ab8ea0b42"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取鼠标相对于屏幕的绝对位置  <br /></td></tr>
+<tr class="memitem:a685973471d89b0978d86ccc385d36f1b" id="r_a685973471d89b0978d86ccc385d36f1b"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a685973471d89b0978d86ccc385d36f1b">getEventTime</a> ()</td></tr>
+<tr class="memdesc:a685973471d89b0978d86ccc385d36f1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取事件处理帧时长  <br /></td></tr>
+<tr class="memitem:ab3d3329349a3ad884b96ac65c1777814" id="r_ab3d3329349a3ad884b96ac65c1777814"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3d3329349a3ad884b96ac65c1777814">getFps</a> ()</td></tr>
+<tr class="memdesc:ab3d3329349a3ad884b96ac65c1777814"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取目标帧率  <br /></td></tr>
+<tr class="memitem:a50278b168049599eb4787c2586efb524" id="r_a50278b168049599eb4787c2586efb524"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50278b168049599eb4787c2586efb524">getRealFps</a> ()</td></tr>
+<tr class="memdesc:a50278b168049599eb4787c2586efb524"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取真实帧率  <br /></td></tr>
+<tr class="memitem:a259c6844da432c0320e0598584aa91e7" id="r_a259c6844da432c0320e0598584aa91e7"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a259c6844da432c0320e0598584aa91e7">getRenderTime</a> ()</td></tr>
+<tr class="memdesc:a259c6844da432c0320e0598584aa91e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取渲染帧时长  <br /></td></tr>
+<tr class="memitem:abfe759fb125dbb45a37e84411d02bea2" id="r_abfe759fb125dbb45a37e84411d02bea2"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="class_g_ft_1_1_block.html">Block</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfe759fb125dbb45a37e84411d02bea2">getRoot</a> ()</td></tr>
+<tr class="memdesc:abfe759fb125dbb45a37e84411d02bea2"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取根窗口节点  <br /></td></tr>
+<tr class="memitem:a5f43dff23d2303fd39bc9420d17fc918" id="r_a5f43dff23d2303fd39bc9420d17fc918"><td class="memItemLeft" align="right" valign="top">static std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f43dff23d2303fd39bc9420d17fc918">localPath</a> ()</td></tr>
+<tr class="memdesc:a5f43dff23d2303fd39bc9420d17fc918"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取应用程序的可执行文件所在的路径  <br /></td></tr>
+<tr class="memitem:af95db619637633e2a90c887a7ba8e3ae" id="r_af95db619637633e2a90c887a7ba8e3ae"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af95db619637633e2a90c887a7ba8e3ae">setFps</a> (double fps)</td></tr>
+<tr class="memdesc:af95db619637633e2a90c887a7ba8e3ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置目标帧率  <br /></td></tr>
+<tr class="memitem:a80d3fa62f9c3830ed16240d28278bacd" id="r_a80d3fa62f9c3830ed16240d28278bacd"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80d3fa62f9c3830ed16240d28278bacd">shouldClose</a> ()</td></tr>
+<tr class="memdesc:a80d3fa62f9c3830ed16240d28278bacd"><td class="mdescLeft">&#160;</td><td class="mdescRight">退出程序  <br /></td></tr>
+<tr class="memitem:af586c385cccebd93671589ca07b2cdab" id="r_af586c385cccebd93671589ca07b2cdab"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af586c385cccebd93671589ca07b2cdab">showCursor</a> (bool show)</td></tr>
+<tr class="memdesc:af586c385cccebd93671589ca07b2cdab"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置鼠标是否可见  <br /></td></tr>
+<tr class="memitem:a05d8011a330e421d4f7c07fae127ea79" id="r_a05d8011a330e421d4f7c07fae127ea79"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05d8011a330e421d4f7c07fae127ea79">updateBlockHoverState</a> ()</td></tr>
+<tr class="memdesc:a05d8011a330e421d4f7c07fae127ea79"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新鼠标悬浮状态  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:a7d4a688a637d436c7b374d6a2adddcbc" id="r_a7d4a688a637d436c7b374d6a2adddcbc"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d4a688a637d436c7b374d6a2adddcbc">onEventCall</a></td></tr>
+<tr class="memdesc:a7d4a688a637d436c7b374d6a2adddcbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">每一帧事件处理(之前)时触发此信号  <br /></td></tr>
+<tr class="memitem:a18250611fa0618ed14e3682480196410" id="r_a18250611fa0618ed14e3682480196410"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18250611fa0618ed14e3682480196410">onRenderCall</a></td></tr>
+<tr class="memdesc:a18250611fa0618ed14e3682480196410"><td class="mdescLeft">&#160;</td><td class="mdescRight">每一帧渲染(之前)时触发此信号  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
+<div class="textblock"><p>应用程序类 </p>
+<p>该类封装了程序的主要逻辑, 包括渲染, 事件处理, 帧率控制等 </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
+<a id="a765adaa476b31f37703d79577778ff8d" name="a765adaa476b31f37703d79577778ff8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a765adaa476b31f37703d79577778ff8d">&#9670;&#160;</a></span>Application()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">GFt::Application::Application </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_window.html">Window</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>构造函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>根窗口节点</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>此类在全局只会创建一个对象,即使多次调用其构造函数也只会构造一次 </p>
+
+</div>
+</div>
+<a id="ab3903c3c32b7cdf6e6ac333cb409e0ab" name="ab3903c3c32b7cdf6e6ac333cb409e0ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3903c3c32b7cdf6e6ac333cb409e0ab">&#9670;&#160;</a></span>~Application()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">GFt::Application::~Application </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
+<a id="a08f594ec4c56616bd1990fa354ab80c0" name="a08f594ec4c56616bd1990fa354ab80c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08f594ec4c56616bd1990fa354ab80c0">&#9670;&#160;</a></span>exec()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GFt::Application::exec </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>cilpO</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>运行程序 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cilpO</td><td>是否启用绘图裁剪优化 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>程序退出状态</dd></dl>
+<p>该函数会阻塞线程, 直到程序退出</p>
+<dl class="section note"><dt>注解</dt><dd>若未检测到窗口被成功创建，此函数不会阻塞，将会立即返回错误码 1(通常此函数返回值直接作为程序的退出码) </dd></dl>
+
+</div>
+</div>
+<a id="ab951365f61e96b93e02f64a5139f6c9c" name="ab951365f61e96b93e02f64a5139f6c9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab951365f61e96b93e02f64a5139f6c9c">&#9670;&#160;</a></span>exit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Application::exit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>退出程序 </p>
+<p>该效果等同于 <a class="el" href="#a80d3fa62f9c3830ed16240d28278bacd" title="退出程序">shouldClose()</a> </p>
+
+</div>
+</div>
+<a id="a65e03a1186c2b9f1a75df53ab8ea0b42" name="a65e03a1186c2b9f1a75df53ab8ea0b42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65e03a1186c2b9f1a75df53ab8ea0b42">&#9670;&#160;</a></span>getAbsoluteMousePosition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a> GFt::Application::getAbsoluteMousePosition </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>获取鼠标相对于屏幕的绝对位置 </p>
+<dl class="section return"><dt>返回</dt><dd>鼠标位置 </dd></dl>
+<dl class="section see"><dt>参见</dt><dd><a class="el" href="namespace_g_ft_1_1_sys.html#a37a2c6604e18995616f4d3c424845923" title="获取鼠标的绝对位置">Sys::getCursorPosition()</a> </dd></dl>
+
+</div>
+</div>
+<a id="a685973471d89b0978d86ccc385d36f1b" name="a685973471d89b0978d86ccc385d36f1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a685973471d89b0978d86ccc385d36f1b">&#9670;&#160;</a></span>getEventTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float GFt::Application::getEventTime </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>获取事件处理帧时长 </p>
+<dl class="section return"><dt>返回</dt><dd>事件处理帧时长(以微秒计) </dd></dl>
+
+</div>
+</div>
+<a id="ab3d3329349a3ad884b96ac65c1777814" name="ab3d3329349a3ad884b96ac65c1777814"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3d3329349a3ad884b96ac65c1777814">&#9670;&#160;</a></span>getFps()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double GFt::Application::getFps </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>获取目标帧率 </p>
+<dl class="section return"><dt>返回</dt><dd>目标帧率 </dd></dl>
+
+</div>
+</div>
+<a id="a50278b168049599eb4787c2586efb524" name="a50278b168049599eb4787c2586efb524"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50278b168049599eb4787c2586efb524">&#9670;&#160;</a></span>getRealFps()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float GFt::Application::getRealFps </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>获取真实帧率 </p>
+<dl class="section return"><dt>返回</dt><dd>真实帧率 </dd></dl>
+
+</div>
+</div>
+<a id="a259c6844da432c0320e0598584aa91e7" name="a259c6844da432c0320e0598584aa91e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a259c6844da432c0320e0598584aa91e7">&#9670;&#160;</a></span>getRenderTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float GFt::Application::getRenderTime </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>获取渲染帧时长 </p>
+<dl class="section return"><dt>返回</dt><dd>渲染帧时长(以毫秒计) </dd></dl>
+
+</div>
+</div>
+<a id="abfe759fb125dbb45a37e84411d02bea2" name="abfe759fb125dbb45a37e84411d02bea2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfe759fb125dbb45a37e84411d02bea2">&#9670;&#160;</a></span>getRoot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_block.html">Block</a> * GFt::Application::getRoot </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>获取根窗口节点 </p>
+<dl class="section return"><dt>返回</dt><dd>根窗口节点 </dd></dl>
+
+</div>
+</div>
+<a id="a5f43dff23d2303fd39bc9420d17fc918" name="a5f43dff23d2303fd39bc9420d17fc918"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f43dff23d2303fd39bc9420d17fc918">&#9670;&#160;</a></span>localPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::filesystem::path GFt::Application::localPath </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>获取应用程序的可执行文件所在的路径 </p>
+<p>此函数是惰性求值函数 </p><dl class="section return"><dt>返回</dt><dd>可执行文件所在的路径，若失败则返回空路径 </dd></dl>
+
+</div>
+</div>
+<a id="ace21db24e6d9f04d3c9e7809d5afb4ef" name="ace21db24e6d9f04d3c9e7809d5afb4ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace21db24e6d9f04d3c9e7809d5afb4ef">&#9670;&#160;</a></span>run()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GFt::Application::run </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>cilpO</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>运行程序 </p>
+<dl class="section return"><dt>返回</dt><dd>程序退出状态</dd></dl>
+<p>该函数效果等同于 <a class="el" href="#a08f594ec4c56616bd1990fa354ab80c0" title="运行程序">exec()</a> </p><dl class="section see"><dt>参见</dt><dd><a class="el" href="#a08f594ec4c56616bd1990fa354ab80c0" title="运行程序">exec()</a> </dd></dl>
+
+</div>
+</div>
+<a id="af95db619637633e2a90c887a7ba8e3ae" name="af95db619637633e2a90c887a7ba8e3ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af95db619637633e2a90c887a7ba8e3ae">&#9670;&#160;</a></span>setFps()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Application::setFps </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>fps</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>设置目标帧率 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fps</td><td>目标帧率</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>若所设定的帧率小于等于0, 则视为无帧率限制</p>
+<p>对于大多数设备而言, 推荐帧率值为 60 </p>
+
+</div>
+</div>
+<a id="a80d3fa62f9c3830ed16240d28278bacd" name="a80d3fa62f9c3830ed16240d28278bacd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80d3fa62f9c3830ed16240d28278bacd">&#9670;&#160;</a></span>shouldClose()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Application::shouldClose </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>退出程序 </p>
+<p>调用此函数会导致程序退出 </p>
+
+</div>
+</div>
+<a id="af586c385cccebd93671589ca07b2cdab" name="af586c385cccebd93671589ca07b2cdab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af586c385cccebd93671589ca07b2cdab">&#9670;&#160;</a></span>showCursor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GFt::Application::showCursor </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>show</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>设置鼠标是否可见 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">show</td><td>是否可见 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>之前鼠标是否可见 </dd></dl>
+
+</div>
+</div>
+<a id="a05d8011a330e421d4f7c07fae127ea79" name="a05d8011a330e421d4f7c07fae127ea79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05d8011a330e421d4f7c07fae127ea79">&#9670;&#160;</a></span>updateBlockHoverState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GFt::Application::updateBlockHoverState </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>更新鼠标悬浮状态 </p>
+<p>此函数用于通知应用更新 <a class="el" href="class_g_ft_1_1_block_hover_manager.html" title="鼠标悬停管理器，用于管理当前鼠标悬停块">BlockHoverManager</a> </p><dl class="section note"><dt>注解</dt><dd>该函数默认只会在捕获到鼠标事件时才会被调用，如果 <a class="el" href="class_g_ft_1_1_block.html" title="块对象">Block</a> 对象树含有具有位置动画的对象, 则需要在每一帧调用此函数来更新 <a class="el" href="class_g_ft_1_1_block_hover_manager.html" title="鼠标悬停管理器，用于管理当前鼠标悬停块">BlockHoverManager</a> 的状态以确保 <a class="el" href="class_g_ft_1_1_block_hover_manager.html" title="鼠标悬停管理器，用于管理当前鼠标悬停块">BlockHoverManager</a> 状态的正确性，通常直接将其连接到 onEventCall 信号以实现自动更新 <div class="fragment"><div class="line"><span class="comment">// 将 updateBlockHoverState 函数连接到 onEventCall 信号</span></div>
+<div class="line"><span class="comment">// 在 main 函数的开头添加以下代码即可</span></div>
+<div class="line"><a class="code hl_variable" href="class_g_ft_1_1_window.html#a824a6c28ffc8b711a9867a1c7779c6bf">Window::onWindowCreated</a>.connect([](<a class="code hl_class" href="class_g_ft_1_1_window.html">Window</a>* w) {</div>
+<div class="line">    <a class="code hl_variable" href="#a7d4a688a637d436c7b374d6a2adddcbc">Application::onEventCall</a>.connect(&amp;<a class="code hl_function" href="#a05d8011a330e421d4f7c07fae127ea79">Application::updateBlockHoverState</a>);</div>
+<div class="line">    });</div>
+<div class="ttc" id="aclass_g_ft_1_1_application_html_a05d8011a330e421d4f7c07fae127ea79"><div class="ttname"><a href="#a05d8011a330e421d4f7c07fae127ea79">GFt::Application::updateBlockHoverState</a></div><div class="ttdeci">static void updateBlockHoverState()</div><div class="ttdoc">更新鼠标悬浮状态</div><div class="ttdef"><b>定义</b> Application.cpp:127</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_application_html_a7d4a688a637d436c7b374d6a2adddcbc"><div class="ttname"><a href="#a7d4a688a637d436c7b374d6a2adddcbc">GFt::Application::onEventCall</a></div><div class="ttdeci">static Signal&lt; void &gt; onEventCall</div><div class="ttdoc">每一帧事件处理(之前)时触发此信号</div><div class="ttdef"><b>定义</b> Application.h:98</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_window_html"><div class="ttname"><a href="class_g_ft_1_1_window.html">GFt::Window</a></div><div class="ttdoc">全局窗口对象</div><div class="ttdef"><b>定义</b> Window.h:13</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_window_html_a824a6c28ffc8b711a9867a1c7779c6bf"><div class="ttname"><a href="class_g_ft_1_1_window.html#a824a6c28ffc8b711a9867a1c7779c6bf">GFt::Window::onWindowCreated</a></div><div class="ttdeci">static Signal&lt; Window * &gt; onWindowCreated</div><div class="ttdoc">窗口创建信号</div><div class="ttdef"><b>定义</b> Window.h:113</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">类成员变量说明</h2>
+<a id="a7d4a688a637d436c7b374d6a2adddcbc" name="a7d4a688a637d436c7b374d6a2adddcbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d4a688a637d436c7b374d6a2adddcbc">&#9670;&#160;</a></span>onEventCall</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; void &gt; GFt::Application::onEventCall</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>每一帧事件处理(之前)时触发此信号 </p>
+
+</div>
+</div>
+<a id="a18250611fa0618ed14e3682480196410" name="a18250611fa0618ed14e3682480196410"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18250611fa0618ed14e3682480196410">&#9670;&#160;</a></span>onRenderCall</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_signal.html">Signal</a>&lt; void &gt; GFt::Application::onRenderCall</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>每一帧渲染(之前)时触发此信号 </p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespace_g_ft.html">GFt</a></li><li class="navelem"><a href="class_g_ft_1_1_application.html">Application</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

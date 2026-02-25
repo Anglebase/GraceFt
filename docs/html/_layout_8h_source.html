@@ -1,0 +1,164 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/Layout.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_layout_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Layout.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="foldopen" id="foldopen00006" data-start="{" data-end="};">
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_layout.html">    6</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_layout.html#a9726c6ac542232898ec76b8aaeec0047">Layout</a> {</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>        <span class="keywordtype">int</span> leftPadding_{ 0 };</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>        <span class="keywordtype">int</span> topPadding_{ 0 };</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>        <span class="keywordtype">int</span> rightPadding_{ 0 };</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>        <span class="keywordtype">int</span> bottomPadding_{ 0 };</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <span class="keywordtype">bool</span> shouleUpdateLayout_{ <span class="keyword">true</span> };</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_layout.html#ac5e61d7f9c610227b5774fba7ee10a0b">   15</a></span>        <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">constexpr</span> <span class="keywordtype">float</span> <a class="code hl_variable" href="class_g_ft_1_1_layout.html#ac5e61d7f9c610227b5774fba7ee10a0b">Fixed</a> = -1.f;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_layout.html#a9726c6ac542232898ec76b8aaeec0047">   17</a></span>        <a class="code hl_function" href="class_g_ft_1_1_layout.html#a9726c6ac542232898ec76b8aaeec0047">Layout</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_layout.html#a2af3f22ab844676ad215792d4874cf88">   18</a></span>        <span class="keyword">virtual</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a2af3f22ab844676ad215792d4874cf88">~Layout</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a34384df7f42e3ba0646a0f033ec3d71d">setPadding</a>(<span class="keywordtype">int</span> padding);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a34384df7f42e3ba0646a0f033ec3d71d">setPadding</a>(<span class="keywordtype">int</span> leftright, <span class="keywordtype">int</span> topbottom);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a34384df7f42e3ba0646a0f033ec3d71d">setPadding</a>(<span class="keywordtype">int</span> left, <span class="keywordtype">int</span> top, <span class="keywordtype">int</span> right, <span class="keywordtype">int</span> bottom);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#ab7d0b5cc0d06e39876f93c870782cfe3">setLeftPadding</a>(<span class="keywordtype">int</span> left);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#aa1bb65c4f1a97e02aeb9f130a552d50d">setTopPadding</a>(<span class="keywordtype">int</span> top);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a5d0d9c867430044fd7e6f1cedae80e18">setRightPadding</a>(<span class="keywordtype">int</span> right);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a124eaef31a5b810fc690034d769b7d38">setBottomPadding</a>(<span class="keywordtype">int</span> bottom);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a4f7f908db3da0396168ca19362822056">getLeftPadding</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#aef0da46216277a11913cac19d017373b">getTopPadding</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#adc16cb2407e28d84ace6a9cd0434f998">getRightPadding</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keywordtype">int</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a49553daf8b2c250f3ff9c8c7cd9e0aae">getBottomPadding</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#a3864f2c8a251a6ef4a9d25aedbbbbbca">setShouldUpdateLayout</a>(<span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#ae1ae78eabb0528a7e45243a09127f861">shouldUpdateLayout</a> = <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_layout.html#ae1ae78eabb0528a7e45243a09127f861">shouldUpdateLayout</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    };</div>
+</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_a124eaef31a5b810fc690034d769b7d38"><div class="ttname"><a href="class_g_ft_1_1_layout.html#a124eaef31a5b810fc690034d769b7d38">GFt::Layout::setBottomPadding</a></div><div class="ttdeci">void setBottomPadding(int bottom)</div><div class="ttdoc">设置下边距</div><div class="ttdef"><b>定义</b> Layout.cpp:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_a2af3f22ab844676ad215792d4874cf88"><div class="ttname"><a href="class_g_ft_1_1_layout.html#a2af3f22ab844676ad215792d4874cf88">GFt::Layout::~Layout</a></div><div class="ttdeci">virtual ~Layout()=default</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_a34384df7f42e3ba0646a0f033ec3d71d"><div class="ttname"><a href="class_g_ft_1_1_layout.html#a34384df7f42e3ba0646a0f033ec3d71d">GFt::Layout::setPadding</a></div><div class="ttdeci">void setPadding(int padding)</div><div class="ttdoc">设置边距</div><div class="ttdef"><b>定义</b> Layout.cpp:6</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_a3864f2c8a251a6ef4a9d25aedbbbbbca"><div class="ttname"><a href="class_g_ft_1_1_layout.html#a3864f2c8a251a6ef4a9d25aedbbbbbca">GFt::Layout::setShouldUpdateLayout</a></div><div class="ttdeci">void setShouldUpdateLayout(bool shouldUpdateLayout=true)</div><div class="ttdoc">标记是否需要更新布局</div><div class="ttdef"><b>定义</b> Layout.cpp:48</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_a49553daf8b2c250f3ff9c8c7cd9e0aae"><div class="ttname"><a href="class_g_ft_1_1_layout.html#a49553daf8b2c250f3ff9c8c7cd9e0aae">GFt::Layout::getBottomPadding</a></div><div class="ttdeci">int getBottomPadding() const</div><div class="ttdoc">获取下边距</div><div class="ttdef"><b>定义</b> Layout.cpp:47</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_a4f7f908db3da0396168ca19362822056"><div class="ttname"><a href="class_g_ft_1_1_layout.html#a4f7f908db3da0396168ca19362822056">GFt::Layout::getLeftPadding</a></div><div class="ttdeci">int getLeftPadding() const</div><div class="ttdoc">获取左边距</div><div class="ttdef"><b>定义</b> Layout.cpp:44</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_a5d0d9c867430044fd7e6f1cedae80e18"><div class="ttname"><a href="class_g_ft_1_1_layout.html#a5d0d9c867430044fd7e6f1cedae80e18">GFt::Layout::setRightPadding</a></div><div class="ttdeci">void setRightPadding(int right)</div><div class="ttdoc">设置右边距</div><div class="ttdef"><b>定义</b> Layout.cpp:35</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_a9726c6ac542232898ec76b8aaeec0047"><div class="ttname"><a href="class_g_ft_1_1_layout.html#a9726c6ac542232898ec76b8aaeec0047">GFt::Layout::Layout</a></div><div class="ttdeci">Layout()=default</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_aa1bb65c4f1a97e02aeb9f130a552d50d"><div class="ttname"><a href="class_g_ft_1_1_layout.html#aa1bb65c4f1a97e02aeb9f130a552d50d">GFt::Layout::setTopPadding</a></div><div class="ttdeci">void setTopPadding(int top)</div><div class="ttdoc">设置上边距</div><div class="ttdef"><b>定义</b> Layout.cpp:31</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_ab7d0b5cc0d06e39876f93c870782cfe3"><div class="ttname"><a href="class_g_ft_1_1_layout.html#ab7d0b5cc0d06e39876f93c870782cfe3">GFt::Layout::setLeftPadding</a></div><div class="ttdeci">void setLeftPadding(int left)</div><div class="ttdoc">设置左边距</div><div class="ttdef"><b>定义</b> Layout.cpp:27</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_ac5e61d7f9c610227b5774fba7ee10a0b"><div class="ttname"><a href="class_g_ft_1_1_layout.html#ac5e61d7f9c610227b5774fba7ee10a0b">GFt::Layout::Fixed</a></div><div class="ttdeci">static constexpr float Fixed</div><div class="ttdoc">固定宽度占位值</div><div class="ttdef"><b>定义</b> Layout.h:15</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_adc16cb2407e28d84ace6a9cd0434f998"><div class="ttname"><a href="class_g_ft_1_1_layout.html#adc16cb2407e28d84ace6a9cd0434f998">GFt::Layout::getRightPadding</a></div><div class="ttdeci">int getRightPadding() const</div><div class="ttdoc">获取右边距</div><div class="ttdef"><b>定义</b> Layout.cpp:46</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_ae1ae78eabb0528a7e45243a09127f861"><div class="ttname"><a href="class_g_ft_1_1_layout.html#ae1ae78eabb0528a7e45243a09127f861">GFt::Layout::shouldUpdateLayout</a></div><div class="ttdeci">bool shouldUpdateLayout() const</div><div class="ttdoc">检查是否需要更新布局</div><div class="ttdef"><b>定义</b> Layout.cpp:51</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_layout_html_aef0da46216277a11913cac19d017373b"><div class="ttname"><a href="class_g_ft_1_1_layout.html#aef0da46216277a11913cac19d017373b">GFt::Layout::getTopPadding</a></div><div class="ttdeci">int getTopPadding() const</div><div class="ttdoc">获取上边距</div><div class="ttdef"><b>定义</b> Layout.cpp:45</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>Layout.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

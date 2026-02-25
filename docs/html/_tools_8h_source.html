@@ -1,0 +1,293 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/Tools.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_tools_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Tools.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;type_traits&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft_1_1literals.html">literals</a> {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_px(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> n);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_px(<span class="keywordtype">long</span> <span class="keywordtype">double</span> n);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_em(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> n);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_em(<span class="keywordtype">long</span> <span class="keywordtype">double</span> n);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>            <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga16013490c82378cd8c584f8afc145c8c">   49</a></span>        <span class="keywordtype">int</span> <a class="code hl_function" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga16013490c82378cd8c584f8afc145c8c">px</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> n) {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_floating_point_v&lt;T&gt;)</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_px(<span class="keyword">static_cast&lt;</span><span class="keywordtype">long</span> <span class="keywordtype">double</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_px(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        }</div>
+</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>            <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="}">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga3bff128acd532c462e4c8a32498bdd03">   59</a></span>        <span class="keywordtype">int</span> <a class="code hl_function" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga3bff128acd532c462e4c8a32498bdd03">em</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> n) {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_floating_point_v&lt;T&gt;)</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_em(<span class="keyword">static_cast&lt;</span><span class="keywordtype">long</span> <span class="keywordtype">double</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_em(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        }</div>
+</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_sw(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> n);</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_sw(<span class="keywordtype">long</span> <span class="keywordtype">double</span> n);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_sh(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> n);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_sh(<span class="keywordtype">long</span> <span class="keywordtype">double</span> n);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>            <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00101" data-start="{" data-end="}">
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga2e744872f789903cac54a6dd37b78715">  101</a></span>        <span class="keywordtype">int</span> <a class="code hl_function" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga2e744872f789903cac54a6dd37b78715">sw</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> n) {</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_floating_point_v&lt;T&gt;)</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_sw(<span class="keyword">static_cast&lt;</span><span class="keywordtype">long</span> <span class="keywordtype">double</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_sw(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        }</div>
+</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>            <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00111" data-start="{" data-end="}">
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno"><a class="line" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga4377509767ce5d5449b43e8c0e65f8b3">  111</a></span>        <span class="keywordtype">int</span> <a class="code hl_function" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga4377509767ce5d5449b43e8c0e65f8b3">sh</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> n) {</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_floating_point_v&lt;T&gt;)</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_sh(<span class="keyword">static_cast&lt;</span><span class="keywordtype">long</span> <span class="keywordtype">double</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_sh(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>        }</div>
+</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span> </div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_vw(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> n);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_vw(<span class="keywordtype">long</span> <span class="keywordtype">double</span> n);</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_vh(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> n);</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        <span class="keywordtype">int</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_vh(<span class="keywordtype">long</span> <span class="keywordtype">double</span> n);</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>            <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00145" data-start="{" data-end="}">
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno"><a class="line" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#gafe75bd8f7ff4c7ba5eb5cba722fbadad">  145</a></span>        <span class="keywordtype">int</span> <a class="code hl_function" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#gafe75bd8f7ff4c7ba5eb5cba722fbadad">vw</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> n) {</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_floating_point_v&lt;T&gt;)</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_vw(<span class="keyword">static_cast&lt;</span><span class="keywordtype">long</span> <span class="keywordtype">double</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_vw(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>        }</div>
+</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>            <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00155" data-start="{" data-end="}">
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga6c53e9e0340e7d0d51b04f926693bce0">  155</a></span>        <span class="keywordtype">int</span> <a class="code hl_function" href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga6c53e9e0340e7d0d51b04f926693bce0">vh</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> n) {</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_floating_point_v&lt;T&gt;)</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_vh(<span class="keyword">static_cast&lt;</span><span class="keywordtype">long</span> <span class="keywordtype">double</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>                <span class="keywordflow">return</span> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_vh(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span><span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        }</div>
+</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    }</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno"><a class="line" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">  163</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString</a> = std::basic_string&lt;T&gt;;</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> CharT&gt;</div>
+<div class="foldopen" id="foldopen00177" data-start="{" data-end="}">
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno"><a class="line" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">  177</a></span>    std::vector&lt;StdString&lt;CharT&gt;&gt; <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">split</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&amp; str, <span class="keyword">const</span> <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&amp; delimiter) {</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>        <span class="keywordflow">if</span> (delimiter.empty()) {</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>            <span class="keywordflow">return</span> { str };</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>        }</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>        std::vector&lt;StdString&lt;CharT&gt;&gt; result;</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>        <span class="keywordtype">size_t</span> pos = 0;</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>        <span class="keywordflow">while</span> (<span class="keyword">true</span>) {</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>            <span class="keywordtype">size_t</span> found = str.find(delimiter, pos);</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>            <span class="keywordflow">if</span> (found == <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;::npos</a>) {</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>                result.push_back(str.substr(pos));</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>            }</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>            result.push_back(str.substr(pos, found - pos));</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>            pos = found + delimiter.size();</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>        }</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    }</div>
+</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> CharT, <span class="keywordtype">size_t</span> N&gt;</div>
+<div class="foldopen" id="foldopen00198" data-start="{" data-end="}">
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno"><a class="line" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga69e656148a5adcd77233b646eeb6d164">  198</a></span>    std::vector&lt;StdString&lt;CharT&gt;&gt; <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">split</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&amp; str, <span class="keyword">const</span> CharT (&amp;delimiter)[<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2a8d9c307cb7f3c4a32822a51922d1ceaa">N</a>]) {</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">split</a>(str, <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>(delimiter));</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>    }</div>
+</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span></div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> CharT&gt;</div>
+<div class="foldopen" id="foldopen00205" data-start="{" data-end="}">
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno"><a class="line" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#gaab1873e18ccb330c16eba1f99be270ca">  205</a></span>    std::vector&lt;StdString&lt;CharT&gt;&gt; <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">split</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&amp; str, CharT delimiter) {</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">split</a>(str, <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>(1, delimiter));</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    }</div>
+</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span></div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> CharT&gt;</div>
+<div class="foldopen" id="foldopen00212" data-start="{" data-end="}">
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno"><a class="line" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga6750e8b437fe8df6dc1250b8c0e7a0cd">  212</a></span>    std::vector&lt;StdString&lt;CharT&gt;&gt; <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">split</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&amp; str, CharT* delimiter) {</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">split</a>(str, <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>(delimiter));</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>    }</div>
+</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span></div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> CharT&gt;</div>
+<div class="foldopen" id="foldopen00227" data-start="{" data-end="}">
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno"><a class="line" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">  227</a></span>    <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">join</a>(<span class="keyword">const</span> std::vector&lt;<a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&gt;&amp; strs, <span class="keyword">const</span> <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&amp; delimiter) {</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>        <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a> result;</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; str : strs) {</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>            result += str + delimiter;</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>        }</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>        <span class="keywordflow">return</span> result.substr(0, result.size() - delimiter.size());</div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>    }</div>
+</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span></div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> CharT, <span class="keywordtype">size_t</span> N&gt;</div>
+<div class="foldopen" id="foldopen00238" data-start="{" data-end="}">
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno"><a class="line" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#gad8aff2b141ee2191edddb888b1b4bbaa">  238</a></span>    <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">join</a>(<span class="keyword">const</span> std::vector&lt;<a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&gt;&amp; strs, <span class="keyword">const</span> CharT (&amp;delimiter)[<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2a8d9c307cb7f3c4a32822a51922d1ceaa">N</a>]) {</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">join</a>(strs, <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>(delimiter));</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>    }</div>
+</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span></div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> CharT&gt;</div>
+<div class="foldopen" id="foldopen00245" data-start="{" data-end="}">
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno"><a class="line" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga3d720b46f027c95a71ed10e2a5dff1a7">  245</a></span>    <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">join</a>(<span class="keyword">const</span> std::vector&lt;<a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&gt;&amp; strs, CharT delimiter) {</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">join</a>(strs, <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>(1, delimiter));</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>    }</div>
+</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span></div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> CharT&gt;</div>
+<div class="foldopen" id="foldopen00252" data-start="{" data-end="}">
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno"><a class="line" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga55e47451a71e8678f46472a602f768c6">  252</a></span>    <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">join</a>(<span class="keyword">const</span> std::vector&lt;<a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>&gt;&amp; strs, CharT* delimiter) {</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">join</a>(strs, <a class="code hl_typedef" href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">StdString&lt;CharT&gt;</a>(delimiter));</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>    }</div>
+</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>}</div>
+<div class="ttc" id="agroup___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0_html_ga32cc16917586d35cc3925c70e4d29442"><div class="ttname"><a href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga32cc16917586d35cc3925c70e4d29442">GFt::join</a></div><div class="ttdeci">StdString&lt; CharT &gt; join(const std::vector&lt; StdString&lt; CharT &gt; &gt; &amp;strs, const StdString&lt; CharT &gt; &amp;delimiter)</div><div class="ttdoc">字符串拼接函数</div><div class="ttdef"><b>定义</b> Tools.h:227</div></div>
+<div class="ttc" id="agroup___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0_html_ga7cc0f357d0d4485f6be7e2b98963729b"><div class="ttname"><a href="group___xE5_xAD_x97_xE7_xAC_xA6_xE4_xB8_xB2_xE6_x93_x8D_xE4_xBD_x9C_xE5_x87_xBD_xE6_x95_xB0.html#ga7cc0f357d0d4485f6be7e2b98963729b">GFt::split</a></div><div class="ttdeci">std::vector&lt; StdString&lt; CharT &gt; &gt; split(const StdString&lt; CharT &gt; &amp;str, const StdString&lt; CharT &gt; &amp;delimiter)</div><div class="ttdoc">字符串分割函数</div><div class="ttdef"><b>定义</b> Tools.h:177</div></div>
+<div class="ttc" id="agroup___xE6_x9E_x9A_xE4_xB8_xBE_html_ggad4cc0aeb1aafaf6155c13d69069fddf2a8d9c307cb7f3c4a32822a51922d1ceaa"><div class="ttname"><a href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2a8d9c307cb7f3c4a32822a51922d1ceaa">GFt::Key::N</a></div><div class="ttdeci">@ N</div><div class="ttdoc">N 键</div><div class="ttdef"><b>定义</b> Event.h:87</div></div>
+<div class="ttc" id="agroup___xE6_x9E_x9A_xE4_xB8_xBE_html_ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3"><div class="ttname"><a href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">GFt::Key::T</a></div><div class="ttdeci">@ T</div><div class="ttdoc">T 键</div><div class="ttdef"><b>定义</b> Event.h:93</div></div>
+<div class="ttc" id="agroup___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D_html_ga16013490c82378cd8c584f8afc145c8c"><div class="ttname"><a href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga16013490c82378cd8c584f8afc145c8c">GFt::literals::px</a></div><div class="ttdeci">int px(T n)</div><div class="ttdoc">设备无关的非字面量定义</div><div class="ttdef"><b>定义</b> Tools.h:49</div></div>
+<div class="ttc" id="agroup___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D_html_ga2e744872f789903cac54a6dd37b78715"><div class="ttname"><a href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga2e744872f789903cac54a6dd37b78715">GFt::literals::sw</a></div><div class="ttdeci">int sw(T n)</div><div class="ttdoc">百分比映射的窗口宽度单位 (unsigned long long)</div><div class="ttdef"><b>定义</b> Tools.h:101</div></div>
+<div class="ttc" id="agroup___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D_html_ga3bff128acd532c462e4c8a32498bdd03"><div class="ttname"><a href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga3bff128acd532c462e4c8a32498bdd03">GFt::literals::em</a></div><div class="ttdeci">int em(T n)</div><div class="ttdoc">设备无关的非字面量定义</div><div class="ttdef"><b>定义</b> Tools.h:59</div></div>
+<div class="ttc" id="agroup___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D_html_ga4377509767ce5d5449b43e8c0e65f8b3"><div class="ttname"><a href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga4377509767ce5d5449b43e8c0e65f8b3">GFt::literals::sh</a></div><div class="ttdeci">int sh(T n)</div><div class="ttdoc">设备无关的非字面量定义</div><div class="ttdef"><b>定义</b> Tools.h:111</div></div>
+<div class="ttc" id="agroup___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D_html_ga6c53e9e0340e7d0d51b04f926693bce0"><div class="ttname"><a href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#ga6c53e9e0340e7d0d51b04f926693bce0">GFt::literals::vh</a></div><div class="ttdeci">int vh(T n)</div><div class="ttdoc">设备无关的非字面量定义</div><div class="ttdef"><b>定义</b> Tools.h:155</div></div>
+<div class="ttc" id="agroup___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D_html_gafe75bd8f7ff4c7ba5eb5cba722fbadad"><div class="ttname"><a href="group___xE8_xAE_xBE_xE5_xA4_x87_xE6_x97_xA0_xE5_x85_xB3_xE5_x8D_x95_xE4_xBD_x8D.html#gafe75bd8f7ff4c7ba5eb5cba722fbadad">GFt::literals::vw</a></div><div class="ttdeci">int vw(T n)</div><div class="ttdoc">设备无关的非字面量定义</div><div class="ttdef"><b>定义</b> Tools.h:145</div></div>
+<div class="ttc" id="anamespace_g_ft_1_1literals_html"><div class="ttname"><a href="namespace_g_ft_1_1literals.html">GFt::literals</a></div><div class="ttdoc">字面量定义</div><div class="ttdef"><b>定义</b> Color.h:77</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+<div class="ttc" id="anamespace_g_ft_html_a07eeec0df47eb4e14bb97af2779afc78"><div class="ttname"><a href="namespace_g_ft.html#a07eeec0df47eb4e14bb97af2779afc78">GFt::StdString</a></div><div class="ttdeci">std::basic_string&lt; T &gt; StdString</div><div class="ttdef"><b>定义</b> Tools.h:163</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>Tools.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

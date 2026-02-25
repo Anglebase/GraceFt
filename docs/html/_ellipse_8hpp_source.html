@@ -1,0 +1,184 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/Ellipse.hpp 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_ellipse_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Ellipse.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;GraceFt/Rect.hpp&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <span class="keyword">requires</span> std::is_arithmetic_v&lt;T&gt;</div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html">   14</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">Ellipse</a> {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <a class="code hl_class" href="class_g_ft_1_1_rect.html">Rect&lt;T&gt;</a> rect_;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">   19</a></span>        <span class="keyword">constexpr</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">Ellipse</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_rect.html">Rect&lt;T&gt;</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a90a5c60ea63fa48337f980c92bcf9197">rect</a>) : rect_(<a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a90a5c60ea63fa48337f980c92bcf9197">rect</a>) { rect_.normalize(); }</div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="}">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#ac6107e76cdf660c37bfad4219d50cdfc">   24</a></span>        <span class="keyword">constexpr</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#ac6107e76cdf660c37bfad4219d50cdfc">Ellipse</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a7032985992ec6ccbd5dc922e9cbcb616">center</a>, <a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#acc3036ed10fba23e5f25f6b2d8fc4233">rx</a>, <a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a65af9a1725c5102561aabc97d3afd7a3">ry</a>)</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>            : rect_(<a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a7032985992ec6ccbd5dc922e9cbcb616">center</a>.x - <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#acc3036ed10fba23e5f25f6b2d8fc4233">rx</a>, <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a7032985992ec6ccbd5dc922e9cbcb616">center</a>.y - <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a65af9a1725c5102561aabc97d3afd7a3">ry</a>, 2 * <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#acc3036ed10fba23e5f25f6b2d8fc4233">rx</a>, 2 * <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a65af9a1725c5102561aabc97d3afd7a3">ry</a>) {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>            rect_.normalize();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        }</div>
+</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#a78bbd54655e88dfacaf2d5a6c2042e70">   31</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a78bbd54655e88dfacaf2d5a6c2042e70">operator==</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">Ellipse&lt;T&gt;</a>&amp; other)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> rect_ == other.rect_; }</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#aeb1e6cb4afdc19989d3323fc3df13043">   35</a></span>        <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#aeb1e6cb4afdc19989d3323fc3df13043">operator!=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">Ellipse&lt;T&gt;</a>&amp; other)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> !(*<span class="keyword">this</span> == other); }</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#a90a5c60ea63fa48337f980c92bcf9197">   39</a></span>        <span class="keyword">constexpr</span> <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_rect.html">Rect&lt;T&gt;</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a90a5c60ea63fa48337f980c92bcf9197">rect</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> rect_; }</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#a35746ab85095cd6cbcfd1f48907715b4">   42</a></span>        <span class="keyword">constexpr</span> <a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a35746ab85095cd6cbcfd1f48907715b4">width</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> rect_.width(); }</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#afacd9b665f8a7d1fd18566f3b17da8ad">   45</a></span>        <span class="keyword">constexpr</span> <a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#afacd9b665f8a7d1fd18566f3b17da8ad">height</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> rect_.height(); }</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#a7032985992ec6ccbd5dc922e9cbcb616">   48</a></span>        <span class="keyword">constexpr</span> <a class="code hl_class" href="class_g_ft_1_1_point.html">Point&lt;T&gt;</a> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a7032985992ec6ccbd5dc922e9cbcb616">center</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> rect_.center(); }</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#acc3036ed10fba23e5f25f6b2d8fc4233">   51</a></span>        <span class="keyword">constexpr</span> <a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#acc3036ed10fba23e5f25f6b2d8fc4233">rx</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> rect_.width() / 2; }</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#a65af9a1725c5102561aabc97d3afd7a3">   54</a></span>        <span class="keyword">constexpr</span> <a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a65af9a1725c5102561aabc97d3afd7a3">ry</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> rect_.height() / 2; }</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#ab135f1986151f1afeb65edb29063ac03">   57</a></span>        <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#ab135f1986151f1afeb65edb29063ac03">area</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> M_PI * (rect_.width() / 2) * (rect_.height() / 2); }</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="foldopen" id="foldopen00063" data-start="{" data-end="}">
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#a8ba9bba78429f005ff9d0dd7b7e2145a">   63</a></span>        <span class="keyword">friend</span> std::ostream&amp; <a class="code hl_friend" href="class_g_ft_1_1_ellipse.html#a8ba9bba78429f005ff9d0dd7b7e2145a">operator&lt;&lt;</a>(std::ostream&amp; os, <span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">Ellipse&lt;T&gt;</a>&amp; elliptic) {</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>            os &lt;&lt; <span class="stringliteral">&quot;Ellipse(&quot;</span> &lt;&lt; elliptic.rect_ &lt;&lt; <span class="stringliteral">&quot;)&quot;</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>            <span class="keywordflow">return</span> os;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        }</div>
+</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keyword">template</span>&lt;<span class="keyword">typename</span> U&gt;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>            <span class="keyword">requires</span> std::is_arithmetic_v&lt;U&gt;</div>
+<div class="foldopen" id="foldopen00072" data-start="{" data-end="}">
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_ellipse.html#a645518fb3db0759a72874e6fada5eff8">   72</a></span>        <span class="keyword">constexpr</span> <span class="keyword">operator</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">Ellipse&lt;U&gt;</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">Ellipse&lt;U&gt;</a>(this-&gt;rect_);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        }</div>
+</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    };</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga5430da847cc5733ecf43031a6c2437fa">   79</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga5430da847cc5733ecf43031a6c2437fa">iEllipse</a> = <a class="code hl_class" href="class_g_ft_1_1_ellipse.html">Ellipse&lt;int&gt;</a>;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga1f900a7b860b52a23bd76ba8167f79ae">   82</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga1f900a7b860b52a23bd76ba8167f79ae">fEllipse</a> = <a class="code hl_class" href="class_g_ft_1_1_ellipse.html">Ellipse&lt;float&gt;</a>;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html">GFt::Ellipse</a></div><div class="ttdoc">椭圆类</div><div class="ttdef"><b>定义</b> Ellipse.hpp:14</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_a35746ab85095cd6cbcfd1f48907715b4"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#a35746ab85095cd6cbcfd1f48907715b4">GFt::Ellipse::width</a></div><div class="ttdeci">constexpr T width() const</div><div class="ttdoc">椭圆的宽度</div><div class="ttdef"><b>定义</b> Ellipse.hpp:42</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_a57fc59e5bf437cbe6cf21bf91f9cdd1a"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#a57fc59e5bf437cbe6cf21bf91f9cdd1a">GFt::Ellipse::Ellipse</a></div><div class="ttdeci">constexpr Ellipse(const Rect&lt; T &gt; &amp;rect)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> Ellipse.hpp:19</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_a65af9a1725c5102561aabc97d3afd7a3"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#a65af9a1725c5102561aabc97d3afd7a3">GFt::Ellipse&lt; int &gt;::ry</a></div><div class="ttdeci">constexpr int ry() const</div><div class="ttdef"><b>定义</b> Ellipse.hpp:54</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_a7032985992ec6ccbd5dc922e9cbcb616"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#a7032985992ec6ccbd5dc922e9cbcb616">GFt::Ellipse&lt; int &gt;::center</a></div><div class="ttdeci">constexpr Point&lt; int &gt; center() const</div><div class="ttdef"><b>定义</b> Ellipse.hpp:48</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_a78bbd54655e88dfacaf2d5a6c2042e70"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#a78bbd54655e88dfacaf2d5a6c2042e70">GFt::Ellipse::operator==</a></div><div class="ttdeci">constexpr bool operator==(const Ellipse&lt; T &gt; &amp;other) const</div><div class="ttdoc">判断两个椭圆是否相同</div><div class="ttdef"><b>定义</b> Ellipse.hpp:31</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_a8ba9bba78429f005ff9d0dd7b7e2145a"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#a8ba9bba78429f005ff9d0dd7b7e2145a">GFt::Ellipse::operator&lt;&lt;</a></div><div class="ttdeci">friend std::ostream &amp; operator&lt;&lt;(std::ostream &amp;os, const Ellipse&lt; T &gt; &amp;elliptic)</div><div class="ttdoc">流操作运算符</div><div class="ttdef"><b>定义</b> Ellipse.hpp:63</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_a90a5c60ea63fa48337f980c92bcf9197"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#a90a5c60ea63fa48337f980c92bcf9197">GFt::Ellipse&lt; int &gt;::rect</a></div><div class="ttdeci">constexpr const Rect&lt; int &gt; &amp; rect() const</div><div class="ttdef"><b>定义</b> Ellipse.hpp:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_ab135f1986151f1afeb65edb29063ac03"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#ab135f1986151f1afeb65edb29063ac03">GFt::Ellipse::area</a></div><div class="ttdeci">constexpr auto area() const</div><div class="ttdoc">椭圆的面积</div><div class="ttdef"><b>定义</b> Ellipse.hpp:57</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_ac6107e76cdf660c37bfad4219d50cdfc"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#ac6107e76cdf660c37bfad4219d50cdfc">GFt::Ellipse::Ellipse</a></div><div class="ttdeci">constexpr Ellipse(const Point&lt; T &gt; &amp;center, T rx, T ry)</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> Ellipse.hpp:24</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_acc3036ed10fba23e5f25f6b2d8fc4233"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#acc3036ed10fba23e5f25f6b2d8fc4233">GFt::Ellipse&lt; int &gt;::rx</a></div><div class="ttdeci">constexpr int rx() const</div><div class="ttdef"><b>定义</b> Ellipse.hpp:51</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_aeb1e6cb4afdc19989d3323fc3df13043"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#aeb1e6cb4afdc19989d3323fc3df13043">GFt::Ellipse::operator!=</a></div><div class="ttdeci">constexpr bool operator!=(const Ellipse&lt; T &gt; &amp;other) const</div><div class="ttdoc">判断两个椭圆是否不同</div><div class="ttdef"><b>定义</b> Ellipse.hpp:35</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_ellipse_html_afacd9b665f8a7d1fd18566f3b17da8ad"><div class="ttname"><a href="class_g_ft_1_1_ellipse.html#afacd9b665f8a7d1fd18566f3b17da8ad">GFt::Ellipse::height</a></div><div class="ttdeci">constexpr T height() const</div><div class="ttdoc">椭圆的高度</div><div class="ttdef"><b>定义</b> Ellipse.hpp:45</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_point_html"><div class="ttname"><a href="class_g_ft_1_1_point.html">GFt::Point</a></div><div class="ttdoc">泛型点类</div><div class="ttdef"><b>定义</b> Point.hpp:22</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_rect_html"><div class="ttname"><a href="class_g_ft_1_1_rect.html">GFt::Rect</a></div><div class="ttdoc">矩形模板类</div><div class="ttdef"><b>定义</b> Rect.hpp:26</div></div>
+<div class="ttc" id="agroup___xE6_x9E_x9A_xE4_xB8_xBE_html_ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3"><div class="ttname"><a href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">GFt::Key::T</a></div><div class="ttdeci">@ T</div><div class="ttdoc">T 键</div><div class="ttdef"><b>定义</b> Event.h:93</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_ga1f900a7b860b52a23bd76ba8167f79ae"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga1f900a7b860b52a23bd76ba8167f79ae">GFt::fEllipse</a></div><div class="ttdeci">Ellipse&lt; float &gt; fEllipse</div><div class="ttdoc">浮点椭圆类型</div><div class="ttdef"><b>定义</b> Ellipse.hpp:82</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_ga5430da847cc5733ecf43031a6c2437fa"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga5430da847cc5733ecf43031a6c2437fa">GFt::iEllipse</a></div><div class="ttdeci">Ellipse&lt; int &gt; iEllipse</div><div class="ttdoc">整数椭圆类型</div><div class="ttdef"><b>定义</b> Ellipse.hpp:79</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>Ellipse.hpp</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

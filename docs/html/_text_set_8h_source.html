@@ -1,0 +1,158 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/TextSet.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_text_set_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">TextSet.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;GraceFt/Font.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;GraceFt/Color.h&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_text_set.html">   11</a></span>    <span class="keyword">class </span><a class="code hl_function" href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">TextSet</a> {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_text_set.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">   12</a></span>        <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_friend" href="class_g_ft_1_1_text_set.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">Graphics</a>;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <a class="code hl_class" href="class_g_ft_1_1_font.html">Font</a> font_;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> color_;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keywordtype">bool</span> transparent_ = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">TextSet</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; color, <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_font.html">Font</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a7d85f08ced6a9cb1b2061aa0a0fd1f88">font</a> = <a class="code hl_class" href="class_g_ft_1_1_font.html">Font</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587">L</a><span class="stringliteral">&quot;宋体&quot;</span>));</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_text_set.html#ae59fb7ebbfeeddec4fa2c9faf0903358">   21</a></span>        <a class="code hl_function" href="class_g_ft_1_1_text_set.html#ae59fb7ebbfeeddec4fa2c9faf0903358">TextSet</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">TextSet</a>&amp; other) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_text_set.html#a9b0b499209bd7627d6582f1bf0860a30">   22</a></span>        <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a9b0b499209bd7627d6582f1bf0860a30">TextSet</a>(<a class="code hl_function" href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">TextSet</a>&amp;&amp; other) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_text_set.html#a625e2e25b8d7d1af072045d22617eefc">   23</a></span>        <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">TextSet</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a625e2e25b8d7d1af072045d22617eefc">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">TextSet</a>&amp; other) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_text_set.html#a0e5928a28bf56c391f80bebac26d33d0">   24</a></span>        <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">TextSet</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a0e5928a28bf56c391f80bebac26d33d0">operator=</a>(<a class="code hl_function" href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">TextSet</a>&amp;&amp; other) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <a class="code hl_class" href="class_g_ft_1_1_font.html">Font</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a7d85f08ced6a9cb1b2061aa0a0fd1f88">font</a>();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_font.html">Font</a>&amp; <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a7d85f08ced6a9cb1b2061aa0a0fd1f88">font</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_text_set.html#ad1431a3da93a510cd22a858222e3b1c7">setColor</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a>&amp; color);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a01c3ed2f6c33ae871a69d4c7a0a0a120">setTransparent</a>(<span class="keywordtype">bool</span> transparent);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <a class="code hl_class" href="class_g_ft_1_1_color.html">Color</a> <a class="code hl_function" href="class_g_ft_1_1_text_set.html#a864646113ef88b7b02cabf03904610ee">getColor</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="class_g_ft_1_1_text_set.html#aadf80a0f4ecd98fb542b5b35bfb9a7c6">isTransparent</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    };</div>
+</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>}</div>
+<div class="ttc" id="aclass_g_ft_1_1_color_html"><div class="ttname"><a href="class_g_ft_1_1_color.html">GFt::Color</a></div><div class="ttdoc">颜色类</div><div class="ttdef"><b>定义</b> Color.h:13</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_font_html"><div class="ttname"><a href="class_g_ft_1_1_font.html">GFt::Font</a></div><div class="ttdoc">字体类</div><div class="ttdef"><b>定义</b> Font.h:46</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_a01c3ed2f6c33ae871a69d4c7a0a0a120"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#a01c3ed2f6c33ae871a69d4c7a0a0a120">GFt::TextSet::setTransparent</a></div><div class="ttdeci">void setTransparent(bool transparent)</div><div class="ttdoc">设置文本背景模式</div><div class="ttdef"><b>定义</b> TextSet.cpp:15</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_a0e5928a28bf56c391f80bebac26d33d0"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#a0e5928a28bf56c391f80bebac26d33d0">GFt::TextSet::operator=</a></div><div class="ttdeci">TextSet &amp; operator=(TextSet &amp;&amp;other)=default</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_a625e2e25b8d7d1af072045d22617eefc"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#a625e2e25b8d7d1af072045d22617eefc">GFt::TextSet::operator=</a></div><div class="ttdeci">TextSet &amp; operator=(const TextSet &amp;other)=default</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_a7d85f08ced6a9cb1b2061aa0a0fd1f88"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#a7d85f08ced6a9cb1b2061aa0a0fd1f88">GFt::TextSet::font</a></div><div class="ttdeci">Font &amp; font()</div><div class="ttdoc">字体设置</div><div class="ttdef"><b>定义</b> TextSet.cpp:10</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_a864646113ef88b7b02cabf03904610ee"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#a864646113ef88b7b02cabf03904610ee">GFt::TextSet::getColor</a></div><div class="ttdeci">Color getColor() const</div><div class="ttdoc">获取颜色</div><div class="ttdef"><b>定义</b> TextSet.cpp:16</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_a8bd7356aca12a4d0c905c04e4f298ef1"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#a8bd7356aca12a4d0c905c04e4f298ef1">GFt::TextSet::TextSet</a></div><div class="ttdeci">TextSet(const Color &amp;color, const Font &amp;font=Font(L&quot;宋体&quot;))</div><div class="ttdoc">构造函数</div><div class="ttdef"><b>定义</b> TextSet.cpp:7</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_a9b0b499209bd7627d6582f1bf0860a30"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#a9b0b499209bd7627d6582f1bf0860a30">GFt::TextSet::TextSet</a></div><div class="ttdeci">TextSet(TextSet &amp;&amp;other)=default</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_aadf80a0f4ecd98fb542b5b35bfb9a7c6"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#aadf80a0f4ecd98fb542b5b35bfb9a7c6">GFt::TextSet::isTransparent</a></div><div class="ttdeci">bool isTransparent() const</div><div class="ttdoc">获取文本背景模式</div><div class="ttdef"><b>定义</b> TextSet.cpp:24</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_ad1431a3da93a510cd22a858222e3b1c7"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#ad1431a3da93a510cd22a858222e3b1c7">GFt::TextSet::setColor</a></div><div class="ttdeci">void setColor(const Color &amp;color)</div><div class="ttdoc">设置颜色</div><div class="ttdef"><b>定义</b> TextSet.cpp:12</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_ae59fb7ebbfeeddec4fa2c9faf0903358"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#ae59fb7ebbfeeddec4fa2c9faf0903358">GFt::TextSet::TextSet</a></div><div class="ttdeci">TextSet(const TextSet &amp;other)=default</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html_ae5cfe0c0e0b06d536d5814bd1ff4818f"><div class="ttname"><a href="class_g_ft_1_1_text_set.html#ae5cfe0c0e0b06d536d5814bd1ff4818f">GFt::TextSet::Graphics</a></div><div class="ttdeci">friend class Graphics</div><div class="ttdef"><b>定义</b> TextSet.h:12</div></div>
+<div class="ttc" id="agroup___xE6_x9E_x9A_xE4_xB8_xBE_html_ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587"><div class="ttname"><a href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587">GFt::Key::L</a></div><div class="ttdeci">@ L</div><div class="ttdoc">L 键</div><div class="ttdef"><b>定义</b> Event.h:85</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><b>TextSet.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

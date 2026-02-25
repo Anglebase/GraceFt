@@ -1,0 +1,383 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: GraceFt 教程</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('md_doc_2def_2edu.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">GraceFt 教程 </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="autotoc_md0"></a></p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+基本介绍</h1>
+<p>GraceFt 是一款基于 C++ 开源图形引擎 <a href="https://club.xege.org/">EGE(Easy Graphics Engine)</a> 的图形应用程序框架，GracFt 基于<a href="https://opensource.org/licenses/MIT">MIT</a>开源协议开源。GraceFt 的一大特色是它完全基于原生的C++实现了声明式的界面编程模型，使得界面开发更加简单、直观。GraecFt 的主要内容全部位于命名空间 <a class="el" href="namespace_g_ft.html" title="GraceFt库的命名空间">GFt</a> 下, <a class="el" href="namespace_g_ft.html" title="GraceFt库的命名空间">GFt</a> 中分为3个主要模块: <a class="el" href="namespace_g_ft_1_1_u_i.html" title="声明式UI框架">GFt::UI</a> 、 <a class="el" href="namespace_g_ft_1_1_widget.html" title="定义式UI库">GFt::Widget</a> 和 <a class="el" href="namespace_g_ft.html" title="GraceFt库的命名空间">GFt</a> 根命名空间。GFt 的根命名空间提供了一系列基础设施, <a class="el" href="namespace_g_ft_1_1_widget.html" title="定义式UI库">GFt::Widget</a> 提供了一些常用部件, <a class="el" href="namespace_g_ft_1_1_u_i.html" title="声明式UI框架">GFt::UI</a> 提供了声明式的界面编程模型的实现支持；其次 <a class="el" href="namespace_g_ft.html" title="GraceFt库的命名空间">GFt</a> 中还有 <a class="el" href="namespace_g_ft_1_1literals.html" title="字面量定义">GFt::literals</a> 命名空间提供了一些方便的字面量定义。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+环境配置</h1>
+<ol type="1">
+<li><b>确保你的电脑上已经安装了至少支持 C++20 的编译器</b>: GracFt 是基于 C++20 开发的，所以你的编译器必须支持 C++20 才能编译 GraceFt 项目</li>
+<li><b>确保你的电脑上已经安装了 CMake 3.22 或以上版本</b>: GraceFt 项目是使用 CMake 构建的，所以你需要确保你的电脑上已经安装了 CMake 3.22 或以上版本</li>
+<li><b>下载项目模板或手动配置项目环境</b>: 你可以从 <a href="https://github.com/Graceful-Engineering-Team/GraceFt">Github</a> 下载项目模板，或者手动配置自己习惯的项目环境</li>
+<li><b>从此刻开始，你就可以开始编写你的 GraceFt 项目了！</b></li>
+</ol>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Hello World</h1>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+定义式界面编程模型</h2>
+<p>下面是一个简单的 "Hello World" 程序，展示了如何基于定义式的界面编程模型，使用 GraceFt 编写一个窗口程序：</p>
+<p><b>首先，你需要包含构建应用程序相关的 GraceFt 头文件：</b> </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;GraceFt/Application.h&gt;</span></div>
+</div><!-- fragment --><p> 在这个文件中定义了一个 <span class="tt"><a class="el" href="class_g_ft_1_1_application.html" title="应用程序类">GFt::Application</a></span> 类，它是 GraceFt 应用程序的入口类，掌管着整个应用程序的事件循环。</p>
+<p><b>同时，也需要包含一个用于构建窗口的头文件：</b> </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;GraceFt/Window.h&gt;</span></div>
+</div><!-- fragment --><p> 在这个文件中定义了一个 <span class="tt"><a class="el" href="class_g_ft_1_1_window.html" title="全局窗口对象">GFt::Window</a></span> 类，它管理着窗口的各种属性和行为，它是由单例模式+工厂模式实现的，这意味着你只能创建一个 <span class="tt"><a class="el" href="class_g_ft_1_1_window.html" title="全局窗口对象">GFt::Window</a></span> 对象。</p>
+<p><b>接下来就是 GraceFt 的核心了，你需要包含一个头文件来创建UI对象：</b> </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;GraceFt/Block.h&gt;</span></div>
+</div><!-- fragment --><p> 这个头文件定义了一个 <span class="tt"><a class="el" href="class_g_ft_1_1_block.html" title="块对象">GFt::Block</a></span> 类，它是 GraceFt 界面编程模型的核心类，也是所有界面元素的基类，你可以通过继承 <span class="tt"><a class="el" href="class_g_ft_1_1_block.html" title="块对象">GFt::Block</a></span> 类来创建各种类型的界面元素。</p>
+<p><b>通过继承 <span class="tt"><a class="el" href="class_g_ft_1_1_block.html" title="块对象">GFt::Block</a></span> 类，你就可以创建你的第一个界面元素了，比如一个 <span class="tt">GFt::HelloBlock</span> 对象：</b> </p><div class="fragment"><div class="line"><span class="keyword">class </span>HelloBlock : <span class="keyword">public</span> <a class="code hl_class" href="class_g_ft_1_1_block.html">GFt::Block</a></div>
+<div class="line">{</div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line">    <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a6feeb1a194d653f5513c1ebfb02384fb">onDraw</a>(<a class="code hl_class" href="class_g_ft_1_1_graphics.html">GFt::Graphics</a>&amp; g)<span class="keyword"> override </span>{</div>
+<div class="line">        <span class="keyword">auto</span> r = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a>{ <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>().<a class="code hl_function" href="class_g_ft_1_1_rect.html#a63d2cc467c9f93f56cc7bd0a08c20429">size</a>() };</div>
+<div class="line">        g.<a class="code hl_function" href="class_g_ft_1_1_graphics.html#a3244b269007f751338b7ab9d3a93216a">drawText</a>(L<span class="stringliteral">&quot;Hello World!&quot;</span>, r, <a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a7e1b1f4f903c5f00f09e5812c2fa8c24">GFt::TextAlign::Center</a> | <a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74">GFt::TextAlign::Middle</a>);</div>
+<div class="line">    }</div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line">    HelloBlock(<span class="keyword">const</span> iRect&amp; rect, Block* parent = <span class="keyword">nullptr</span>, <span class="keywordtype">int</span> zIndex = 0)</div>
+<div class="line">        : Block(rect, parent, zIndex) {}</div>
+<div class="line">};</div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html"><div class="ttname"><a href="class_g_ft_1_1_block.html">GFt::Block</a></div><div class="ttdoc">块对象</div><div class="ttdef"><b>定义</b> Block.h:17</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html_a6feeb1a194d653f5513c1ebfb02384fb"><div class="ttname"><a href="class_g_ft_1_1_block.html#a6feeb1a194d653f5513c1ebfb02384fb">GFt::Block::onDraw</a></div><div class="ttdeci">void onDraw(Graphics &amp;g) override</div><div class="ttdoc">此函数用于绘制内容</div><div class="ttdef"><b>定义</b> Block.cpp:50</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graph_interface_html_a99c0544fcbbb56c689fe6e3964b6a55d"><div class="ttname"><a href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">GFt::GraphInterface::rect</a></div><div class="ttdeci">const iRect &amp; rect() const</div><div class="ttdef"><b>定义</b> GraphInterface.cpp:40</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graphics_html"><div class="ttname"><a href="class_g_ft_1_1_graphics.html">GFt::Graphics</a></div><div class="ttdoc">绘图接口类</div><div class="ttdef"><b>定义</b> Graphics.h:39</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graphics_html_a3244b269007f751338b7ab9d3a93216a"><div class="ttname"><a href="class_g_ft_1_1_graphics.html#a3244b269007f751338b7ab9d3a93216a">GFt::Graphics::drawText</a></div><div class="ttdeci">int drawText(const std::wstring &amp;text, const fPoint &amp;pos, const std::vector&lt; std::wstring &gt; &amp;fonts={}, bool show=true)</div><div class="ttdoc">在指定位置绘制文本</div><div class="ttdef"><b>定义</b> Graphics.cpp:393</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_rect_html_a63d2cc467c9f93f56cc7bd0a08c20429"><div class="ttname"><a href="class_g_ft_1_1_rect.html#a63d2cc467c9f93f56cc7bd0a08c20429">GFt::Rect::size</a></div><div class="ttdeci">constexpr Size&lt; T &gt; &amp; size()</div><div class="ttdoc">矩形大小</div><div class="ttdef"><b>定义</b> Rect.hpp:82</div></div>
+<div class="ttc" id="agroup___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE_html_gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74"><div class="ttname"><a href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74">GFt::Middle</a></div><div class="ttdeci">@ Middle</div><div class="ttdoc">垂直居中</div><div class="ttdef"><b>定义</b> Graphics.h:31</div></div>
+<div class="ttc" id="agroup___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE_html_gga1379e5434ac9b81a8d3790efb3e642e7a7e1b1f4f903c5f00f09e5812c2fa8c24"><div class="ttname"><a href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a7e1b1f4f903c5f00f09e5812c2fa8c24">GFt::Center</a></div><div class="ttdeci">@ Center</div><div class="ttdoc">水平居中</div><div class="ttdef"><b>定义</b> Graphics.h:28</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaabf19a3333049b895935c4ff20d7fded"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a></div><div class="ttdeci">Rect&lt; int &gt; iRect</div><div class="ttdoc">整数型矩形类型</div><div class="ttdef"><b>定义</b> Rect.hpp:176</div></div>
+</div><!-- fragment --><p> 新的 <span class="tt">HelloBlock</span> 类继承自 <span class="tt"><a class="el" href="class_g_ft_1_1_block.html" title="块对象">GFt::Block</a></span> 类，并重写了 <span class="tt">onDraw</span> 方法，在这个方法中，我们使用 <span class="tt"><a class="el" href="class_g_ft_1_1_graphics.html" title="绘图接口类">GFt::Graphics</a></span> 类在指定的矩形区域内居中的位置绘制了一个文本 "Hello World!"。接下来演示该如何使用这个类来构建图形用户界面。</p>
+<p><b>最后，实现main函数，并启用 GraceFt 应用程序的事件循环：</b> 首先要创建UI对象节点树，不过这个示例只有一个UI对象，所以节点树只有一个根节点： </p><div class="fragment"><div class="line">GFt::HelloBlock root{iRect{100, 100, 640, 480}};</div>
+</div><!-- fragment --><p> 处于简单起见，我们这里将窗口对象设置为栈变量，不过在实际项目中，你应该使用尽量使用堆内存分配窗口对象，因为UI元素的生命周期往往远长于栈变量的生命周期。</p>
+<p>然后，我们基于这个对象来创建一个窗口对象，并将它显示在屏幕上： </p><div class="fragment"><div class="line"><a class="code hl_class" href="class_g_ft_1_1_window.html">GFt::Window</a>* window = <a class="code hl_function" href="class_g_ft_1_1_window.html#a0a2952370bf3a6a87d39e62ebe42fa07">GFt::Window::createWindow</a>(&amp;root);</div>
+<div class="line">window-&gt;<a class="code hl_function" href="class_g_ft_1_1_window.html#a751034af79c475b74da750af107fa119">show</a>();</div>
+<div class="ttc" id="aclass_g_ft_1_1_window_html"><div class="ttname"><a href="class_g_ft_1_1_window.html">GFt::Window</a></div><div class="ttdoc">全局窗口对象</div><div class="ttdef"><b>定义</b> Window.h:13</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_window_html_a0a2952370bf3a6a87d39e62ebe42fa07"><div class="ttname"><a href="class_g_ft_1_1_window.html#a0a2952370bf3a6a87d39e62ebe42fa07">GFt::Window::createWindow</a></div><div class="ttdeci">static Window * createWindow(Block *block, bool hide=false)</div><div class="ttdoc">创建普通窗口</div><div class="ttdef"><b>定义</b> Window.cpp:151</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_window_html_a751034af79c475b74da750af107fa119"><div class="ttname"><a href="class_g_ft_1_1_window.html#a751034af79c475b74da750af107fa119">GFt::Window::show</a></div><div class="ttdeci">void show()</div><div class="ttdoc">显示窗口</div><div class="ttdef"><b>定义</b> Window.cpp:40</div></div>
+</div><!-- fragment --><p> 正如刚刚所说，<span class="tt"><a class="el" href="class_g_ft_1_1_window.html" title="全局窗口对象">GFt::Window</a></span> 是一个单例模式+工厂模式的类，所以你只能创建一个 <span class="tt"><a class="el" href="class_g_ft_1_1_window.html" title="全局窗口对象">GFt::Window</a></span> 对象，之后再通过创建窗口的工厂函数尝试创建对象时，都会返回已经创建的窗口对象实例。创建窗口之后，你就可以调用 <span class="tt">show</span> 方法将窗口显示在屏幕上，如果没有调用 <span class="tt">show</span> 方法，窗口将不会显示在屏幕上。构造窗口对象时，会将根节点的矩形区域作为窗口在桌面上的初始位置和大小。</p>
+<p>最后，你需要基于刚才创建的窗口对象再创建一个 <span class="tt"><a class="el" href="class_g_ft_1_1_application.html" title="应用程序类">GFt::Application</a></span> 对象，并启动事件循环： </p><div class="fragment"><div class="line"><a class="code hl_class" href="class_g_ft_1_1_application.html">GFt::Application</a> app{window};</div>
+<div class="line">app.<a class="code hl_function" href="class_g_ft_1_1_application.html#ace21db24e6d9f04d3c9e7809d5afb4ef">run</a>();</div>
+<div class="ttc" id="aclass_g_ft_1_1_application_html"><div class="ttname"><a href="class_g_ft_1_1_application.html">GFt::Application</a></div><div class="ttdoc">应用程序类</div><div class="ttdef"><b>定义</b> Application.h:11</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_application_html_ace21db24e6d9f04d3c9e7809d5afb4ef"><div class="ttname"><a href="class_g_ft_1_1_application.html#ace21db24e6d9f04d3c9e7809d5afb4ef">GFt::Application::run</a></div><div class="ttdeci">int run(bool cilpO=true)</div><div class="ttdoc">运行程序</div><div class="ttdef"><b>定义</b> Application.cpp:169</div></div>
+</div><!-- fragment --><p> 类 <span class="tt"><a class="el" href="class_g_ft_1_1_application.html" title="应用程序类">GFt::Application</a></span> 是专门用来管理事件循环的类，它会监听窗口的各种事件，并把这些事件分发给相应的元素进行处理。</p>
+<p>下面是完整的程序： </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;GraceFt/Application.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/Window.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/Block.h&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">class </span>HelloBlock : <span class="keyword">public</span> <a class="code hl_class" href="class_g_ft_1_1_block.html">GFt::Block</a></div>
+<div class="line">{</div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line">    <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_block.html#a6feeb1a194d653f5513c1ebfb02384fb">onDraw</a>(<a class="code hl_class" href="class_g_ft_1_1_graphics.html">GFt::Graphics</a>&amp; g)<span class="keyword"> override </span>{</div>
+<div class="line">        <span class="keyword">auto</span> r = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a>{<a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">GFt::iPoint</a>(), <a class="code hl_function" href="class_g_ft_1_1_graph_interface.html#a99c0544fcbbb56c689fe6e3964b6a55d">rect</a>().<a class="code hl_function" href="class_g_ft_1_1_rect.html#a63d2cc467c9f93f56cc7bd0a08c20429">size</a>()};</div>
+<div class="line">        g.<a class="code hl_function" href="class_g_ft_1_1_graphics.html#a3244b269007f751338b7ab9d3a93216a">drawText</a>(L<span class="stringliteral">&quot;Hello World!&quot;</span>, r, <a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a7e1b1f4f903c5f00f09e5812c2fa8c24">GFt::TextAlign::Center</a>|<a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74">GFt::TextAlign::Middle</a>);</div>
+<div class="line">    }</div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line">    HelloBlock(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a>&amp; rect, Block* parent = <span class="keyword">nullptr</span>, <span class="keywordtype">int</span> zIndex = 0)</div>
+<div class="line">        : Block(rect, parent, zIndex) {}</div>
+<div class="line">};</div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">int</span> main()</div>
+<div class="line">{</div>
+<div class="line">    HelloBlock root{<a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a>{100, 100, 640, 480}};</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_window.html">GFt::Window</a>* window = <a class="code hl_function" href="class_g_ft_1_1_window.html#a0a2952370bf3a6a87d39e62ebe42fa07">GFt::Window::createWindow</a>(&amp;root);</div>
+<div class="line">    window-&gt;<a class="code hl_function" href="class_g_ft_1_1_window.html#a751034af79c475b74da750af107fa119">show</a>();</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_application.html">GFt::Application</a> app{window};</div>
+<div class="line">    <span class="keywordflow">return</span> app.<a class="code hl_function" href="class_g_ft_1_1_application.html#ace21db24e6d9f04d3c9e7809d5afb4ef">run</a>();</div>
+<div class="line">}</div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_ga4db4aab9932601699d1d1c63845e79bf"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">GFt::iPoint</a></div><div class="ttdeci">Point&lt; int &gt; iPoint</div><div class="ttdoc">整数型点类别别名</div><div class="ttdef"><b>定义</b> Point.hpp:191</div></div>
+</div><!-- fragment --><p> 编译并运行程序，你将会看到一个窗口出现在屏幕上，上面显示着 "Hello World!" 文本。</p>
+<p>但代码中频繁出现的 <span class="tt"><a class="el" href="namespace_g_ft.html" title="GraceFt库的命名空间">GFt</a></span> 会令人感到厌烦，因此也可以通过 <span class="tt">using namespace</span> 来简化代码： </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;GraceFt/Application.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/Window.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/Block.h&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a>;</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">class </span>HelloBlock : <span class="keyword">public</span> <a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a></div>
+<div class="line">{</div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line">    <span class="keywordtype">void</span> onDraw(<a class="code hl_class" href="class_g_ft_1_1_graphics.html">Graphics</a>&amp; g)<span class="keyword"> override </span>{</div>
+<div class="line">        <span class="keyword">auto</span> r = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>{<a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga4db4aab9932601699d1d1c63845e79bf">iPoint</a>(), rect().size()};</div>
+<div class="line">        g.<a class="code hl_function" href="class_g_ft_1_1_graphics.html#a3244b269007f751338b7ab9d3a93216a">drawText</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587">L</a><span class="stringliteral">&quot;Hello World!&quot;</span>, r, <a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a7e1b1f4f903c5f00f09e5812c2fa8c24">TextAlign::Center</a>|<a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74">TextAlign::Middle</a>);</div>
+<div class="line">    }</div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line">    HelloBlock(<span class="keyword">const</span> iRect&amp; rect, Block* parent = <span class="keyword">nullptr</span>, <span class="keywordtype">int</span> zIndex = 0)</div>
+<div class="line">        : Block(rect, parent, zIndex) {}</div>
+<div class="line">};</div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">int</span> main()</div>
+<div class="line">{</div>
+<div class="line">    HelloBlock root{<a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>{100, 100, 640, 480}};</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_window.html">Window</a>* window = <a class="code hl_function" href="class_g_ft_1_1_window.html#a0a2952370bf3a6a87d39e62ebe42fa07">Window::createWindow</a>(&amp;root);</div>
+<div class="line">    window-&gt;<a class="code hl_function" href="class_g_ft_1_1_window.html#a751034af79c475b74da750af107fa119">show</a>();</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_application.html">Application</a> app{window};</div>
+<div class="line">    <span class="keywordflow">return</span> app.<a class="code hl_function" href="class_g_ft_1_1_application.html#ace21db24e6d9f04d3c9e7809d5afb4ef">run</a>();</div>
+<div class="line">}</div>
+<div class="ttc" id="agroup___xE6_x9E_x9A_xE4_xB8_xBE_html_ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587"><div class="ttname"><a href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587">GFt::Key::L</a></div><div class="ttdeci">@ L</div><div class="ttdoc">L 键</div><div class="ttdef"><b>定义</b> Event.h:85</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+</div><!-- fragment --><p> 这样，代码更加简洁，更加易读，但是需要注意的是头文件中不应该包含 <span class="tt">using namespace</span> 语句，否则可能会导致名称歧义错误。</p>
+<p>这是 GraceFt 的定义式的界面编程模型的基本用法，你可以通过继承 <span class="tt"><a class="el" href="class_g_ft_1_1_block.html" title="块对象">GFt::Block</a></span> 类来创建各种类型的界面元素，并通过 <span class="tt"><a class="el" href="class_g_ft_1_1_window.html" title="全局窗口对象">GFt::Window</a></span> 类来管理窗口的各种属性和行为，通过 <span class="tt"><a class="el" href="class_g_ft_1_1_application.html" title="应用程序类">GFt::Application</a></span> 类来管理事件循环。接下来，将通过另一个Hello World示例来展示如何使用 GraecFt 的声明式的界面编程模型来创建窗口程序。</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+声明式界面编程模型</h2>
+<p>GraceFt 的声明式界面编程模型是基于 C++20 的<a href="https://zh.cppreference.com/w/cpp/language/list_initialization">指派符列表初始化</a>实现的，它提供了一种更加简洁的声明式的界面编程模型，使得界面开发更加简单、直观。下面是一个简单的 "Hello World" 程序，展示了如何基于声明式的界面编程模型，使用 GraceFt 编写一个窗口程序： </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;GraceFt/Application.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/Window.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/UI.h&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">int</span> main() {</div>
+<div class="line">    <a class="code hl_struct" href="struct_g_ft_1_1_u_i_1_1_x_window.html">GFt::UI::XWindow</a>{</div>
+<div class="line">        .name = <span class="stringliteral">&quot;Root&quot;</span>,</div>
+<div class="line">        .rect = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a>{50,50,640,480},</div>
+<div class="line">        .content = [](<a class="code hl_class" href="class_g_ft_1_1_block.html">GFt::Block</a>&amp; block) {</div>
+<div class="line">            <a class="code hl_struct" href="struct_g_ft_1_1_u_i_1_1_x_label.html">GFt::UI::XLabel</a>{</div>
+<div class="line">                .name = <span class="stringliteral">&quot;HelloLabel&quot;</span>,</div>
+<div class="line">                .rect = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a>{250,150,140,180},</div>
+<div class="line">                .parent = block,</div>
+<div class="line">                .content = [](<a class="code hl_class" href="class_g_ft_1_1_widget_1_1_label.html">GFt::Widget::Label</a>&amp; label) {</div>
+<div class="line">                    label.text() = <a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587">L</a><span class="stringliteral">&quot;Hello, world!&quot;</span>;</div>
+<div class="line">                }</div>
+<div class="line">            };</div>
+<div class="line">        }</div>
+<div class="line">    };</div>
+<div class="line"> </div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_window.html">GFt::Window</a>* window = <a class="code hl_function" href="class_g_ft_1_1_window.html#a0a2952370bf3a6a87d39e62ebe42fa07">GFt::Window::createWindow</a>(<a class="code hl_define" href="group___xE5_xA3_xB0_xE6_x98_x8E_xE5_xBC_x8F_u_i.html#gaa4eacbdba0bb321f39980dd713de2a77">BLOCK</a>(<span class="stringliteral">&quot;Root&quot;</span>));</div>
+<div class="line">    window-&gt;<a class="code hl_function" href="class_g_ft_1_1_window.html#a751034af79c475b74da750af107fa119">show</a>();</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_application.html">GFt::Application</a> app{ window };</div>
+<div class="line">    <span class="keywordflow">return</span> app.<a class="code hl_function" href="class_g_ft_1_1_application.html#ace21db24e6d9f04d3c9e7809d5afb4ef">run</a>();</div>
+<div class="line">}</div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_label_html"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_label.html">GFt::Widget::Label</a></div><div class="ttdoc">文本标签控件</div><div class="ttdef"><b>定义</b> Label.h:10</div></div>
+<div class="ttc" id="agroup___xE5_xA3_xB0_xE6_x98_x8E_xE5_xBC_x8F_u_i_html_gaa4eacbdba0bb321f39980dd713de2a77"><div class="ttname"><a href="group___xE5_xA3_xB0_xE6_x98_x8E_xE5_xBC_x8F_u_i.html#gaa4eacbdba0bb321f39980dd713de2a77">BLOCK</a></div><div class="ttdeci">#define BLOCK(name)</div><div class="ttdoc">声明式UI块便利宏</div><div class="ttdef"><b>定义</b> UI.h:254</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_label_html"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_label.html">GFt::UI::XLabel</a></div><div class="ttdoc">标签声明式UI块</div><div class="ttdef"><b>定义</b> UI.h:224</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_window_html"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_window.html">GFt::UI::XWindow</a></div><div class="ttdoc">窗口声明式UI块</div><div class="ttdef"><b>定义</b> UI.h:172</div></div>
+</div><!-- fragment --><p> 通过这段代码，可以产生一个与之前定义式的界面编程模型显示内容完全相同的窗口程序。声明式界面编程模型的实现利用了无名对象在语句结束时会立即析构的特性，通过析构函数向声明式UI管理器注册UI对象并构建对象树，同时还提供了一些方便的宏来简化代码，例如 <span class="tt">BLOCK</span> 宏用来获取指定的UI对象指针。声明式的界面编程模型是函数式的，这意味着代码可以被简单地重用和组合，使得界面开发更加灵活、可扩展。对于上面这段代码，也可以通过 <span class="tt">using namespace</span> 来简化代码： </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;GraceFt/Application.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/Window.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/UI.h&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a>;</div>
+<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_g_ft_1_1_u_i.html">GFt::UI</a>;</div>
+<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_g_ft_1_1_widget.html">GFt::Widget</a>;</div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">int</span> main() {</div>
+<div class="line">    <a class="code hl_struct" href="struct_g_ft_1_1_u_i_1_1_x_window.html">XWindow</a>{</div>
+<div class="line">        .name = <span class="stringliteral">&quot;Root&quot;</span>,</div>
+<div class="line">        .rect = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>{50,50,640,480},</div>
+<div class="line">        .content = [](<a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a>&amp; block) {</div>
+<div class="line">            <a class="code hl_struct" href="struct_g_ft_1_1_u_i_1_1_x_label.html">XLabel</a>{</div>
+<div class="line">                .name = <span class="stringliteral">&quot;HelloLabel&quot;</span>,</div>
+<div class="line">                .rect = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>{250,150,140,180},</div>
+<div class="line">                .parent = block,</div>
+<div class="line">                .content = [](<a class="code hl_class" href="class_g_ft_1_1_widget_1_1_label.html">Label</a>&amp; label) {</div>
+<div class="line">                    label.text() = <a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587">L</a><span class="stringliteral">&quot;Hello, world!&quot;</span>;</div>
+<div class="line">                }</div>
+<div class="line">            };</div>
+<div class="line">        }</div>
+<div class="line">    };</div>
+<div class="line"> </div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_window.html">Window</a>* window = <a class="code hl_function" href="class_g_ft_1_1_window.html#a0a2952370bf3a6a87d39e62ebe42fa07">Window::createWindow</a>(<a class="code hl_define" href="group___xE5_xA3_xB0_xE6_x98_x8E_xE5_xBC_x8F_u_i.html#gaa4eacbdba0bb321f39980dd713de2a77">BLOCK</a>(<span class="stringliteral">&quot;Root&quot;</span>));</div>
+<div class="line">    window-&gt;<a class="code hl_function" href="class_g_ft_1_1_window.html#a751034af79c475b74da750af107fa119">show</a>();</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_application.html">Application</a> app{ window };</div>
+<div class="line">    <span class="keywordflow">return</span> app.<a class="code hl_function" href="class_g_ft_1_1_application.html#ace21db24e6d9f04d3c9e7809d5afb4ef">run</a>();</div>
+<div class="line">}</div>
+<div class="ttc" id="anamespace_g_ft_1_1_u_i_html"><div class="ttname"><a href="namespace_g_ft_1_1_u_i.html">GFt::UI</a></div><div class="ttdoc">声明式UI框架</div><div class="ttdef"><b>定义</b> UI.h:164</div></div>
+<div class="ttc" id="anamespace_g_ft_1_1_widget_html"><div class="ttname"><a href="namespace_g_ft_1_1_widget.html">GFt::Widget</a></div><div class="ttdoc">定义式UI库</div><div class="ttdef"><b>定义</b> Button.h:13</div></div>
+</div><!-- fragment --><p> 声明式的界面编程模型的底层依然是使用定义式的UI类实现的，但是它相对于定义式的界面编程模型，提供了更加简洁的语法，使得代码更加易读、易写。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+核心架构</h1>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+对象树</h2>
+<p>在 GraceFt 中，所有的 UI 元素都被组织成一个树状结构，称为对象树，这类似于 HTML 文档的 DOM 树。对象树的每个元素都是 <span class="tt"><a class="el" href="class_g_ft_1_1_block.html" title="块对象">GFt::Block</a></span> 类的子类构建的，它是所有 UI 元素的基类，它提供了一些基本的属性和行为，例如位置、尺寸、父节点、子节点、Z轴顺序等。在声明式的界面编程模型中，可以通过比定义式的界面编程模型更加简单直观的方式去构建对象树。</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+事件循环</h2>
+<p>事件循环是所有图形应用程序的核心，它负责监听窗口的各种事件，并把这些事件分发给相应的元素进行处理。在 GraceFt 中，事件循环的这些行为是由 <span class="tt"><a class="el" href="class_g_ft_1_1_application.html" title="应用程序类">GFt::Application</a></span> 类来管理的。为了优化事件循环的性能，GraceFt 摒弃了整树遍历的方式，而是采用了事件分发的方式，这使得事件处理更加高效。对于窗口来说，事件分为三大类，分别为绘制事件、鼠标事件和键盘事件。如果在事件循环中启用了裁剪优化，那么 GraceFt 将不会绘制与父节点区域没有交际的子节点，这可以提高绘制效率，但如果你不希望它们不被绘制可以通过 <span class="tt"><a class="el" href="class_g_ft_1_1_application.html#a08f594ec4c56616bd1990fa354ab80c0" title="运行程序">GFt::Application::exec()</a></span> 的参数关闭裁剪优化，它默认是开启的。对于鼠标事件来说，GraceFt 的事件循环将依据当前的鼠标位置来确定哪个元素应该响应鼠标事件，并将事件传递给相应的元素(参见 <span class="tt"><a class="el" href="class_g_ft_1_1_block.html#a739e089ae53f86757d5c22e8d6d725fa" title="此函数用于处理鼠标按钮按下事件">GFt::Block::onMouseButtonPress()</a></span> 方法的文档)。对于键盘事件来说，GraceFt 的事件循环将依据当前的键盘焦点来确定哪个元素应该响应键盘事件，并将事件传递给相应的元素(参见 <span class="tt"><a class="el" href="class_g_ft_1_1_block.html#ae3c1579b1a248d8f2dc32c599822df70" title="此函数用于处理键盘按键按下事件">GFt::Block::onKeyPress()</a></span> 方法的文档)。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+基于模板项目创建新项目</h1>
+<p>为了便于开发者的使用，GraceFt 提供了 GraceFt 项目模板，你可以从<a href="https://github.com/Anglebase/GraceFt/releases">Github</a>上获取它，下面将介绍如何基于模板项目创建新项目。</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+准备工作</h2>
+<ol type="1">
+<li>确保你的电脑上已经安装 CMake 3.22 或以上版本和至少支持 C++20 的编译器(推荐使用<a href="https://github.com/skeeto/w64devkit/releases">GCC 14.2</a>或更高版本)</li>
+<li>下载项目模板并解压到你喜欢的目录，使用你习惯的IDE打开项目目录(推荐使用<a href="https://code.visualstudio.com/">Visual Studio Code</a>) <em>3. 通过启用 CMake 构建可以得到一个Hello GraceFt的示例程序</em></li>
+</ol>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+项目目录结构</h2>
+<div class="fragment"><div class="line">.</div>
+<div class="line">│  CMakeLists.txt</div>
+<div class="line">│  main.cpp</div>
+<div class="line">├─GraceFt-vX.Y.Z</div>
+<div class="line">│  ├─GraceFt</div>
+<div class="line">│  └─lib</div>
+<div class="line">├─include</div>
+<div class="line">│   MyWindow.h</div>
+<div class="line">└─src</div>
+<div class="line">    CMakeLists.txt</div>
+<div class="line">    MyWindow.cpp</div>
+</div><!-- fragment --><p> 其中，<span class="tt">GraceFt-vX.Y.Z</span> 是 GraceFt 依赖项所在的目录，<span class="tt">include</span> 目录存放你自己的项目的头文件，<span class="tt">src</span> 目录存放项目的源文件。<span class="tt">main.cpp</span> 作为应用程序的入口文件，<span class="tt">CMakeLists.txt</span> 作为 CMake 构建脚本，<span class="tt">MyWindow.h</span> 和 <span class="tt">MyWindow.cpp</span> 作为示例窗口程序的源文件，你可以通过它们测试你的环境配置是否正确，也可以直接删除它们。同时不要忘记在 <span class="tt">CMakeLists.txt</span> 中移除它们。</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+编写自己的窗口程序</h2>
+<p>现在我们以一个简单的窗口程序为例，来展示如何基于 GraceFt 编写一个窗口程序。</p>
+<p><b>首先，移除示例程序</b> ，同时也不要忘记在 <span class="tt">CMakeLists.txt</span> 中移除它们。</p>
+<p><b>然后，创建自己的头文件</b> ，在 <span class="tt">include</span> 目录下创建一个名为 <span class="tt">MyGraecFt.h</span> 的头文件，并在其中定义自己的窗口类： </p><div class="fragment"><div class="line"><span class="comment">/* MyGraecFt.h */</span></div>
+<div class="line"><span class="preprocessor">#pragma once</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/Block.h&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">class </span>MyGraecFt : <span class="keyword">public</span> <a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a> {</div>
+<div class="line"><span class="keyword">protected</span>:</div>
+<div class="line">    <span class="keywordtype">void</span> onDraw(<a class="code hl_class" href="class_g_ft_1_1_graphics.html">GFt::Graphics</a>&amp; rect) <span class="keyword">override</span>;</div>
+<div class="line"><span class="keyword">public</span>:</div>
+<div class="line">    MyGraecFt(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a>&amp; rect, <a class="code hl_class" href="class_g_ft_1_1_block.html">GFt::Block</a>* parent = <span class="keyword">nullptr</span>, <span class="keywordtype">int</span> zIndex = 0);</div>
+<div class="line">    <span class="keyword">virtual</span> ~MyGraecFt();</div>
+<div class="line">};</div>
+</div><!-- fragment --><p> <b>接下来，创建自己的源文件</b> ，在 <span class="tt">src</span> 目录下创建一个名为 <span class="tt">MyGraecFt.cpp</span> 的源文件，并在其中实现自己的窗口类： </p><div class="fragment"><div class="line"><span class="comment">/* MyGraecFt.cpp */</span></div>
+<div class="line"><span class="preprocessor">#include &quot;MyWindow.h&quot;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a>;</div>
+<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_g_ft_1_1literals.html">GFt::literals</a>;</div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">void</span> MyGraceFt::onDraw(<a class="code hl_class" href="class_g_ft_1_1_graphics.html">Graphics</a>&amp; g) {</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_brush_set.html">BrushSet</a> bs(0x7980f5ef_rgba);</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_text_set.html">TextSet</a> ts(0x0ee_rgba);</div>
+<div class="line">    g.<a class="code hl_function" href="class_g_ft_1_1_graphics.html#a344203648d20255f4746b772d9d52c1e">bindBrushSet</a>(&amp;bs);</div>
+<div class="line">    g.<a class="code hl_function" href="class_g_ft_1_1_graphics.html#a0217e17ed56fc64388655c582943c56f">bindTextSet</a>(&amp;ts);</div>
+<div class="line">    g.<a class="code hl_function" href="class_g_ft_1_1_graphics.html#adfedb923d903fed1524f06197a609095">drawFillEllipse</a>(<a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga1f900a7b860b52a23bd76ba8167f79ae">fEllipse</a>{ <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>{ rect().size() } });</div>
+<div class="line">    g.<a class="code hl_function" href="class_g_ft_1_1_graphics.html#a3244b269007f751338b7ab9d3a93216a">drawText</a>(<a class="code hl_enumvalue" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ad20caec3b48a1eef164cb4ca81ba2587">L</a><span class="stringliteral">&quot;My GraceFt!&quot;</span>, <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>{ rect().size() }, <a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a7e1b1f4f903c5f00f09e5812c2fa8c24">TextAlign::Center</a> | <a class="code hl_enumvalue" href="group___xE6_x96_x87_xE6_x9C_xAC_xE6_x9E_x9A_xE4_xB8_xBE.html#gga1379e5434ac9b81a8d3790efb3e642e7a409d4d6084772bd20db261a0bb0d8d74">TextAlign::Middle</a>);</div>
+<div class="line">}</div>
+<div class="line"> </div>
+<div class="line">MyGraceFt::MyGraceFt(<span class="keyword">const</span> <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a>&amp; rect, <a class="code hl_class" href="class_g_ft_1_1_block.html">GFt::Block</a>* parent, <span class="keywordtype">int</span> zIndex)</div>
+<div class="line">    : <a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a>(rect, parent, zIndex) {}</div>
+<div class="line"> </div>
+<div class="line">MyGraceFt::~MyGraceFt() = <span class="keywordflow">default</span>;</div>
+<div class="ttc" id="aclass_g_ft_1_1_brush_set_html"><div class="ttname"><a href="class_g_ft_1_1_brush_set.html">GFt::BrushSet</a></div><div class="ttdoc">画刷设置类</div><div class="ttdef"><b>定义</b> BrushSet.h:35</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graphics_html_a0217e17ed56fc64388655c582943c56f"><div class="ttname"><a href="class_g_ft_1_1_graphics.html#a0217e17ed56fc64388655c582943c56f">GFt::Graphics::bindTextSet</a></div><div class="ttdeci">void bindTextSet(TextSet *textSet)</div><div class="ttdoc">绑定文本设置</div><div class="ttdef"><b>定义</b> Graphics.cpp:221</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graphics_html_a344203648d20255f4746b772d9d52c1e"><div class="ttname"><a href="class_g_ft_1_1_graphics.html#a344203648d20255f4746b772d9d52c1e">GFt::Graphics::bindBrushSet</a></div><div class="ttdeci">void bindBrushSet(BrushSet *brushSet)</div><div class="ttdoc">绑定画刷设置</div><div class="ttdef"><b>定义</b> Graphics.cpp:180</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_graphics_html_adfedb923d903fed1524f06197a609095"><div class="ttname"><a href="class_g_ft_1_1_graphics.html#adfedb923d903fed1524f06197a609095">GFt::Graphics::drawFillEllipse</a></div><div class="ttdeci">void drawFillEllipse(const fEllipse &amp;rect)</div><div class="ttdoc">填充椭圆</div><div class="ttdef"><b>定义</b> Graphics.cpp:339</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_text_set_html"><div class="ttname"><a href="class_g_ft_1_1_text_set.html">GFt::TextSet</a></div><div class="ttdoc">文本环境设置类,</div><div class="ttdef"><b>定义</b> TextSet.h:11</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_ga1f900a7b860b52a23bd76ba8167f79ae"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#ga1f900a7b860b52a23bd76ba8167f79ae">GFt::fEllipse</a></div><div class="ttdeci">Ellipse&lt; float &gt; fEllipse</div><div class="ttdoc">浮点椭圆类型</div><div class="ttdef"><b>定义</b> Ellipse.hpp:82</div></div>
+<div class="ttc" id="anamespace_g_ft_1_1literals_html"><div class="ttname"><a href="namespace_g_ft_1_1literals.html">GFt::literals</a></div><div class="ttdoc">字面量定义</div><div class="ttdef"><b>定义</b> Color.h:77</div></div>
+</div><!-- fragment --><p> <b>最后，在 <span class="tt">main.cpp</span> 中编写你的应用程序入口</b> ，并在其中创建你的窗口对象： </p><div class="fragment"><div class="line"><span class="comment">/* main.cpp */</span></div>
+<div class="line"><span class="preprocessor">#include &lt;GraceFt/Application.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;Window.h&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#include &quot;MyWindow.h&quot;</span></div>
+<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a>;</div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">int</span> main() {</div>
+<div class="line">    MyGraceFt root(<a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>{ 50,50,800,600 });</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_window.html">Window</a>* window = <a class="code hl_function" href="class_g_ft_1_1_window.html#a0a2952370bf3a6a87d39e62ebe42fa07">Window::createWindow</a>(&amp;root);</div>
+<div class="line">    <a class="code hl_class" href="class_g_ft_1_1_application.html">Application</a> app(window);</div>
+<div class="line">    window-&gt;show();</div>
+<div class="line">    <span class="keywordflow">return</span> app.<a class="code hl_function" href="class_g_ft_1_1_application.html#ace21db24e6d9f04d3c9e7809d5afb4ef">run</a>();</div>
+<div class="line">}</div>
+</div><!-- fragment --><p> <b>将上面所添加的文件添加到CmakeLists.txt中，并编译运行程序</b> ，你将会看到一个窗口出现在屏幕上，上面显示着 "My GraceFt!" 文本和一个填充的椭圆。 </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,1232 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: GFt::Rect&lt; T &gt; 模板类 参考</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_g_ft_1_1_rect.html','','class_g_ft_1_1_rect-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">GFt::Rect&lt; T &gt; 模板类 参考<div class="ingroups"><a class="el" href="group___xE5_x9F_xBA_xE7_xA1_x80_xE8_xAE_xBE_xE6_x96_xBD_xE5_xBA_x93.html">基础设施库</a> &raquo; <a class="el" href="group___xE5_x9B_xBE_xE5_xBD_xA2_xE6_x95_xB0_xE6_x8D_xAE_xE7_xB1_xBB_xE5_x9E_x8B.html">图形数据类型</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>矩形模板类  
+ <a href="#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_rect_8hpp_source.html">Rect.hpp</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ad182e7409ff1cd35479ab68ef21894aa" id="r_ad182e7409ff1cd35479ab68ef21894aa"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad182e7409ff1cd35479ab68ef21894aa">Rect</a> (const <a class="el" href="class_g_ft_1_1_point.html">Point</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;pos, const <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;<a class="el" href="namespace_g_ft.html#a3e5158a7f92d9d8abcdb9c4bcd7c3d82">size</a>)</td></tr>
+<tr class="memdesc:ad182e7409ff1cd35479ab68ef21894aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造函数  <br /></td></tr>
+<tr class="memitem:a7eb93679328a6028a217897e943fb2ab" id="r_a7eb93679328a6028a217897e943fb2ab"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7eb93679328a6028a217897e943fb2ab">Rect</a> (const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;other)=default</td></tr>
+<tr class="memitem:a18c2e29867fad8edddcf7e4864d60ee0" id="r_a18c2e29867fad8edddcf7e4864d60ee0"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18c2e29867fad8edddcf7e4864d60ee0">Rect</a> (const <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;<a class="el" href="namespace_g_ft.html#a3e5158a7f92d9d8abcdb9c4bcd7c3d82">size</a>)</td></tr>
+<tr class="memdesc:a18c2e29867fad8edddcf7e4864d60ee0"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造函数  <br /></td></tr>
+<tr class="memitem:a95f6399d155209e1cede79674e8fb4e7" id="r_a95f6399d155209e1cede79674e8fb4e7"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95f6399d155209e1cede79674e8fb4e7">Rect</a> (<a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&amp;other)=default</td></tr>
+<tr class="memitem:adef52c4a97b8d06a2f491e3d42836198" id="r_adef52c4a97b8d06a2f491e3d42836198"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adef52c4a97b8d06a2f491e3d42836198">Rect</a> (<a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="#a9ee4b2165c607188c652d62f96070f97">x</a>=static_cast&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;(0), <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="#ac9917a92aa64ed53d619bb14fa0e2fa6">y</a>=static_cast&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;(0), <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="#a54f1d736a9b2d603fd07ec2481fa02cc">width</a>=static_cast&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;(0), <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="#a28abf0910c3ce58b24584ec97a3398f2">height</a>=static_cast&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;(0))</td></tr>
+<tr class="memdesc:adef52c4a97b8d06a2f491e3d42836198"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造函数  <br /></td></tr>
+<tr class="memitem:ac7132a62dafb28e80a99232c0eab8cf9" id="r_ac7132a62dafb28e80a99232c0eab8cf9"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7132a62dafb28e80a99232c0eab8cf9">bottom</a> () const</td></tr>
+<tr class="memdesc:ac7132a62dafb28e80a99232c0eab8cf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形的下侧边界坐标  <br /></td></tr>
+<tr class="memitem:adf8b0dbc45bd28434044a68f0e6b019c" id="r_adf8b0dbc45bd28434044a68f0e6b019c"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="class_g_ft_1_1_point.html">Point</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf8b0dbc45bd28434044a68f0e6b019c">center</a> () const</td></tr>
+<tr class="memdesc:adf8b0dbc45bd28434044a68f0e6b019c"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形的中心点坐标  <br /></td></tr>
+<tr class="memitem:abc4eafa388249b3847e7efb0a1588c72" id="r_abc4eafa388249b3847e7efb0a1588c72"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc4eafa388249b3847e7efb0a1588c72">centerby</a> (const <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;<a class="el" href="namespace_g_ft.html#a3e5158a7f92d9d8abcdb9c4bcd7c3d82">size</a>) const</td></tr>
+<tr class="memdesc:abc4eafa388249b3847e7efb0a1588c72"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算给定尺寸的居中矩形  <br /></td></tr>
+<tr class="memitem:a28abf0910c3ce58b24584ec97a3398f2" id="r_a28abf0910c3ce58b24584ec97a3398f2"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28abf0910c3ce58b24584ec97a3398f2">height</a> ()</td></tr>
+<tr class="memdesc:a28abf0910c3ce58b24584ec97a3398f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形高度  <br /></td></tr>
+<tr class="memitem:a42613194a44d75e1742d524534982643" id="r_a42613194a44d75e1742d524534982643"><td class="memItemLeft" align="right" valign="top">constexpr const <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42613194a44d75e1742d524534982643">height</a> () const</td></tr>
+<tr class="memdesc:a42613194a44d75e1742d524534982643"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形高度的 const 版本  <br /></td></tr>
+<tr class="memitem:a57b959c1014df36b0c28d49159d91fdb" id="r_a57b959c1014df36b0c28d49159d91fdb"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57b959c1014df36b0c28d49159d91fdb">left</a> () const</td></tr>
+<tr class="memdesc:a57b959c1014df36b0c28d49159d91fdb"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形的左侧边界坐标  <br /></td></tr>
+<tr class="memitem:a34bb8224532dabd9d7db9e518c6b2f89" id="r_a34bb8224532dabd9d7db9e518c6b2f89"><td class="memItemLeft" align="right" valign="top">constexpr void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34bb8224532dabd9d7db9e518c6b2f89">normalize</a> ()</td></tr>
+<tr class="memdesc:a34bb8224532dabd9d7db9e518c6b2f89"><td class="mdescLeft">&#160;</td><td class="mdescRight">规范化矩形数据  <br /></td></tr>
+<tr class="memitem:a1bdd51349656159a262b7fd58b5d13ef" id="r_a1bdd51349656159a262b7fd58b5d13ef"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1bdd51349656159a262b7fd58b5d13ef">operator bool</a> () const</td></tr>
+<tr class="memdesc:a1bdd51349656159a262b7fd58b5d13ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">将矩形转换到 bool 值  <br /></td></tr>
+<tr class="memitem:a1a099305248524f266dd78d601d09636" id="r_a1a099305248524f266dd78d601d09636"><td class="memTemplParams" colspan="2">template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2a4c614360da93c0a041b22e537de151eb">U</a>&gt; <br />
+requires std::is_arithmetic_v&lt;<a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2a4c614360da93c0a041b22e537de151eb">U</a>&gt;</td></tr>
+<tr class="memitem:a1a099305248524f266dd78d601d09636 template"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a099305248524f266dd78d601d09636">operator Rect&lt; U &gt;</a> () const</td></tr>
+<tr class="memdesc:a1a099305248524f266dd78d601d09636"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形类型转换函数  <br /></td></tr>
+<tr class="memitem:ab173e95e4df0fd7f84f4d8d447517c7a" id="r_ab173e95e4df0fd7f84f4d8d447517c7a"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab173e95e4df0fd7f84f4d8d447517c7a">operator!</a> () const</td></tr>
+<tr class="memdesc:ab173e95e4df0fd7f84f4d8d447517c7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">逻辑非运算符重载  <br /></td></tr>
+<tr class="memitem:ae94a601f2d4d9ad9cd356cdbac1849fc" id="r_ae94a601f2d4d9ad9cd356cdbac1849fc"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae94a601f2d4d9ad9cd356cdbac1849fc">operator!=</a> (const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;other) const</td></tr>
+<tr class="memdesc:ae94a601f2d4d9ad9cd356cdbac1849fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">不等于比较运算符重载  <br /></td></tr>
+<tr class="memitem:a644a3813db0285b8ebfd0312b6b097b3" id="r_a644a3813db0285b8ebfd0312b6b097b3"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a644a3813db0285b8ebfd0312b6b097b3">operator=</a> (const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;other)=default</td></tr>
+<tr class="memitem:a63575608ad2d211618d17589dc4389ad" id="r_a63575608ad2d211618d17589dc4389ad"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63575608ad2d211618d17589dc4389ad">operator=</a> (<a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&amp;other)=default</td></tr>
+<tr class="memitem:a55f3680e5a3a4ea71be37d1cae2afbef" id="r_a55f3680e5a3a4ea71be37d1cae2afbef"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55f3680e5a3a4ea71be37d1cae2afbef">operator==</a> (const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;other) const</td></tr>
+<tr class="memdesc:a55f3680e5a3a4ea71be37d1cae2afbef"><td class="mdescLeft">&#160;</td><td class="mdescRight">等于比较运算符重载  <br /></td></tr>
+<tr class="memitem:a5de6f19eb73b13baf9e667716b07e771" id="r_a5de6f19eb73b13baf9e667716b07e771"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="class_g_ft_1_1_point.html">Point</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5de6f19eb73b13baf9e667716b07e771">position</a> ()</td></tr>
+<tr class="memdesc:a5de6f19eb73b13baf9e667716b07e771"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形左上角的坐标  <br /></td></tr>
+<tr class="memitem:af2b923672b0aa346c7fbf8ca9ca53966" id="r_af2b923672b0aa346c7fbf8ca9ca53966"><td class="memItemLeft" align="right" valign="top">constexpr const <a class="el" href="class_g_ft_1_1_point.html">Point</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2b923672b0aa346c7fbf8ca9ca53966">position</a> () const</td></tr>
+<tr class="memdesc:af2b923672b0aa346c7fbf8ca9ca53966"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形左上角的坐标的 const 版本  <br /></td></tr>
+<tr class="memitem:ad736b9fff4e957252521f1c9474cdd88" id="r_ad736b9fff4e957252521f1c9474cdd88"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad736b9fff4e957252521f1c9474cdd88">right</a> () const</td></tr>
+<tr class="memdesc:ad736b9fff4e957252521f1c9474cdd88"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形的右侧边界坐标  <br /></td></tr>
+<tr class="memitem:a63d2cc467c9f93f56cc7bd0a08c20429" id="r_a63d2cc467c9f93f56cc7bd0a08c20429"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63d2cc467c9f93f56cc7bd0a08c20429">size</a> ()</td></tr>
+<tr class="memdesc:a63d2cc467c9f93f56cc7bd0a08c20429"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形大小  <br /></td></tr>
+<tr class="memitem:af2b35ba81beac01644f0cd3f793764d6" id="r_af2b35ba81beac01644f0cd3f793764d6"><td class="memItemLeft" align="right" valign="top">constexpr const <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2b35ba81beac01644f0cd3f793764d6">size</a> () const</td></tr>
+<tr class="memdesc:af2b35ba81beac01644f0cd3f793764d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形大小的 const 版本  <br /></td></tr>
+<tr class="memitem:a7c35489f859d7c925be4828713037194" id="r_a7c35489f859d7c925be4828713037194"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c35489f859d7c925be4828713037194">top</a> () const</td></tr>
+<tr class="memdesc:a7c35489f859d7c925be4828713037194"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形的上侧边界坐标  <br /></td></tr>
+<tr class="memitem:a54f1d736a9b2d603fd07ec2481fa02cc" id="r_a54f1d736a9b2d603fd07ec2481fa02cc"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54f1d736a9b2d603fd07ec2481fa02cc">width</a> ()</td></tr>
+<tr class="memdesc:a54f1d736a9b2d603fd07ec2481fa02cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形宽度  <br /></td></tr>
+<tr class="memitem:a73610e8c2a5b5db93bdf67fa3f2bbdb9" id="r_a73610e8c2a5b5db93bdf67fa3f2bbdb9"><td class="memItemLeft" align="right" valign="top">constexpr const <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73610e8c2a5b5db93bdf67fa3f2bbdb9">width</a> () const</td></tr>
+<tr class="memdesc:a73610e8c2a5b5db93bdf67fa3f2bbdb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形宽度的 const 版本  <br /></td></tr>
+<tr class="memitem:a9ee4b2165c607188c652d62f96070f97" id="r_a9ee4b2165c607188c652d62f96070f97"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ee4b2165c607188c652d62f96070f97">x</a> ()</td></tr>
+<tr class="memdesc:a9ee4b2165c607188c652d62f96070f97"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形位置的 x 坐标  <br /></td></tr>
+<tr class="memitem:aef241dbf164c5a03e8465af14287659f" id="r_aef241dbf164c5a03e8465af14287659f"><td class="memItemLeft" align="right" valign="top">constexpr const <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef241dbf164c5a03e8465af14287659f">x</a> () const</td></tr>
+<tr class="memdesc:aef241dbf164c5a03e8465af14287659f"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形位置的 x 坐标的 const 版本  <br /></td></tr>
+<tr class="memitem:ac9917a92aa64ed53d619bb14fa0e2fa6" id="r_ac9917a92aa64ed53d619bb14fa0e2fa6"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9917a92aa64ed53d619bb14fa0e2fa6">y</a> ()</td></tr>
+<tr class="memdesc:ac9917a92aa64ed53d619bb14fa0e2fa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形位置的 y 坐标  <br /></td></tr>
+<tr class="memitem:a8b5e2ca10900191db898e5f92b2f1685" id="r_a8b5e2ca10900191db898e5f92b2f1685"><td class="memItemLeft" align="right" valign="top">constexpr const <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b5e2ca10900191db898e5f92b2f1685">y</a> () const</td></tr>
+<tr class="memdesc:a8b5e2ca10900191db898e5f92b2f1685"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩形位置的 y 坐标的 const 版本  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+友元</h2></td></tr>
+<tr class="memitem:a928daafce58c9640ea07f2ce3d4c68af" id="r_a928daafce58c9640ea07f2ce3d4c68af"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a928daafce58c9640ea07f2ce3d4c68af">operator&lt;&lt;</a> (std::ostream &amp;os, const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;rect)</td></tr>
+<tr class="memdesc:a928daafce58c9640ea07f2ce3d4c68af"><td class="mdescLeft">&#160;</td><td class="mdescRight">流操作符重载  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;<br />
+requires std::is_arithmetic_v&lt;<a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;<br />
+class GFt::Rect&lt; T &gt;</div><p>矩形模板类 </p>
+<p>矩形模板类，用于表示矩形的几何信息，包括位置和大小</p>
+<p>此类是 基础设施库 =&gt; 图形数据类型 的一部分 </p><dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>数值类型，要求为算术类型 </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
+<a id="adef52c4a97b8d06a2f491e3d42836198" name="adef52c4a97b8d06a2f491e3d42836198"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adef52c4a97b8d06a2f491e3d42836198">&#9670;&#160;</a></span>Rect() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::Rect </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a></td>          <td class="paramname"><span class="paramname"><em>x</em></span><span class="paramdefsep"> = </span><span class="paramdefval">static_cast&lt;<a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;(0)</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a></td>          <td class="paramname"><span class="paramname"><em>y</em></span><span class="paramdefsep"> = </span><span class="paramdefval">static_cast&lt;<a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;(0)</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a></td>          <td class="paramname"><span class="paramname"><em>width</em></span><span class="paramdefsep"> = </span><span class="paramdefval">static_cast&lt;<a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;(0)</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a></td>          <td class="paramname"><span class="paramname"><em>height</em></span><span class="paramdefsep"> = </span><span class="paramdefval">static_cast&lt;<a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;(0)</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>构造函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>矩形左上角的x坐标 </td></tr>
+    <tr><td class="paramname">y</td><td>矩形左上角的y坐标 </td></tr>
+    <tr><td class="paramname">width</td><td>矩形的宽度 </td></tr>
+    <tr><td class="paramname">height</td><td>矩形的高度 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad182e7409ff1cd35479ab68ef21894aa" name="ad182e7409ff1cd35479ab68ef21894aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad182e7409ff1cd35479ab68ef21894aa">&#9670;&#160;</a></span>Rect() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::Rect </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_point.html">Point</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>构造函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pos</td><td>矩形左上角的坐标 </td></tr>
+    <tr><td class="paramname">size</td><td>矩形的大小 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a18c2e29867fad8edddcf7e4864d60ee0" name="a18c2e29867fad8edddcf7e4864d60ee0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18c2e29867fad8edddcf7e4864d60ee0">&#9670;&#160;</a></span>Rect() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::Rect </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>size</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>构造函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">size</td><td>矩形的大小</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>只从矩形的大小构造矩形，矩形左上角的坐标为 (0, 0) </p>
+
+</div>
+</div>
+<a id="a7eb93679328a6028a217897e943fb2ab" name="a7eb93679328a6028a217897e943fb2ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7eb93679328a6028a217897e943fb2ab">&#9670;&#160;</a></span>Rect() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::Rect </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a95f6399d155209e1cede79674e8fb4e7" name="a95f6399d155209e1cede79674e8fb4e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95f6399d155209e1cede79674e8fb4e7">&#9670;&#160;</a></span>Rect() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::Rect </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
+<a id="ac7132a62dafb28e80a99232c0eab8cf9" name="ac7132a62dafb28e80a99232c0eab8cf9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7132a62dafb28e80a99232c0eab8cf9">&#9670;&#160;</a></span>bottom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::bottom </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形的下侧边界坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="adf8b0dbc45bd28434044a68f0e6b019c" name="adf8b0dbc45bd28434044a68f0e6b019c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf8b0dbc45bd28434044a68f0e6b019c">&#9670;&#160;</a></span>center()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_point.html">Point</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::center </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形的中心点坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="abc4eafa388249b3847e7efb0a1588c72" name="abc4eafa388249b3847e7efb0a1588c72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc4eafa388249b3847e7efb0a1588c72">&#9670;&#160;</a></span>centerby()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::centerby </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>size</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>计算给定尺寸的居中矩形 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">size</td><td>矩形的大小 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>矩形对象 </dd></dl>
+
+</div>
+</div>
+<a id="a28abf0910c3ce58b24584ec97a3398f2" name="a28abf0910c3ce58b24584ec97a3398f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28abf0910c3ce58b24584ec97a3398f2">&#9670;&#160;</a></span>height() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::height </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形高度 </p>
+<dl class="section return"><dt>返回</dt><dd>高度值 </dd></dl>
+
+</div>
+</div>
+<a id="a42613194a44d75e1742d524534982643" name="a42613194a44d75e1742d524534982643"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42613194a44d75e1742d524534982643">&#9670;&#160;</a></span>height() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::height </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形高度的 const 版本 </p>
+<dl class="section return"><dt>返回</dt><dd>高度值 </dd></dl>
+
+</div>
+</div>
+<a id="a57b959c1014df36b0c28d49159d91fdb" name="a57b959c1014df36b0c28d49159d91fdb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57b959c1014df36b0c28d49159d91fdb">&#9670;&#160;</a></span>left()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::left </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形的左侧边界坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="a34bb8224532dabd9d7db9e518c6b2f89" name="a34bb8224532dabd9d7db9e518c6b2f89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34bb8224532dabd9d7db9e518c6b2f89">&#9670;&#160;</a></span>normalize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::normalize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>规范化矩形数据 </p>
+<p>确保矩形的宽度和高度都不小于 0 </p>
+
+</div>
+</div>
+<a id="a1bdd51349656159a262b7fd58b5d13ef" name="a1bdd51349656159a262b7fd58b5d13ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bdd51349656159a262b7fd58b5d13ef">&#9670;&#160;</a></span>operator bool()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::operator bool </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>将矩形转换到 bool 值 </p>
+<p>矩形位置和大小转换到 bool 值时，均为 false 则返回 false，否则返回 true </p><dl class="section return"><dt>返回</dt><dd>转换结果 </dd></dl>
+
+</div>
+</div>
+<a id="a1a099305248524f266dd78d601d09636" name="a1a099305248524f266dd78d601d09636"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a099305248524f266dd78d601d09636">&#9670;&#160;</a></span>operator Rect&lt; U &gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2a4c614360da93c0a041b22e537de151eb">U</a>&gt; <br />
+requires std::is_arithmetic_v&lt;<a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2a4c614360da93c0a041b22e537de151eb">U</a>&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::operator <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2a4c614360da93c0a041b22e537de151eb">U</a> &gt; </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形类型转换函数 </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>目标类型 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>转换后的矩形对象 </dd></dl>
+
+</div>
+</div>
+<a id="ab173e95e4df0fd7f84f4d8d447517c7a" name="ab173e95e4df0fd7f84f4d8d447517c7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab173e95e4df0fd7f84f4d8d447517c7a">&#9670;&#160;</a></span>operator!()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::operator! </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>逻辑非运算符重载 </p>
+<p>相当于转化为 bool 值再取反 </p><dl class="section return"><dt>返回</dt><dd>逻辑非运算结果 </dd></dl>
+
+</div>
+</div>
+<a id="ae94a601f2d4d9ad9cd356cdbac1849fc" name="ae94a601f2d4d9ad9cd356cdbac1849fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae94a601f2d4d9ad9cd356cdbac1849fc">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;<a class="el" href="#ab173e95e4df0fd7f84f4d8d447517c7a">::operator!</a>= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>不等于比较运算符重载 </p>
+<p>此函数对于浮点数比较是安全的 </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>另一个矩形对象 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>不相等返回 true，否则返回 false </dd></dl>
+
+</div>
+</div>
+<a id="a644a3813db0285b8ebfd0312b6b097b3" name="a644a3813db0285b8ebfd0312b6b097b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a644a3813db0285b8ebfd0312b6b097b3">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a63575608ad2d211618d17589dc4389ad" name="a63575608ad2d211618d17589dc4389ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63575608ad2d211618d17589dc4389ad">&#9670;&#160;</a></span>operator=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a55f3680e5a3a4ea71be37d1cae2afbef" name="a55f3680e5a3a4ea71be37d1cae2afbef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55f3680e5a3a4ea71be37d1cae2afbef">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>等于比较运算符重载 </p>
+<p>此函数对于浮点数比较是安全的 </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>另一个矩形对象 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>相等返回 true，否则返回 false </dd></dl>
+
+</div>
+</div>
+<a id="a5de6f19eb73b13baf9e667716b07e771" name="a5de6f19eb73b13baf9e667716b07e771"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5de6f19eb73b13baf9e667716b07e771">&#9670;&#160;</a></span>position() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_point.html">Point</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::position </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形左上角的坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="af2b923672b0aa346c7fbf8ca9ca53966" name="af2b923672b0aa346c7fbf8ca9ca53966"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2b923672b0aa346c7fbf8ca9ca53966">&#9670;&#160;</a></span>position() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_g_ft_1_1_point.html">Point</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::position </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形左上角的坐标的 const 版本 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="ad736b9fff4e957252521f1c9474cdd88" name="ad736b9fff4e957252521f1c9474cdd88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad736b9fff4e957252521f1c9474cdd88">&#9670;&#160;</a></span>right()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::right </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形的右侧边界坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="a63d2cc467c9f93f56cc7bd0a08c20429" name="a63d2cc467c9f93f56cc7bd0a08c20429"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63d2cc467c9f93f56cc7bd0a08c20429">&#9670;&#160;</a></span>size() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::size </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形大小 </p>
+<dl class="section return"><dt>返回</dt><dd>大小值 </dd></dl>
+
+</div>
+</div>
+<a id="af2b35ba81beac01644f0cd3f793764d6" name="af2b35ba81beac01644f0cd3f793764d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2b35ba81beac01644f0cd3f793764d6">&#9670;&#160;</a></span>size() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_g_ft_1_1_size.html">Size</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::size </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形大小的 const 版本 </p>
+<dl class="section return"><dt>返回</dt><dd>大小值 </dd></dl>
+
+</div>
+</div>
+<a id="a7c35489f859d7c925be4828713037194" name="a7c35489f859d7c925be4828713037194"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c35489f859d7c925be4828713037194">&#9670;&#160;</a></span>top()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::top </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形的上侧边界坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="a54f1d736a9b2d603fd07ec2481fa02cc" name="a54f1d736a9b2d603fd07ec2481fa02cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54f1d736a9b2d603fd07ec2481fa02cc">&#9670;&#160;</a></span>width() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::width </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形宽度 </p>
+<dl class="section return"><dt>返回</dt><dd>宽度值 </dd></dl>
+
+</div>
+</div>
+<a id="a73610e8c2a5b5db93bdf67fa3f2bbdb9" name="a73610e8c2a5b5db93bdf67fa3f2bbdb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73610e8c2a5b5db93bdf67fa3f2bbdb9">&#9670;&#160;</a></span>width() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::width </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形宽度的 const 版本 </p>
+<dl class="section return"><dt>返回</dt><dd>宽度值 </dd></dl>
+
+</div>
+</div>
+<a id="a9ee4b2165c607188c652d62f96070f97" name="a9ee4b2165c607188c652d62f96070f97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ee4b2165c607188c652d62f96070f97">&#9670;&#160;</a></span>x() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::x </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形位置的 x 坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="aef241dbf164c5a03e8465af14287659f" name="aef241dbf164c5a03e8465af14287659f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef241dbf164c5a03e8465af14287659f">&#9670;&#160;</a></span>x() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::x </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形位置的 x 坐标的 const 版本 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="ac9917a92aa64ed53d619bb14fa0e2fa6" name="ac9917a92aa64ed53d619bb14fa0e2fa6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9917a92aa64ed53d619bb14fa0e2fa6">&#9670;&#160;</a></span>y() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::y </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形位置的 y 坐标 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a id="a8b5e2ca10900191db898e5f92b2f1685" name="a8b5e2ca10900191db898e5f92b2f1685"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b5e2ca10900191db898e5f92b2f1685">&#9670;&#160;</a></span>y() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="class_g_ft_1_1_rect.html">GFt::Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::y </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>矩形位置的 y 坐标的 const 版本 </p>
+<dl class="section return"><dt>返回</dt><dd>坐标值 </dd></dl>
+
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">友元及相关符号说明</h2>
+<a id="a928daafce58c9640ea07f2ce3d4c68af" name="a928daafce58c9640ea07f2ce3d4c68af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a928daafce58c9640ea07f2ce3d4c68af">&#9670;&#160;</a></span>operator&lt;&lt;</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::ostream &amp; operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>os</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_g_ft_1_1_rect.html">Rect</a>&lt; <a class="el" href="group___xE6_x9E_x9A_xE4_xB8_xBE.html#ggad4cc0aeb1aafaf6155c13d69069fddf2ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>rect</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>流操作符重载 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">os</td><td>输出流 </td></tr>
+    <tr><td class="paramname">rect</td><td>矩形对象 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>输出流 os </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespace_g_ft.html">GFt</a></li><li class="navelem"><a href="class_g_ft_1_1_rect.html">Rect</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

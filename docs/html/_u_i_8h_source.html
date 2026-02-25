@@ -1,0 +1,256 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GraceFt: include/GraceFt/widget/UI.h 源文件</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+  $(function() { init_search(); });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxy.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">GraceFt<span id="projectnumber">&#160;v2.3</span>
+   </div>
+   <div id="projectbrief">开源图形引擎 EGE(Easy Graphics Engine) 的高层封装库</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="搜索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_u_i_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">UI.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;map&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;string_view&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;memory&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;GraceFt/Window.h&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;GraceFt/widget/Button.h&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;GraceFt/widget/Label.h&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;GraceFt/RowLayout.h&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;GraceFt/ColumnLayout.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;GraceFt/GridLayout.h&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;GraceFt/widget/MainWindow.h&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;GraceFt/widget/RadioBox.h&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;GraceFt/widget/CheckBox.h&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;GraceFt/widget/Slider.h&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#define DEF_DECLUI(ns, classname)                                         \</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">        struct X##classname final {                                       \</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor"></span><span class="preprocessor">                                        \</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">            const std::string name;                                  \</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor"></span><span class="preprocessor">                                         \</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">            GFt::iRect rect = GFt::iRect();                               \</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor"></span><span class="preprocessor">                                             \</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">            GFt::Block&amp; parent;                                           \</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor"></span><span class="preprocessor">                                             \</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">            int zIndex = 0;                                               \</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor"></span><span class="preprocessor">                                         \</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">            std::function&lt;void(ns::classname&amp;)&gt; content;                  \</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">            ~X##classname(){                                              \</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">            ns::classname* it = new ns::classname(rect, &amp;parent, zIndex); \</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">            auto&amp; uiManager = GFt::DeclarativeUIManager::getInstance();   \</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">            uiManager.addBlock(name, it);                                 \</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">            if (content)                                                  \</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">                content(*it);                                             \</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">            }                                                             \</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">        }</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft.html">GFt</a> {</div>
+<div class="foldopen" id="foldopen00041" data-start="{" data-end="};">
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_g_ft_1_1_declarative_u_i_manager.html">   41</a></span>    <span class="keyword">class </span>DeclarativeUIManager final {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        std::unordered_map&lt;std::string, std::unique_ptr&lt;Block&gt;&gt; blocks;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        DeclarativeUIManager() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        DeclarativeUIManager(<span class="keyword">const</span> DeclarativeUIManager&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        DeclarativeUIManager(DeclarativeUIManager&amp;&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        DeclarativeUIManager&amp; operator=(<span class="keyword">const</span> DeclarativeUIManager&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        DeclarativeUIManager&amp; operator=(DeclarativeUIManager&amp;&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <a class="code hl_function" href="class_g_ft_1_1_declarative_u_i_manager.html#a2765545b0a25a309e02cc3f40eeedae8">~DeclarativeUIManager</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a>* <a class="code hl_function" href="class_g_ft_1_1_declarative_u_i_manager.html#a95bd78921c1023501597bc02483f0f3d">findBlock</a>(<span class="keyword">const</span> std::string&amp; name);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        std::string <a class="code hl_function" href="class_g_ft_1_1_declarative_u_i_manager.html#ad03146460e8743e4583f9373bae6e5f7">findBlockByName</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a>* block) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_declarative_u_i_manager.html#a4d67855782ff791903bc7b19d88ea17f">addBlock</a>(<span class="keyword">const</span> std::string&amp; name, <a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a>* block);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_declarative_u_i_manager.html#a379c2914e291b202cb7ec64274028333">removeBlock</a>(<span class="keyword">const</span> std::string&amp; name);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="class_g_ft_1_1_declarative_u_i_manager.html#a091a04c7db5d369ae6d1e546e63709f2">replaceBlock</a>(<span class="keyword">const</span> std::string&amp; name, <a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a>* block);</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keyword">static</span> DeclarativeUIManager&amp; <a class="code hl_function" href="class_g_ft_1_1_declarative_u_i_manager.html#a44bd00fe800853227a6c24e71298c736">getInstance</a>();</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    };</div>
+</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span></div>
+<div class="foldopen" id="foldopen00164" data-start="{" data-end="}">
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno"><a class="line" href="namespace_g_ft_1_1_u_i.html">  164</a></span>    <span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_g_ft_1_1_u_i.html">UI</a> {</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span></div>
+<div class="foldopen" id="foldopen00172" data-start="{" data-end="};">
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_window.html">  172</a></span>        <span class="keyword">struct </span><a class="code hl_struct" href="struct_g_ft_1_1_u_i_1_1_x_window.html">XWindow</a> final {</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_window.html#a8816108adb1e95653c9d9d582e9cba57">  174</a></span>            <span class="keyword">const</span> std::string <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_window.html#a8816108adb1e95653c9d9d582e9cba57">name</a>;</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_window.html#a33592c3458eed7aca04b50c968c1f41b">  176</a></span>            <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_window.html#a33592c3458eed7aca04b50c968c1f41b">rect</a>;</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_window.html#a129f2710cade8271afe41b949c28be07">  178</a></span>            std::function&lt;void(<a class="code hl_class" href="class_g_ft_1_1_block.html">GFt::Block</a>&amp;)&gt; <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_window.html#a129f2710cade8271afe41b949c28be07">content</a>;</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>            <a class="code hl_function" href="struct_g_ft_1_1_u_i_1_1_x_window.html#a48a280bb83893cf4bc5e291b6746ee93">~XWindow</a>();</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>        };</div>
+</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span></div>
+<div class="foldopen" id="foldopen00184" data-start="{" data-end="};">
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html">  184</a></span>        <span class="keyword">struct </span><a class="code hl_struct" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html">XMainWindow</a> final {</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#a4f974fb13a279862075e1e7e389e2c3d">  186</a></span>            <span class="keyword">const</span> std::string <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#a4f974fb13a279862075e1e7e389e2c3d">name</a>;</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#af004ace567abb2e949ce06b3c4fc84c2">  188</a></span>            std::wstring <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#af004ace567abb2e949ce06b3c4fc84c2">title</a>;</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#aa696bb1966fa30e0b0403d0b0c686e85">  190</a></span>            <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#aa696bb1966fa30e0b0403d0b0c686e85">rect</a>;</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#a83cd71b22a8144d61f0984956d194a53">  192</a></span>            std::function&lt;void(<a class="code hl_class" href="class_g_ft_1_1_widget_1_1_main_window.html">GFt::Widget::MainWindow</a>&amp;)&gt; <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#a83cd71b22a8144d61f0984956d194a53">content</a>;</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>            <a class="code hl_function" href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#ae9b955c868fa644939cb6905ba95f0dc">~XMainWindow</a>();</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>        };</div>
+</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span></div>
+<div class="foldopen" id="foldopen00198" data-start="{" data-end="};">
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html">  198</a></span>        <span class="keyword">struct </span><a class="code hl_struct" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html">XRadioBox</a> final {</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#abc58380775786e87ad94f347373475e1">  200</a></span>            <span class="keyword">const</span> std::string <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#abc58380775786e87ad94f347373475e1">name</a>;</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a8c26f5ee95b988e20ac8171ef44652bb">  202</a></span>            <a class="code hl_class" href="class_g_ft_1_1_radio_manager.html">GFt::RadioManager</a>&amp; <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a8c26f5ee95b988e20ac8171ef44652bb">radioManager</a>;</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a5749537f4e83be5d79a80bedc916f0d0">  204</a></span>            <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a> <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a5749537f4e83be5d79a80bedc916f0d0">rect</a> = <a class="code hl_typedef" href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">iRect</a>();</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a76e6782beda341f64c87408a99b658ff">  206</a></span>            <a class="code hl_class" href="class_g_ft_1_1_block.html">GFt::Block</a>&amp; <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a76e6782beda341f64c87408a99b658ff">parent</a>;</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#ab33940f5bbd6f763138dbde5668906e0">  208</a></span>            <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#ab33940f5bbd6f763138dbde5668906e0">zIndex</a> = 0;</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#ae9064f78b9149dc12bbdd8591235c638">  210</a></span>            std::function&lt;void(<a class="code hl_class" href="class_g_ft_1_1_widget_1_1_radio_box.html">GFt::Widget::RadioBox</a>&amp;)&gt; <a class="code hl_variable" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#ae9064f78b9149dc12bbdd8591235c638">content</a>;</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>            <a class="code hl_function" href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#acd9f76debc2d0271260ef1461f3b1f39">~XRadioBox</a>();</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>        };</div>
+</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span></div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_block.html#a5320f1a4e4d854491ee9ceb17784535a">  216</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft.html">GFt</a>, <a class="code hl_class" href="class_g_ft_1_1_block.html">Block</a>);</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_button.html#a9ea6cb4f5334bc2c091dc6dfebe02f26">  220</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft_1_1_widget.html">GFt::Widget</a>, Button);</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_label.html#af0d9e7c74755cc6e5c9294c65793f477">  224</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft_1_1_widget.html">GFt::Widget</a>, Label);</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_row_layout.html#abc4b9d41aa29df14a4ed58cc76442fe5">  228</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft.html">GFt</a>, <a class="code hl_class" href="class_g_ft_1_1_row_layout.html">RowLayout</a>);</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_column_layout.html#a965086c5bdff05a9e64bb9822acca9bb">  232</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft.html">GFt</a>, <a class="code hl_class" href="class_g_ft_1_1_column_layout.html">ColumnLayout</a>);</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_grid_layout.html#a4eb9e92149b9f76b8f22b617fa6bd3e8">  236</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft.html">GFt</a>, <a class="code hl_class" href="class_g_ft_1_1_grid_layout.html">GridLayout</a>);</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_check_box.html#a219339258da8fecf08ac94bf59353e04">  240</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft_1_1_widget.html">GFt::Widget</a>, CheckBox);</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_h_slider.html#aa0f1bfa3f1538e377a6a2d93b58dae89">  244</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft_1_1_widget.html">GFt::Widget</a>, HSlider);</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno"><a class="line" href="struct_g_ft_1_1_u_i_1_1_x_v_slider.html#a6bcf50b76b73e971304df3fa5462520e">  248</a></span>        DEF_DECLUI(<a class="code hl_namespace" href="namespace_g_ft_1_1_widget.html">GFt::Widget</a>, VSlider);</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>    }</div>
+</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>}</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno"><a class="line" href="group___xE5_xA3_xB0_xE6_x98_x8E_xE5_xBC_x8F_u_i.html#gaa4eacbdba0bb321f39980dd713de2a77">  254</a></span><span class="preprocessor">#define BLOCK(name) (GFt::DeclarativeUIManager::getInstance().findBlock(name))</span></div>
+<div class="ttc" id="aclass_g_ft_1_1_block_html"><div class="ttname"><a href="class_g_ft_1_1_block.html">GFt::Block</a></div><div class="ttdoc">块对象</div><div class="ttdef"><b>定义</b> Block.h:17</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_column_layout_html"><div class="ttname"><a href="class_g_ft_1_1_column_layout.html">GFt::ColumnLayout</a></div><div class="ttdoc">列布局类</div><div class="ttdef"><b>定义</b> ColumnLayout.h:10</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_declarative_u_i_manager_html_a091a04c7db5d369ae6d1e546e63709f2"><div class="ttname"><a href="class_g_ft_1_1_declarative_u_i_manager.html#a091a04c7db5d369ae6d1e546e63709f2">GFt::DeclarativeUIManager::replaceBlock</a></div><div class="ttdeci">void replaceBlock(const std::string &amp;name, Block *block)</div><div class="ttdoc">替换UI块</div><div class="ttdef"><b>定义</b> UI.cpp:31</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_declarative_u_i_manager_html_a2765545b0a25a309e02cc3f40eeedae8"><div class="ttname"><a href="class_g_ft_1_1_declarative_u_i_manager.html#a2765545b0a25a309e02cc3f40eeedae8">GFt::DeclarativeUIManager::~DeclarativeUIManager</a></div><div class="ttdeci">~DeclarativeUIManager()</div><div class="ttdef"><b>定义</b> UI.cpp:6</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_declarative_u_i_manager_html_a379c2914e291b202cb7ec64274028333"><div class="ttname"><a href="class_g_ft_1_1_declarative_u_i_manager.html#a379c2914e291b202cb7ec64274028333">GFt::DeclarativeUIManager::removeBlock</a></div><div class="ttdeci">void removeBlock(const std::string &amp;name)</div><div class="ttdoc">移除UI块</div><div class="ttdef"><b>定义</b> UI.cpp:26</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_declarative_u_i_manager_html_a44bd00fe800853227a6c24e71298c736"><div class="ttname"><a href="class_g_ft_1_1_declarative_u_i_manager.html#a44bd00fe800853227a6c24e71298c736">GFt::DeclarativeUIManager::getInstance</a></div><div class="ttdeci">static DeclarativeUIManager &amp; getInstance()</div><div class="ttdoc">获取UI管理器实例</div><div class="ttdef"><b>定义</b> UI.cpp:34</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_declarative_u_i_manager_html_a4d67855782ff791903bc7b19d88ea17f"><div class="ttname"><a href="class_g_ft_1_1_declarative_u_i_manager.html#a4d67855782ff791903bc7b19d88ea17f">GFt::DeclarativeUIManager::addBlock</a></div><div class="ttdeci">void addBlock(const std::string &amp;name, Block *block)</div><div class="ttdoc">添加UI块</div><div class="ttdef"><b>定义</b> UI.cpp:21</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_declarative_u_i_manager_html_a95bd78921c1023501597bc02483f0f3d"><div class="ttname"><a href="class_g_ft_1_1_declarative_u_i_manager.html#a95bd78921c1023501597bc02483f0f3d">GFt::DeclarativeUIManager::findBlock</a></div><div class="ttdeci">Block * findBlock(const std::string &amp;name)</div><div class="ttdoc">查找UI块</div><div class="ttdef"><b>定义</b> UI.cpp:9</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_declarative_u_i_manager_html_ad03146460e8743e4583f9373bae6e5f7"><div class="ttname"><a href="class_g_ft_1_1_declarative_u_i_manager.html#ad03146460e8743e4583f9373bae6e5f7">GFt::DeclarativeUIManager::findBlockByName</a></div><div class="ttdeci">std::string findBlockByName(const Block *block) const</div><div class="ttdoc">查找UI块名称</div><div class="ttdef"><b>定义</b> UI.cpp:14</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_grid_layout_html"><div class="ttname"><a href="class_g_ft_1_1_grid_layout.html">GFt::GridLayout</a></div><div class="ttdoc">网格布局类</div><div class="ttdef"><b>定义</b> GridLayout.h:11</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_radio_manager_html"><div class="ttname"><a href="class_g_ft_1_1_radio_manager.html">GFt::RadioManager</a></div><div class="ttdoc">单选框管理器</div><div class="ttdef"><b>定义</b> RadioBox.h:78</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_row_layout_html"><div class="ttname"><a href="class_g_ft_1_1_row_layout.html">GFt::RowLayout</a></div><div class="ttdoc">行布局类</div><div class="ttdef"><b>定义</b> RowLayout.h:11</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_main_window_html"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_main_window.html">GFt::Widget::MainWindow</a></div><div class="ttdoc">主窗口</div><div class="ttdef"><b>定义</b> MainWindow.h:10</div></div>
+<div class="ttc" id="aclass_g_ft_1_1_widget_1_1_radio_box_html"><div class="ttname"><a href="class_g_ft_1_1_widget_1_1_radio_box.html">GFt::Widget::RadioBox</a></div><div class="ttdoc">单选框</div><div class="ttdef"><b>定义</b> RadioBox.h:10</div></div>
+<div class="ttc" id="agroup___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B_html_gaabf19a3333049b895935c4ff20d7fded"><div class="ttname"><a href="group___xE9_xA2_x84_xE5_xAE_x9A_xE4_xB9_x89_xE6_xA8_xA1_xE6_x9D_xBF_xE7_x89_xB9_xE5_x8C_x96_xE7_xB1_xBB_xE5_x9E_x8B.html#gaabf19a3333049b895935c4ff20d7fded">GFt::iRect</a></div><div class="ttdeci">Rect&lt; int &gt; iRect</div><div class="ttdoc">整数型矩形类型</div><div class="ttdef"><b>定义</b> Rect.hpp:176</div></div>
+<div class="ttc" id="anamespace_g_ft_1_1_u_i_html"><div class="ttname"><a href="namespace_g_ft_1_1_u_i.html">GFt::UI</a></div><div class="ttdoc">声明式UI框架</div><div class="ttdef"><b>定义</b> UI.h:164</div></div>
+<div class="ttc" id="anamespace_g_ft_1_1_widget_html"><div class="ttname"><a href="namespace_g_ft_1_1_widget.html">GFt::Widget</a></div><div class="ttdoc">定义式UI库</div><div class="ttdef"><b>定义</b> Button.h:13</div></div>
+<div class="ttc" id="anamespace_g_ft_html"><div class="ttname"><a href="namespace_g_ft.html">GFt</a></div><div class="ttdoc">GraceFt库的命名空间</div><div class="ttdef"><b>定义</b> _private.inl:64</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_main_window_html"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_main_window.html">GFt::UI::XMainWindow</a></div><div class="ttdoc">主窗口声明式UI块</div><div class="ttdef"><b>定义</b> UI.h:184</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_main_window_html_a4f974fb13a279862075e1e7e389e2c3d"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#a4f974fb13a279862075e1e7e389e2c3d">GFt::UI::XMainWindow::name</a></div><div class="ttdeci">const std::string name</div><div class="ttdoc">块识别名称</div><div class="ttdef"><b>定义</b> UI.h:186</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_main_window_html_a83cd71b22a8144d61f0984956d194a53"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#a83cd71b22a8144d61f0984956d194a53">GFt::UI::XMainWindow::content</a></div><div class="ttdeci">std::function&lt; void(GFt::Widget::MainWindow &amp;)&gt; content</div><div class="ttdoc">内容定义</div><div class="ttdef"><b>定义</b> UI.h:192</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_main_window_html_aa696bb1966fa30e0b0403d0b0c686e85"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#aa696bb1966fa30e0b0403d0b0c686e85">GFt::UI::XMainWindow::rect</a></div><div class="ttdeci">iRect rect</div><div class="ttdoc">所在矩形</div><div class="ttdef"><b>定义</b> UI.h:190</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_main_window_html_ae9b955c868fa644939cb6905ba95f0dc"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#ae9b955c868fa644939cb6905ba95f0dc">GFt::UI::XMainWindow::~XMainWindow</a></div><div class="ttdeci">~XMainWindow()</div><div class="ttdef"><b>定义</b> UI.cpp:47</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_main_window_html_af004ace567abb2e949ce06b3c4fc84c2"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_main_window.html#af004ace567abb2e949ce06b3c4fc84c2">GFt::UI::XMainWindow::title</a></div><div class="ttdeci">std::wstring title</div><div class="ttdoc">窗口标题</div><div class="ttdef"><b>定义</b> UI.h:188</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_radio_box_html"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html">GFt::UI::XRadioBox</a></div><div class="ttdoc">单选框声明式UI块</div><div class="ttdef"><b>定义</b> UI.h:198</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_radio_box_html_a5749537f4e83be5d79a80bedc916f0d0"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a5749537f4e83be5d79a80bedc916f0d0">GFt::UI::XRadioBox::rect</a></div><div class="ttdeci">iRect rect</div><div class="ttdoc">所在矩形</div><div class="ttdef"><b>定义</b> UI.h:204</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_radio_box_html_a76e6782beda341f64c87408a99b658ff"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a76e6782beda341f64c87408a99b658ff">GFt::UI::XRadioBox::parent</a></div><div class="ttdeci">GFt::Block &amp; parent</div><div class="ttdoc">父块</div><div class="ttdef"><b>定义</b> UI.h:206</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_radio_box_html_a8c26f5ee95b988e20ac8171ef44652bb"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#a8c26f5ee95b988e20ac8171ef44652bb">GFt::UI::XRadioBox::radioManager</a></div><div class="ttdeci">GFt::RadioManager &amp; radioManager</div><div class="ttdoc">关联的单选框管理器</div><div class="ttdef"><b>定义</b> UI.h:202</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_radio_box_html_ab33940f5bbd6f763138dbde5668906e0"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#ab33940f5bbd6f763138dbde5668906e0">GFt::UI::XRadioBox::zIndex</a></div><div class="ttdeci">int zIndex</div><div class="ttdoc">Z轴层级</div><div class="ttdef"><b>定义</b> UI.h:208</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_radio_box_html_abc58380775786e87ad94f347373475e1"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#abc58380775786e87ad94f347373475e1">GFt::UI::XRadioBox::name</a></div><div class="ttdeci">const std::string name</div><div class="ttdoc">块识别名称</div><div class="ttdef"><b>定义</b> UI.h:200</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_radio_box_html_acd9f76debc2d0271260ef1461f3b1f39"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#acd9f76debc2d0271260ef1461f3b1f39">GFt::UI::XRadioBox::~XRadioBox</a></div><div class="ttdeci">~XRadioBox()</div><div class="ttdef"><b>定义</b> UI.cpp:54</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_radio_box_html_ae9064f78b9149dc12bbdd8591235c638"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_radio_box.html#ae9064f78b9149dc12bbdd8591235c638">GFt::UI::XRadioBox::content</a></div><div class="ttdeci">std::function&lt; void(GFt::Widget::RadioBox &amp;)&gt; content</div><div class="ttdoc">内容定义</div><div class="ttdef"><b>定义</b> UI.h:210</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_window_html"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_window.html">GFt::UI::XWindow</a></div><div class="ttdoc">窗口声明式UI块</div><div class="ttdef"><b>定义</b> UI.h:172</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_window_html_a129f2710cade8271afe41b949c28be07"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_window.html#a129f2710cade8271afe41b949c28be07">GFt::UI::XWindow::content</a></div><div class="ttdeci">std::function&lt; void(GFt::Block &amp;)&gt; content</div><div class="ttdoc">内容定义</div><div class="ttdef"><b>定义</b> UI.h:178</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_window_html_a33592c3458eed7aca04b50c968c1f41b"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_window.html#a33592c3458eed7aca04b50c968c1f41b">GFt::UI::XWindow::rect</a></div><div class="ttdeci">iRect rect</div><div class="ttdoc">所在矩形</div><div class="ttdef"><b>定义</b> UI.h:176</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_window_html_a48a280bb83893cf4bc5e291b6746ee93"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_window.html#a48a280bb83893cf4bc5e291b6746ee93">GFt::UI::XWindow::~XWindow</a></div><div class="ttdeci">~XWindow()</div><div class="ttdef"><b>定义</b> UI.cpp:40</div></div>
+<div class="ttc" id="astruct_g_ft_1_1_u_i_1_1_x_window_html_a8816108adb1e95653c9d9d582e9cba57"><div class="ttname"><a href="struct_g_ft_1_1_u_i_1_1_x_window.html#a8816108adb1e95653c9d9d582e9cba57">GFt::UI::XWindow::name</a></div><div class="ttdeci">const std::string name</div><div class="ttdoc">块识别名称</div><div class="ttdef"><b>定义</b> UI.h:174</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="dir_ef2832b0267382882779cd6f3f59c9b2.html">GraceFt</a></li><li class="navelem"><a href="dir_1dd470e1957e4a4967fb3faf7f9eeb8d.html">widget</a></li><li class="navelem"><b>UI.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>
